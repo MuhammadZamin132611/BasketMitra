@@ -1,4 +1,4 @@
-const STORE_WHATSAPP = "919876543210"; // Replace with your 10-digit WhatsApp number prefixed with 91
+const STORE_WHATSAPP = "919580428178"; // Replace with your 10-digit WhatsApp number prefixed with 91
 let cart = JSON.parse(localStorage.getItem("basket_mitra_cart")) || [];
 
 const PRODUCTS = [
