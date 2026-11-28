@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Dilli Kirana Store | Daily Grocery & WhatsApp Order in Delhi</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-stone-50 text-stone-800 font-sans">
+        <div id="header-placeholder"></div>
+
+        <!-- Hero Section -->
+        <section class="bg-gradient-to-br from-emerald-900 via-emerald-800 to-teal-800 text-white">
+                <div
+                        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-20 grid md:grid-cols-2 gap-10 items-center">
+                        <div class="reveal">
+                                <span
+                                        class="inline-block bg-amber-500/20 border border-amber-400/40 text-amber-200 text-xs font-bold px-3 py-1 rounded-full mb-4">
+                                        🚚 45-Minute Express Delivery • Lajpat Nagar, GK, South Ex, Saket & More
+                                </span>
+                                <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">
+                                        Ghar Ka Raashan, Ab Seedha <span class="text-amber-300">WhatsApp</span> Par!
+                                </h1>
+                                <p class="mt-4 text-emerald-100 text-base md:text-lg leading-relaxed">
+                                        Fresh Khari Baoli masale, MP Sharbati Chakki Atta, Naya Bazaar pulses, and
+                                        cold-pressed oils delivered straight from our Lajpat Nagar store to your
+                                        doorstep.
+                                </p>
+                                <div class="mt-7 flex flex-wrap gap-4">
+                                        <a href="#catalog"
+                                                class="bg-amber-500 hover:bg-amber-600 text-stone-950 font-bold px-6 py-3.5 rounded-xl shadow-lg transition">
+                                                Shop 16+ Ration Items
+                                        </a>
+                                        <button onclick="quickOrderItem('Handwritten Parchi / Custom List Order', 0, 'Custom List')"
+                                                class="bg-green-600 hover:bg-green-500 text-white font-semibold px-6 py-3.5 rounded-xl shadow transition">
+                                                📲 Send Parchi Photo on WhatsApp
+                                        </button>
+                                </div>
+
+                                <!-- Trust Strip -->
+                                <div class="grid grid-cols-3 gap-4 mt-8 pt-6 border-t border-white/15 text-xs">
+                                        <div>
+                                                <span class="block text-lg font-extrabold text-amber-300">28+
+                                                        Years</span>
+                                                <span class="text-emerald-200">Trusted in Delhi</span>
+                                        </div>
+                                        <div>
+                                                <span class="block text-lg font-extrabold text-amber-300">Free
+                                                        Delivery</span>
+                                                <span class="text-emerald-200">Orders above ₹499</span>
+                                        </div>
+                                        <div>
+                                                <span class="block text-lg font-extrabold text-amber-300">COD /
+                                                        UPI</span>
+                                                <span class="text-emerald-200">Pay at Doorstep</span>
+                                        </div>
+                                </div>
+                        </div>
+
+                        <div
+                                class="reveal bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-6 space-y-4">
+                                <h3 class="font-bold text-lg text-amber-300">3-Step Easy WhatsApp Order</h3>
+                                <div class="flex items-start gap-3">
+                                        <span
+                                                class="bg-amber-500 text-stone-950 font-bold w-7 h-7 rounded-full flex items-center justify-center shrink-0">1</span>
+                                        <p class="text-sm text-emerald-50">Filter categories or search items below and
+                                                click <b>+ Add Tokri</b>.</p>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                        <span
+                                                class="bg-amber-500 text-stone-950 font-bold w-7 h-7 rounded-full flex items-center justify-center shrink-0">2</span>
+                                        <p class="text-sm text-emerald-50">Open your <b>Tokri</b> at the top right,
+                                                select your Delhi colony, and enter your house address.</p>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                        <span
+                                                class="bg-amber-500 text-stone-950 font-bold w-7 h-7 rounded-full flex items-center justify-center shrink-0">3</span>
+                                        <p class="text-sm text-emerald-50">Hit <b>Send Order on WhatsApp</b> — our rider
+                                                dispatches within 30–45 minutes!</p>
+                                </div>
+                        </div>
+                </div>
+        </section>
+
+        <!-- Product Catalog with Search & Filter -->
+        <section id="catalog" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6 reveal">
+                        <div>
+                                <h2 class="text-2xl md:text-3xl font-extrabold text-stone-900">Complete Kirana Catalog
+                                </h2>
+                                <p class="text-stone-500 text-sm mt-1">Wholesale Delhi mandi rates • Fresh weekly stock
+                                </p>
+                        </div>
+                        <input id="product-search" oninput="renderProducts()" type="text"
+                                placeholder="Search atta, dal, ghee, chai, badam..."
+                                class="w-full md:w-80 border border-stone-300 bg-white rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-emerald-600">
+                </div>
+
+                <!-- Category Filter Buttons -->
+                <div class="flex flex-wrap gap-2 mb-8 reveal">
+                        <button onclick="filterCategory('All')" data-cat="All"
+                                class="cat-btn bg-emerald-700 text-white px-4 py-2 rounded-full text-xs font-bold shadow transition">All
+                                Items (16)</button>
+                        <button onclick="filterCategory('Atta & Rice')" data-cat="Atta & Rice"
+                                class="cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition">Atta
+                                & Rice</button>
+                        <button onclick="filterCategory('Dal & Pulses')" data-cat="Dal & Pulses"
+                                class="cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition">Dal
+                                & Pulses</button>
+                        <button onclick="filterCategory('Oils & Ghee')" data-cat="Oils & Ghee"
+                                class="cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition">Oils
+                                & Ghee</button>
+                        <button onclick="filterCategory('Masale & Dry Fruits')" data-cat="Masale & Dry Fruits"
+                                class="cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition">Khari
+                                Baoli Masale & Dry Fruits</button>
+                        <button onclick="filterCategory('Tea & Daily Needs')" data-cat="Tea & Daily Needs"
+                                class="cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition">Tea
+                                & Daily Needs</button>
+                </div>
+
+                <!-- Dynamic Grid -->
+                <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+        </section>
+
+        <!-- Monthly Family Ration Combo Deals -->
+        <section class="bg-amber-50 border-y border-amber-200/70 py-14">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div class="reveal text-center max-w-2xl mx-auto mb-10">
+                                <span class="text-xs font-bold uppercase tracking-wider text-amber-700">Save Up To ₹450
+                                        Every Month</span>
+                                <h2 class="text-2xl md:text-3xl font-extrabold text-stone-900 mt-1">Dilli Family Ration
+                                        Combo Kits</h2>
+                                <p class="text-sm text-stone-600 mt-2">Curated monthly essentials delivered in sealed
+                                        hygienic boxes.</p>
+                        </div>
+
+                        <div class="grid md:grid-cols-3 gap-6">
+                                <div
+                                        class="reveal bg-white rounded-2xl p-6 border border-stone-200 shadow-sm flex flex-col justify-between">
+                                        <div>
+                                                <span
+                                                        class="text-xs font-bold bg-stone-100 text-stone-700 px-2.5 py-1 rounded">Bachelor
+                                                        / Couple Pack</span>
+                                                <h3 class="text-xl font-bold text-stone-900 mt-3">Mini Monthly Kit</h3>
+                                                <ul class="mt-4 space-y-2 text-xs text-stone-600">
+                                                        <li>✓ 5 Kg MP Sharbati Chakki Atta</li>
+                                                        <li>✓ 2 Kg Basmati Rice + 2 Kg Mixed Dal</li>
+                                                        <li>✓ 1L Mustard Oil + 1 Kg Sugar + 250g Chai</li>
+                                                        <li>✓ Haldi, Mirch & Dhaniya Masala Pack</li>
+                                                </ul>
+                                        </div>
+                                        <div class="mt-6 pt-4 border-t flex items-center justify-between">
+                                                <div>
+                                                        <span class="text-xs line-through text-stone-400">₹1,320</span>
+                                                        <span
+                                                                class="text-2xl font-extrabold text-emerald-700 block">₹1,149</span>
+                                                </div>
+                                                <button onclick="addToCart('Mini Monthly Ration Kit', 1149, '1 Combo Box')"
+                                                        class="bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition">+
+                                                        Add Kit</button>
+                                        </div>
+                                </div>
+
+                                <div
+                                        class="reveal bg-white rounded-2xl p-6 border-2 border-emerald-600 shadow-md flex flex-col justify-between">
+                                        <div>
+                                                <span
+                                                        class="text-xs font-bold bg-emerald-100 text-emerald-800 px-2.5 py-1 rounded">Most
+                                                        Ordered in Delhi</span>
+                                                <h3 class="text-xl font-bold text-stone-900 mt-3">Parivaar Complete
+                                                        Ration Box</h3>
+                                                <ul class="mt-4 space-y-2 text-xs text-stone-600">
+                                                        <li>✓ 10 Kg MP Sharbati Atta + 5 Kg Basmati Rice</li>
+                                                        <li>✓ 4 Kg Assorted Dal (Arhar, Moong, Chana, Rajma)</li>
+                                                        <li>✓ 2L Mustard Oil + 500ml Pure Cow Ghee</li>
+                                                        <li>✓ 500g Assam Chai + 2 Kg Sugar + Full Masala Box</li>
+                                                </ul>
+                                        </div>
+                                        <div class="mt-6 pt-4 border-t flex items-center justify-between">
+                                                <div>
+                                                        <span class="text-xs line-through text-stone-400">₹2,690</span>
+                                                        <span
+                                                                class="text-2xl font-extrabold text-emerald-700 block">₹2,349</span>
+                                                </div>
+                                                <button onclick="addToCart('Parivaar Complete Ration Box', 2349, '1 Mega Box')"
+                                                        class="bg-amber-500 hover:bg-amber-600 text-stone-950 text-xs font-bold px-4 py-2.5 rounded-xl transition">+
+                                                        Add Kit</button>
+                                        </div>
+                                </div>
+
+                                <div
+                                        class="reveal bg-white rounded-2xl p-6 border border-stone-200 shadow-sm flex flex-col justify-between">
+                                        <div>
+                                                <span
+                                                        class="text-xs font-bold bg-amber-100 text-amber-800 px-2.5 py-1 rounded">Festive
+                                                        & Guests</span>
+                                                <h3 class="text-xl font-bold text-stone-900 mt-3">Khari Baoli Dry Fruit
+                                                        & Spice Hamper</h3>
+                                                <ul class="mt-4 space-y-2 text-xs text-stone-600">
+                                                        <li>✓ 500g California Almonds + 500g Whole Cashews</li>
+                                                        <li>✓ 250g Kishmish + 250g Pistachio</li>
+                                                        <li>✓ Old Delhi Garam Masala & Saffron Tin</li>
+                                                </ul>
+                                        </div>
+                                        <div class="mt-6 pt-4 border-t flex items-center justify-between">
+                                                <div>
+                                                        <span class="text-xs line-through text-stone-400">₹1,650</span>
+                                                        <span
+                                                                class="text-2xl font-extrabold text-emerald-700 block">₹1,450</span>
+                                                </div>
+                                                <button onclick="addToCart('Khari Baoli Dry Fruit Hamper', 1450, '1 Gift Box')"
+                                                        class="bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition">+
+                                                        Add Kit</button>
+                                        </div>
+                                </div>
+                        </div>
+                </div>
+        </section>
+
+        <!-- Delhi Customer Testimonials -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+                <h2 class="reveal text-2xl font-extrabold text-stone-900 text-center mb-8">What Delhi Households Say
+                </h2>
+                <div class="grid md:grid-cols-3 gap-6">
+                        <div class="reveal bg-white p-6 rounded-2xl border border-stone-200 text-sm">
+                                <p class="text-stone-600 italic">"Their MP Sharbati Atta and unpolished Arhar dal are
+                                        unmatched. I just message my list on WhatsApp at 10 AM and it reaches GK-1
+                                        before 10:45 AM."</p>
+                                <p class="font-bold text-stone-900 mt-4">— Sunita Malhotra, Greater Kailash I</p>
+                        </div>
+                        <div class="reveal bg-white p-6 rounded-2xl border border-stone-200 text-sm">
+                                <p class="text-stone-600 italic">"Best rates compared to online quick-commerce apps, and
+                                        the Khari Baoli garam masala smells like homemade spices!"</p>
+                                <p class="font-bold text-stone-900 mt-4">— Vikramaditya Singh, Defence Colony</p>
+                        </div>
+                        <div class="reveal bg-white p-6 rounded-2xl border border-stone-200 text-sm">
+                                <p class="text-stone-600 italic">"Very polite staff and accurate digital billing. We
+                                        order our entire monthly PG ration from Dilli Kirana."</p>
+                                <p class="font-bold text-stone-900 mt-4">— Rohit Bansal, Lajpat Nagar IV</p>
+                        </div>
+                </div>
+        </section>
+
+        <div id="footer-placeholder"></div>
+        <script src="app.js"></script>
+</body>
+
+</html>

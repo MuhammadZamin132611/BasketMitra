@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Contact Us | Dilli Kirana Store</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-stone-50 text-stone-800 font-sans">
+        <div id="header-placeholder"></div>
+
+        <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+                <div class="grid md:grid-cols-2 gap-10 items-start">
+                        <!-- Left Column: Store Info + Map -->
+                        <div class="reveal space-y-6">
+                                <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Open 365 Days
+                                        • 7:00 AM to 10:30 PM</span>
+                                <h1 class="text-3xl md:text-4xl font-extrabold text-stone-900">Visit Our Lajpat Nagar
+                                        Store or Message on WhatsApp</h1>
+                                <p class="text-stone-600 text-sm leading-relaxed">
+                                        Need a specific brand, imported spice, or urgent home delivery? Send your
+                                        grocery list directly to our counter WhatsApp and get an instant bill estimate.
+                                </p>
+
+                                <div
+                                        class="bg-white p-6 rounded-2xl border border-stone-200 space-y-3 text-sm shadow-sm">
+                                        <p><strong>📍 Main Flagship Store:</strong> Shop No. 14, Central Market, Near
+                                                Dolma Aunty Momos Lane, Lajpat Nagar II, New Delhi - 110024</p>
+                                        <p><strong>🚇 Nearest Metro Station:</strong> Lajpat Nagar Metro (Pink & Violet
+                                                Line, Gate No. 5 — 3 Mins Walk)</p>
+                                        <p><strong>📞 Counter Phone & WhatsApp:</strong> +91 98765 43210 / 011-2984XXXX
+                                        </p>
+                                        <p><strong>💳 Accepted Payments:</strong> Paytm, Google Pay, PhonePe,
+                                                Credit/Debit Cards, Sodexo/Pluxee & Cash on Delivery</p>
+                                </div>
+
+                                <!-- Embedded Google Map (Lajpat Nagar, New Delhi) -->
+                                <div class="rounded-2xl overflow-hidden border border-stone-200 shadow-sm h-56">
+                                        <iframe title="Dilli Kirana Store Lajpat Nagar Map"
+                                                src="https://www.google.com/maps?q=Central+Market,+Lajpat+Nagar+II,+New+Delhi&output=embed"
+                                                class="w-full h-full border-0" loading="lazy">
+                                        </iframe>
+                                </div>
+                        </div>
+
+                        <!-- Right Column: Direct WhatsApp Order / Inquiry Form -->
+                        <div class="reveal space-y-6">
+                                <form onsubmit="sendContactWhatsApp(event)"
+                                        class="bg-white p-7 rounded-2xl border border-stone-200 shadow-sm space-y-4">
+                                        <h3 class="text-lg font-bold text-stone-900">Send Custom Grocery List on
+                                                WhatsApp</h3>
+                                        <div class="grid sm:grid-cols-2 gap-4">
+                                                <div>
+                                                        <label
+                                                                class="block text-xs font-bold text-stone-600 uppercase mb-1">Your
+                                                                Name</label>
+                                                        <input id="c-name" type="text" required
+                                                                placeholder="e.g. Rajesh Sharma"
+                                                                class="w-full border border-stone-300 rounded-xl px-3.5 py-2.5 text-sm">
+                                                </div>
+                                                <div>
+                                                        <label
+                                                                class="block text-xs font-bold text-stone-600 uppercase mb-1">Phone
+                                                                Number</label>
+                                                        <input id="c-phone" type="tel" required
+                                                                placeholder="e.g. 98110XXXXX"
+                                                                class="w-full border border-stone-300 rounded-xl px-3.5 py-2.5 text-sm">
+                                                </div>
+                                        </div>
+
+                                        <div class="grid sm:grid-cols-2 gap-4">
+                                                <div>
+                                                        <label
+                                                                class="block text-xs font-bold text-stone-600 uppercase mb-1">Delhi
+                                                                Locality</label>
+                                                        <input id="c-locality" type="text" required
+                                                                placeholder="e.g. Lajpat Nagar / GK / Rohini"
+                                                                class="w-full border border-stone-300 rounded-xl px-3.5 py-2.5 text-sm">
+                                                </div>
+                                                <div>
+                                                        <label
+                                                                class="block text-xs font-bold text-stone-600 uppercase mb-1">Order
+                                                                Type</label>
+                                                        <select id="c-type"
+                                                                class="w-full border border-stone-300 rounded-xl px-3.5 py-2.5 text-sm">
+                                                                <option value="Home Delivery Order">Home Delivery Order
+                                                                </option>
+                                                                <option value="Monthly Ration List">Monthly Ration List
+                                                                </option>
+                                                                <option value="Store Pickup">Store Pickup (Skip Queue)
+                                                                </option>
+                                                                <option value="Bulk / Office Inquiry">Bulk / Office
+                                                                        Inquiry</option>
+                                                        </select>
+                                                </div>
+                                        </div>
+
+                                        <div>
+                                                <label class="block text-xs font-bold text-stone-600 uppercase mb-1">Your
+                                                        Ration List or Question</label>
+                                                <textarea id="c-msg" rows="5" required
+                                                        placeholder="Example:&#10;1. 10kg Sharbati Atta&#10;2. 2kg Arhar Dal&#10;3. 1L Kachi Ghani Oil&#10;4. 500g Assam Chai"
+                                                        class="w-full border border-stone-300 rounded-xl px-3.5 py-2.5 text-sm"></textarea>
+                                        </div>
+
+                                        <button type="submit"
+                                                class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3.5 rounded-xl shadow transition">
+                                                📲 Send List Directly to Store WhatsApp
+                                        </button>
+                                </form>
+
+                                <!-- Quick FAQ -->
+                                <div class="bg-white p-6 rounded-2xl border border-stone-200 space-y-3 text-sm">
+                                        <h4 class="font-bold text-stone-900">Frequently Asked Questions</h4>
+                                        <div>
+                                                <p class="font-semibold text-stone-800">Q. Kya order ke baad payment
+                                                        online karni hogi?</p>
+                                                <p class="text-xs text-stone-500 mt-0.5">Aap delivery ke time rider ko
+                                                        UPI (GPay/PhonePe/Paytm) ya Cash se payment kar sakte hain.</p>
+                                        </div>
+                                        <div>
+                                                <p class="font-semibold text-stone-800">Q. Kya main apni handwritten
+                                                        parchi bhej sakta hoon?</p>
+                                                <p class="text-xs text-stone-500 mt-0.5">Bilkul! WhatsApp chat open hone
+                                                        ke baad bas apni parchi ki photo attach kar dein.</p>
+                                        </div>
+                                </div>
+                        </div>
+                </div>
+        </section>
+
+        <div id="footer-placeholder"></div>
+        <script src="app.js"></script>
+        <script>
+                function sendContactWhatsApp(e) {
+                        e.preventDefault();
+                        const name = document.getElementById("c-name").value.trim();
+                        const phone = document.getElementById("c-phone").value.trim();
+                        const loc = document.getElementById("c-locality").value.trim();
+                        const type = document.getElementById("c-type").value;
+                        const msg = document.getElementById("c-msg").value.trim();
+
+                        const text = `*New ${type} - Dilli Kirana*\n*Name:* ${name}\n*Phone:* ${phone}\n*Area:* ${loc}\n\n*List / Details:*\n${msg}`;
+                        window.open(`https://wa.me/${STORE_WHATSAPP}?text=${encodeURIComponent(text)}`, "_blank");
+                }
+        </script>
+</body>
+
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Services | Dilli Kirana Store</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-stone-50 text-stone-800 font-sans">
+        <div id="header-placeholder"></div>
+
+        <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+                <div class="reveal text-center max-w-2xl mx-auto">
+                        <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Fast • Reliable •
+                                Transparent</span>
+                        <h1 class="text-3xl md:text-4xl font-extrabold text-stone-900 mt-1">Our Delhi Kirana Services
+                        </h1>
+                        <p class="text-stone-600 mt-3 text-sm md:text-base">
+                                From urgent morning milk & bread to full monthly family ration kits and office pantry
+                                supplies—order effortlessly on WhatsApp.
+                        </p>
+                </div>
+
+                <!-- 3 Service Cards -->
+                <div class="grid md:grid-cols-3 gap-8 mt-12">
+                        <div
+                                class="reveal bg-white rounded-2xl border border-stone-200 p-7 shadow-sm flex flex-col justify-between">
+                                <div>
+                                        <span
+                                                class="text-xs font-bold bg-emerald-100 text-emerald-800 px-3 py-1 rounded-full">Express
+                                                Delivery</span>
+                                        <h3 class="text-xl font-bold text-stone-900 mt-4">45-Min Colony Delivery</h3>
+                                        <p class="text-sm text-stone-600 mt-2 leading-relaxed">
+                                                Zero delivery fee on orders above ₹499 across Lajpat Nagar, GK 1 & 2,
+                                                Defence Colony, South Ex, Andrews Ganj, and Kalkaji.
+                                        </p>
+                                        <ul class="mt-4 space-y-1.5 text-xs text-stone-500">
+                                                <li>• Live WhatsApp dispatch confirmation</li>
+                                                <li>• Cold-chain care for dairy & frozen items</li>
+                                        </ul>
+                                </div>
+                                <button onclick="quickOrderItem('Express Home Delivery Inquiry', 0, 'Service')"
+                                        class="mt-6 w-full bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-bold py-3 rounded-xl transition">
+                                        Book Express Delivery
+                                </button>
+                        </div>
+
+                        <div
+                                class="reveal bg-white rounded-2xl border-2 border-amber-400 p-7 shadow-md flex flex-col justify-between">
+                                <div>
+                                        <span
+                                                class="text-xs font-bold bg-amber-100 text-amber-800 px-3 py-1 rounded-full">Most
+                                                Popular</span>
+                                        <h3 class="text-xl font-bold text-stone-900 mt-4">Monthly Ration & Parchi Order
+                                        </h3>
+                                        <p class="text-sm text-stone-600 mt-2 leading-relaxed">
+                                                Click a photo of your handwritten Hindi or English ration list and send
+                                                it on WhatsApp. Get <b>flat 8% discount</b> on monthly bills above
+                                                ₹3,500.
+                                        </p>
+                                        <ul class="mt-4 space-y-1.5 text-xs text-stone-500">
+                                                <li>• Monthly Khata facility for regular societies</li>
+                                                <li>• Free 1 Kg Sugar or Besan on ₹4,000+ orders</li>
+                                        </ul>
+                                </div>
+                                <button onclick="quickOrderItem('Monthly Ration Parchi Order', 3500, 'Monthly Pack')"
+                                        class="mt-6 w-full bg-amber-500 hover:bg-amber-600 text-stone-950 text-sm font-bold py-3 rounded-xl transition">
+                                        Send Parchi on WhatsApp
+                                </button>
+                        </div>
+
+                        <div
+                                class="reveal bg-white rounded-2xl border border-stone-200 p-7 shadow-sm flex flex-col justify-between">
+                                <div>
+                                        <span
+                                                class="text-xs font-bold bg-stone-200 text-stone-800 px-3 py-1 rounded-full">B2B
+                                                & Events</span>
+                                        <h3 class="text-xl font-bold text-stone-900 mt-4">PG, Office & Bhandara Bulk
+                                        </h3>
+                                        <p class="text-sm text-stone-600 mt-2 leading-relaxed">
+                                                Wholesale mandi pricing on 25kg/50kg rice & atta sacks, 15L oil tins,
+                                                tea, sugar, and eco-friendly disposables for Delhi offices, PGs, and
+                                                langars.
+                                        </p>
+                                        <ul class="mt-4 space-y-1.5 text-xs text-stone-500">
+                                                <li>• GST Invoice available for corporate offices</li>
+                                                <li>• Scheduled weekly pantry restocking</li>
+                                        </ul>
+                                </div>
+                                <button onclick="quickOrderItem('Bulk / Wholesale Quote Request', 0, 'Bulk Order')"
+                                        class="mt-6 w-full bg-stone-900 hover:bg-stone-800 text-white text-sm font-bold py-3 rounded-xl transition">
+                                        Get Wholesale Quote
+                                </button>
+                        </div>
+                </div>
+
+                <!-- Delhi Delivery Zones Table -->
+                <div class="reveal bg-white rounded-3xl border border-stone-200 p-6 md:p-8 mt-14 shadow-sm">
+                        <h2 class="text-xl md:text-2xl font-extrabold text-stone-900 mb-4">Delhi NCR Delivery Timings &
+                                Charges</h2>
+                        <div class="overflow-x-auto">
+                                <table class="w-full text-left border-collapse text-sm">
+                                        <thead>
+                                                <tr class="border-b border-stone-200 text-stone-500 text-xs uppercase">
+                                                        <th class="py-3 px-4">Delhi Zone / Colonies</th>
+                                                        <th class="py-3 px-4">Delivery Time</th>
+                                                        <th class="py-3 px-4">Free Delivery Above</th>
+                                                        <th class="py-3 px-4">Standard Fee</th>
+                                                </tr>
+                                        </thead>
+                                        <tbody class="divide-y divide-stone-100">
+                                                <tr>
+                                                        <td class="py-3.5 px-4 font-semibold text-stone-800">Lajpat
+                                                                Nagar (1–4), Amar Colony, Garhi, East of Kailash</td>
+                                                        <td class="py-3.5 px-4 text-emerald-700 font-bold">30 – 45 Mins
+                                                        </td>
+                                                        <td class="py-3.5 px-4">₹299</td>
+                                                        <td class="py-3.5 px-4">₹20</td>
+                                                </tr>
+                                                <tr>
+                                                        <td class="py-3.5 px-4 font-semibold text-stone-800">GK 1 & 2,
+                                                                Defence Colony, South Ex 1 & 2, Saket, Kalkaji</td>
+                                                        <td class="py-3.5 px-4 text-emerald-700 font-bold">45 – 60 Mins
+                                                        </td>
+                                                        <td class="py-3.5 px-4">₹499</td>
+                                                        <td class="py-3.5 px-4">₹30</td>
+                                                </tr>
+                                                <tr>
+                                                        <td class="py-3.5 px-4 font-semibold text-stone-800">Vasant
+                                                                Kunj, Hauz Khas, Malviya Nagar, CR Park</td>
+                                                        <td class="py-3.5 px-4 text-amber-700 font-semibold">Same Day (2
+                                                                Hrs)</td>
+                                                        <td class="py-3.5 px-4">₹799</td>
+                                                        <td class="py-3.5 px-4">₹40</td>
+                                                </tr>
+                                                <tr>
+                                                        <td class="py-3.5 px-4 font-semibold text-stone-800">Dwarka,
+                                                                Rohini, Pitampura, Janakpuri & Noida (Monthly Boxes)
+                                                        </td>
+                                                        <td class="py-3.5 px-4 text-stone-600">Next-Day Morning Slot
+                                                        </td>
+                                                        <td class="py-3.5 px-4">₹1,499</td>
+                                                        <td class="py-3.5 px-4">₹60</td>
+                                                </tr>
+                                        </tbody>
+                                </table>
+                        </div>
+                </div>
+        </section>
+
+        <div id="footer-placeholder"></div>
+        <script src="app.js"></script>
+</body>
+
+</html>
