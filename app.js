@@ -1,12 +1,12 @@
-const STORE_WHATSAPP = "919580428178"; // Replace with your 10-digit WhatsApp number prefixed with 91
-let cart = JSON.parse(localStorage.getItem("kirana_cart")) || [];
+const STORE_WHATSAPP = "919876543210"; // Replace with your 10-digit WhatsApp number prefixed with 91
+let cart = JSON.parse(localStorage.getItem("basket_mitra_cart")) || [];
 
 const PRODUCTS = [
   // Atta, Rice & Grains
   { id: 1, name: "MP Sharbati Chakki Atta", category: "Atta & Rice", price: 460, unit: "10 Kg Bag", badge: "Bestseller", desc: "Freshly stone-ground whole wheat flour for soft rotis." },
   { id: 2, name: "India Gate Classic Basmati Rice", category: "Atta & Rice", price: 620, unit: "5 Kg Pack", badge: "Aged 2 Yrs", desc: "Extra-long slender grains ideal for biryani & pulao." },
   { id: 3, name: "Desi Multigrain Atta (7 Grains)", category: "Atta & Rice", price: 295, unit: "5 Kg Bag", badge: "Healthy", desc: "Wheat, Chana, Oats, Jau, Ragi, Maize & Soyabean blend." },
-  { id: 4, name: "Thick Poha (flattened Rice)", category: "Atta & Rice", price: 68, unit: "1 Kg", badge: "Fresh Stock", desc: "Clean, dust-free Indori style poha for morning nashta." },
+  { id: 4, name: "Thick Poha (Flattened Rice)", category: "Atta & Rice", price: 68, unit: "1 Kg", badge: "Fresh Stock", desc: "Clean, dust-free Indori style poha for morning nashta." },
 
   // Dal & Pulses
   { id: 5, name: "Unpolished Arhar (Toor) Dal", category: "Dal & Pulses", price: 158, unit: "1 Kg", badge: "Naya Bazaar", desc: "Farm-direct unpolished dal, cooks fast with rich aroma." },
@@ -23,10 +23,22 @@ const PRODUCTS = [
   { id: 12, name: "Old Delhi Shahi Garam Masala", category: "Masale & Dry Fruits", price: 140, unit: "250 g", badge: "Khari Baoli", desc: "Hand-roasted whole spices ground fresh every week." },
   { id: 13, name: "Salem Haldi (Turmeric) Powder", category: "Masale & Dry Fruits", price: 95, unit: "500 g", badge: "High Curcumin", desc: "Vibrant natural yellow colour with zero artificial dye." },
   { id: 14, name: "California Almonds (Badam Giri)", category: "Masale & Dry Fruits", price: 420, unit: "500 g", badge: "Crunchy", desc: "Premium jumbo grade almonds in airtight pack." },
+  { id: 15, name: "Goan Whole Cashews (Kaju W240)", category: "Masale & Dry Fruits", price: 465, unit: "500 g", badge: "Premium", desc: "Sweet, crunchy whole white cashews for snacks & sweets." },
 
-  // Tea, Sugar & Household
-  { id: 15, name: "Assam Kadak CTC Chai Patti", category: "Tea & Daily Needs", price: 240, unit: "500 g", badge: "Strong Taste", desc: "Rich colour and strong aroma for your morning adrak chai." },
-  { id: 16, name: "Sulphur-Free White Sugar", category: "Tea & Daily Needs", price: 48, unit: "1 Kg", badge: "Clean", desc: "Fine crystal sugar free from harmful sulphur." }
+  // Tea & Dairy
+  { id: 16, name: "Assam Kadak CTC Chai Patti", category: "Tea & Daily Needs", price: 240, unit: "500 g", badge: "Strong Taste", desc: "Rich colour and strong aroma for your morning adrak chai." },
+  { id: 17, name: "Sulphur-Free White Sugar", category: "Tea & Daily Needs", price: 48, unit: "1 Kg", badge: "Clean", desc: "Fine crystal sugar free from harmful sulphur." },
+  { id: 18, name: "Fresh Malai Paneer (Amul / Mother Dairy)", category: "Tea & Daily Needs", price: 92, unit: "200 g", badge: "Chilled", desc: "Soft, fresh dairy paneer delivered in insulated bags." },
+
+  // Snacks & Namkeen
+  { id: 19, name: "Bikaneri Aloo Bhujia Sev", category: "Snacks & Namkeen", price: 115, unit: "400 g", badge: "Chai Time", desc: "Crispy spicy potato & moth dal sev for evening tea." },
+  { id: 20, name: "Haldiram's Punjabi Tadka Mixture", category: "Snacks & Namkeen", price: 95, unit: "400 g", badge: "Dilli Favourite", desc: "Tangy, crunchy namkeen blend with peanuts & spices." },
+  { id: 21, name: "Roasted Salted Makhana (Fox Nuts)", category: "Snacks & Namkeen", price: 185, unit: "200 g", badge: "Guilt-Free", desc: "Crunchy Bihari makhana lightly roasted in rock salt." },
+
+  // Home & Cleaning
+  { id: 22, name: "Surf Excel Matic Liquid Detergent", category: "Home & Cleaning", price: 235, unit: "1 Litre", badge: "Top Load", desc: "Tough stain removal for washing machines." },
+  { id: 23, name: "Vim Lemon Dishwash Gel", category: "Home & Cleaning", price: 110, unit: "750 ml", badge: "Grease Cutter", desc: "Concentrated lemon gel that cleans utensils easily." },
+  { id: 24, name: "Lizol Disinfectant Floor Cleaner", category: "Home & Cleaning", price: 198, unit: "1 Litre", badge: "99.9% Germs", desc: "Citrus fresh floor cleaner safe for marble & tiles." }
 ];
 
 let activeCategory = "All";
@@ -74,7 +86,6 @@ function setupMobileMenu() {
   }
 }
 
-// Render & Filter Products on Home Page
 function filterCategory(category) {
   activeCategory = category;
   document.querySelectorAll(".cat-btn").forEach(btn => {
@@ -92,39 +103,52 @@ function renderProducts() {
   if (!grid) return;
 
   const searchVal = (document.getElementById("product-search")?.value || "").toLowerCase().trim();
-  const filtered = PRODUCTS.filter(p => {
+  const sortVal = document.getElementById("sort-products")?.value || "default";
+  const limit = parseInt(grid.dataset.limit, 10) || 0;
+
+  let filtered = PRODUCTS.filter(p => {
     const matchCat = activeCategory === "All" || p.category === activeCategory;
-    const matchSearch = p.name.toLowerCase().includes(searchVal) || p.desc.toLowerCase().includes(searchVal);
+    const matchSearch = p.name.toLowerCase().includes(searchVal) || p.desc.toLowerCase().includes(searchVal) || p.category.toLowerCase().includes(searchVal);
     return matchCat && matchSearch;
   });
 
-  if (filtered.length === 0) {
+  if (sortVal === "low-high") filtered.sort((a, b) => a.price - b.price);
+  else if (sortVal === "high-low") filtered.sort((a, b) => b.price - a.price);
+  else if (sortVal === "az") filtered.sort((a, b) => a.name.localeCompare(b.name));
+
+  // Limit to 8 items on Home Page when data-limit="8" is set
+  const displayed = limit > 0 ? filtered.slice(0, limit) : filtered;
+
+  const countLabel = document.getElementById("product-showing-count");
+  if (countLabel) countLabel.textContent = `Showing ${displayed.length} of ${PRODUCTS.length} products`;
+
+  if (displayed.length === 0) {
     grid.innerHTML = `<div class="col-span-full text-center py-12 text-stone-500">Koi item nahi mila. Dusra naam search karein ya WhatsApp par list bhejein!</div>`;
     return;
   }
 
-  grid.innerHTML = filtered.map(p => `
-                                                                                                                                                                                                                                <div class="bg-white rounded-2xl border border-stone-200 p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between">
-                                                                                                                                                                                                                                      <div>
-                                                                                                                                                                                                                                              <div class="flex items-center justify-between gap-2">
-                                                                                                                                                                                                                                                        <span class="text-[11px] font-bold text-amber-700 bg-amber-100 px-2.5 py-0.5 rounded">${p.category}</span>
-                                                                                                                                                                                                                                                                  <span class="text-[10px] font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">${p.badge}</span>
-                                                                                                                                                                                                                                                                          </div>
-                                                                                                                                                                                                                                                                                  <h3 class="font-bold text-base text-stone-900 mt-3">${p.name}</h3>
-                                                                                                                                                                                                                                                                                          <p class="text-xs text-stone-500 mt-1 leading-relaxed">${p.desc}</p>
-                                                                                                                                                                                                                                                                                                </div>
-                                                                                                                                                                                                                                                                                                      <div class="mt-5 pt-4 border-t border-stone-100">
-                                                                                                                                                                                                                                                                                                              <div class="flex items-center justify-between mb-3">
-                                                                                                                                                                                                                                                                                                                        <span class="text-xl font-extrabold text-emerald-700">₹${p.price}</span>
-                                                                                                                                                                                                                                                                                                                                  <span class="text-xs font-medium text-stone-500">${p.unit}</span>
-                                                                                                                                                                                                                                                                                                                                          </div>
-                                                                                                                                                                                                                                                                                                                                                  <div class="grid grid-cols-2 gap-2">
-                                                                                                                                                                                                                                                                                                                                                            <button onclick="addToCart('${p.name.replace(/'/g, "\\'")}', ${p.price}, '${p.unit}')" class="bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold py-2.5 rounded-lg transition">+ Add Tokri</button>
-                                                                                                                                                                                                                                                                                                                                                                      <button onclick="quickOrderItem('${p.name.replace(/'/g, "\\'")}', ${p.price}, '${p.unit}')" class="bg-green-100 hover:bg-green-200 text-green-800 text-xs font-bold py-2.5 rounded-lg transition">WhatsApp</button>
-                                                                                                                                                                                                                                                                                                                                                                              </div>
-                                                                                                                                                                                                                                                                                                                                                                                    </div>
-                                                                                                                                                                                                                                                                                                                                                                                        </div>
-                                                                                                                                                                                                                                                                                                                                                                                          `).join("");
+  grid.innerHTML = displayed.map(p => `
+    <div class="bg-white rounded-2xl border border-stone-200 p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+      <div>
+        <div class="flex items-center justify-between gap-2">
+          <span class="text-[11px] font-bold text-amber-700 bg-amber-100 px-2.5 py-0.5 rounded">${p.category}</span>
+          <span class="text-[10px] font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">${p.badge}</span>
+        </div>
+        <h3 class="font-bold text-base text-stone-900 mt-3">${p.name}</h3>
+        <p class="text-xs text-stone-500 mt-1 leading-relaxed">${p.desc}</p>
+      </div>
+      <div class="mt-5 pt-4 border-t border-stone-100">
+        <div class="flex items-center justify-between mb-3">
+          <span class="text-xl font-extrabold text-emerald-700">₹${p.price}</span>
+          <span class="text-xs font-medium text-stone-500">${p.unit}</span>
+        </div>
+        <div class="grid grid-cols-2 gap-2">
+          <button onclick="addToCart('${p.name.replace(/'/g, "\\'")}', ${p.price}, '${p.unit}')" class="bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold py-2.5 rounded-lg transition">+ Add Tokri</button>
+          <button onclick="quickOrderItem('${p.name.replace(/'/g, "\\'")}', ${p.price}, '${p.unit}')" class="bg-green-100 hover:bg-green-200 text-green-800 text-xs font-bold py-2.5 rounded-lg transition">WhatsApp</button>
+        </div>
+      </div>
+    </div>
+  `).join("");
 }
 
 function initAnimations() {
@@ -161,7 +185,7 @@ function changeQty(index, delta) {
 }
 
 function saveCart() {
-  localStorage.setItem("kirana_cart", JSON.stringify(cart));
+  localStorage.setItem("basket_mitra_cart", JSON.stringify(cart));
   updateCartUI();
 }
 
@@ -185,18 +209,18 @@ function updateCartUI() {
     const sub = item.price * item.qty;
     total += sub;
     return `
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <div class="flex items-center justify-between border-b border-stone-100 py-2.5">
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <div>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  <p class="font-semibold text-stone-800 text-sm">${item.name}</p>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p class="text-xs text-stone-500">₹${item.price} / ${item.unit}</p>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    </div>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <div class="flex items-center gap-2">
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      <button onclick="changeQty(${idx}, -1)" class="w-6 h-6 rounded bg-stone-200 hover:bg-stone-300 font-bold text-sm">-</button>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <span class="text-sm font-medium w-4 text-center">${item.qty}</span>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          <button onclick="changeQty(${idx}, 1)" class="w-6 h-6 rounded bg-emerald-600 text-white hover:bg-emerald-700 font-bold text-sm">+</button>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  </div>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        </div>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            `;
+      <div class="flex items-center justify-between border-b border-stone-100 py-2.5">
+        <div>
+          <p class="font-semibold text-stone-800 text-sm">${item.name}</p>
+          <p class="text-xs text-stone-500">₹${item.price} / ${item.unit}</p>
+        </div>
+        <div class="flex items-center gap-2">
+          <button onclick="changeQty(${idx}, -1)" class="w-6 h-6 rounded bg-stone-200 hover:bg-stone-300 font-bold text-sm">-</button>
+          <span class="text-sm font-medium w-4 text-center">${item.qty}</span>
+          <button onclick="changeQty(${idx}, 1)" class="w-6 h-6 rounded bg-emerald-600 text-white hover:bg-emerald-700 font-bold text-sm">+</button>
+        </div>
+      </div>
+    `;
   }).join("");
 
   totalEl.textContent = `₹${total}`;
@@ -215,7 +239,7 @@ function orderViaWhatsApp() {
   const address = document.getElementById("delivery-address")?.value.trim() || "Not specified";
   const area = document.getElementById("delhi-area")?.value || "Delhi";
 
-  let message = `*Namaste Dilli Kirana Store!* 🛒\nMujhe yeh samaan order karna hai:\n\n`;
+  let message = `*Namaste Basket Mitra!* 🛒\nMujhe yeh samaan order karna hai:\n\n`;
   let grandTotal = 0;
 
   cart.forEach((item, i) => {
@@ -233,7 +257,7 @@ function orderViaWhatsApp() {
 
 function quickOrderItem(name, price, unit) {
   const priceText = price > 0 ? ` - ₹${price}` : "";
-  const msg = `Namaste Dilli Kirana! Mujhe *${name} (${unit})${priceText}* order karna hai. Please delivery details batayein.`;
+  const msg = `Namaste Basket Mitra! Mujhe *${name} (${unit})${priceText}* order karna hai. Please delivery details batayein.`;
   window.open(`https://wa.me/${STORE_WHATSAPP}?text=${encodeURIComponent(msg)}`, "_blank");
 }
 

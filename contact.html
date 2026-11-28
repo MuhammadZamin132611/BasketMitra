@@ -4,7 +4,7 @@
 <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Contact Us | Dilli Kirana Store</title>
+        <title>Contact Us | Basket Mitra</title>
         <script src="https://cdn.tailwindcss.com"></script>
 </head>
 
@@ -21,7 +21,8 @@
                                         Store or Message on WhatsApp</h1>
                                 <p class="text-stone-600 text-sm leading-relaxed">
                                         Need a specific brand, imported spice, or urgent home delivery? Send your
-                                        grocery list directly to our counter WhatsApp and get an instant bill estimate.
+                                        grocery list directly to Basket Mitra's counter WhatsApp and get an instant bill
+                                        estimate.
                                 </p>
 
                                 <div
@@ -38,7 +39,7 @@
 
                                 <!-- Embedded Google Map (Lajpat Nagar, New Delhi) -->
                                 <div class="rounded-2xl overflow-hidden border border-stone-200 shadow-sm h-56">
-                                        <iframe title="Dilli Kirana Store Lajpat Nagar Map"
+                                        <iframe title="Basket Mitra Lajpat Nagar Map"
                                                 src="https://www.google.com/maps?q=Central+Market,+Lajpat+Nagar+II,+New+Delhi&output=embed"
                                                 class="w-full h-full border-0" loading="lazy">
                                         </iframe>
@@ -107,7 +108,7 @@
 
                                         <button type="submit"
                                                 class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3.5 rounded-xl shadow transition">
-                                                📲 Send List Directly to Store WhatsApp
+                                                📲 Send List Directly to Basket Mitra WhatsApp
                                         </button>
                                 </form>
 
@@ -142,7 +143,7 @@
                         const type = document.getElementById("c-type").value;
                         const msg = document.getElementById("c-msg").value.trim();
 
-                        const text = `*New ${type} - Dilli Kirana*\n*Name:* ${name}\n*Phone:* ${phone}\n*Area:* ${loc}\n\n*List / Details:*\n${msg}`;
+                        const text = `*New ${type} - Basket Mitra*\n*Name:* ${name}\n*Phone:* ${phone}\n*Area:* ${loc}\n\n*List / Details:*\n${msg}`;
                         window.open(`https://wa.me/${STORE_WHATSAPP}?text=${encodeURIComponent(text)}`, "_blank");
                 }
         </script>

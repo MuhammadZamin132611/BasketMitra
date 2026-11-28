@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>All Products | Basket Mitra Delhi Kirana</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-stone-50 text-stone-800 font-sans">
+    <div id="header-placeholder"></div>
+
+    <!-- Page Banner -->
+    <section class="bg-gradient-to-r from-emerald-900 to-teal-800 text-white py-12">
+        <div
+            class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row md:items-center justify-between gap-6 reveal">
+            <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-amber-300">Basket Mitra Full Store • 24+
+                    Essentials</span>
+                <h1 class="text-3xl md:text-4xl font-extrabold mt-1">All Kirana & Daily Ration Products</h1>
+                <p class="text-emerald-100 text-sm mt-2 max-w-2xl">
+                    Add items to your digital Tokri or click WhatsApp on any product for instant single-item delivery
+                    across Delhi.
+                </p>
+            </div>
+            <div class="flex items-center gap-3 shrink-0">
+                <button onclick="toggleCartDrawer()"
+                    class="bg-amber-500 hover:bg-amber-600 text-stone-950 font-bold px-5 py-3 rounded-xl text-sm shadow transition">
+                    🛒 View Tokri & Checkout
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter, Search & Sort Controls -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        <div class="bg-white p-5 rounded-2xl border border-stone-200 shadow-sm mb-8 reveal space-y-4">
+            <div class="flex flex-col md:flex-row gap-4 justify-between">
+                <input id="product-search" oninput="renderProducts()" type="text"
+                    placeholder="Search atta, dal, ghee, paneer, namkeen, surf, chai..."
+                    class="w-full md:w-96 border border-stone-300 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-emerald-600">
+
+                <div class="flex items-center gap-3">
+                    <label for="sort-products" class="text-xs font-bold text-stone-500 uppercase">Sort By:</label>
+                    <select id="sort-products" onchange="renderProducts()"
+                        class="border border-stone-300 rounded-xl px-3.5 py-2.5 text-sm bg-white focus:outline-none focus:border-emerald-600">
+                        <option value="default">Featured (Delhi Bestsellers)</option>
+                        <option value="low-high">Price: Low to High</option>
+                        <option value="high-low">Price: High to Low</option>
+                        <option value="az">Name: A to Z</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Category Filter Pills -->
+            <div class="flex flex-wrap gap-2 pt-2 border-t border-stone-100">
+                <button onclick="filterCategory('All')" data-cat="All"
+                    class="cat-btn bg-emerald-700 text-white px-4 py-2 rounded-full text-xs font-bold shadow transition">All
+                    Products (24)</button>
+                <button onclick="filterCategory('Atta & Rice')" data-cat="Atta & Rice"
+                    class="cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition">Atta
+                    & Rice</button>
+                <button onclick="filterCategory('Dal & Pulses')" data-cat="Dal & Pulses"
+                    class="cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition">Dal
+                    & Pulses</button>
+                <button onclick="filterCategory('Oils & Ghee')" data-cat="Oils & Ghee"
+                    class="cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition">Oils
+                    & Ghee</button>
+                <button onclick="filterCategory('Masale & Dry Fruits')" data-cat="Masale & Dry Fruits"
+                    class="cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition">Khari
+                    Baoli Masale & Dry Fruits</button>
+                <button onclick="filterCategory('Tea & Daily Needs')" data-cat="Tea & Daily Needs"
+                    class="cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition">Tea
+                    & Dairy</button>
+                <button onclick="filterCategory('Snacks & Namkeen')" data-cat="Snacks & Namkeen"
+                    class="cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition">Dilli
+                    Snacks & Namkeen</button>
+                <button onclick="filterCategory('Home & Cleaning')" data-cat="Home & Cleaning"
+                    class="cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition">Home
+                    & Cleaning</button>
+            </div>
+        </div>
+
+        <!-- Product Count Indicator -->
+        <div class="flex items-center justify-between mb-5 text-xs text-stone-500">
+            <span id="product-showing-count">Showing 24 products</span>
+            <span class="font-semibold text-emerald-700">Free Home Delivery on orders above ₹499</span>
+        </div>
+
+        <!-- Full 24-Product Grid -->
+        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+
+        <!-- Can't Find an Item Banner -->
+        <div
+            class="reveal mt-14 bg-emerald-50 border border-emerald-200 rounded-3xl p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div>
+                <h3 class="text-xl font-extrabold text-stone-900">Koi Item List Mein Nahi Dikha?</h3>
+                <p class="text-sm text-stone-600 mt-1">
+                    Hamare store mein 1,200+ items available hain. Apni handwritten parchi ya extra samaan seedha
+                    WhatsApp par bhejein!
+                </p>
+            </div>
+            <button onclick="quickOrderItem('Custom Item / Parchi Request from Products Page', 0, 'Custom List')"
+                class="bg-green-600 hover:bg-green-700 text-white font-bold px-6 py-3.5 rounded-xl shadow shrink-0 transition">
+                📲 Send Custom List on WhatsApp
+            </button>
+        </div>
+    </section>
+
+    <div id="footer-placeholder"></div>
+    <script src="app.js"></script>
+</body>
+
+</html>
