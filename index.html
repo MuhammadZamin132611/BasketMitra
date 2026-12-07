@@ -16,23 +16,25 @@
                 <div
                         class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-20 grid md:grid-cols-2 gap-10 items-center">
                         <div class="reveal">
-                                <span
+                                <span data-i18n="hero_badge"
                                         class="inline-block bg-amber-500/20 border border-amber-400/40 text-amber-200 text-xs font-bold px-3 py-1 rounded-full mb-4">
                                         🚚 45-Minute Express Delivery • Lajpat Nagar, GK, South Ex, Saket & More
                                 </span>
-                                <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">
+                                <h1 data-i18n="hero_title" class="text-4xl md:text-5xl font-extrabold leading-tight">
                                         Ghar Ka Raashan, Ab Seedha <span class="text-amber-300">WhatsApp</span> Par!
                                 </h1>
-                                <p class="mt-4 text-emerald-100 text-base md:text-lg leading-relaxed">
+                                <p data-i18n="hero_desc"
+                                        class="mt-4 text-emerald-100 text-base md:text-lg leading-relaxed">
                                         Fresh Khari Baoli masale, MP Sharbati Chakki Atta, Naya Bazaar pulses, and
                                         cold-pressed oils delivered straight from Basket Mitra to your doorstep.
                                 </p>
                                 <div class="mt-7 flex flex-wrap gap-4">
-                                        <a href="#catalog"
+                                        <a href="#catalog" data-i18n="hero_cta_shop"
                                                 class="bg-amber-500 hover:bg-amber-600 text-stone-950 font-bold px-6 py-3.5 rounded-xl shadow-lg transition">
                                                 Shop 16+ Ration Items
                                         </a>
-                                        <button onclick="quickOrderItem('Handwritten Parchi / Custom List Order', 0, 'Custom List')"
+                                        <button data-i18n="hero_cta_parchi"
+                                                onclick="quickOrderItem('Handwritten Parchi / Custom List Order', 0, 'Custom List')"
                                                 class="bg-green-600 hover:bg-green-500 text-white font-semibold px-6 py-3.5 rounded-xl shadow transition">
                                                 📲 Send Parchi Photo on WhatsApp
                                         </button>
@@ -87,14 +89,17 @@
         <section id="catalog" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
                 <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6 reveal">
                         <div>
-                                <h2 class="text-2xl md:text-3xl font-extrabold text-stone-900">Basket Mitra Grocery
+                                <h2 data-i18n="catalog_title"
+                                        class="text-2xl md:text-3xl font-extrabold text-stone-900">Basket Mitra Grocery
                                         Catalog</h2>
-                                <p class="text-stone-500 text-sm mt-1">Wholesale Delhi mandi rates • Fresh weekly stock
+                                <p data-i18n="catalog_sub" class="text-stone-500 text-sm mt-1">Wholesale Delhi mandi
+                                        rates • Fresh weekly stock
                                 </p>
                         </div>
-                        <input id="product-search" oninput="renderProducts()" type="text"
-                                placeholder="Search atta, dal, ghee, chai, badam..."
+                        <input id="product-search" data-i18n-placeholder="search_placeholder" oninput="renderProducts()"
+                                type="text" placeholder="Search atta, dal, ghee, chai, badam..."
                                 class="w-full md:w-80 border border-stone-300 bg-white rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-emerald-600">
+
                 </div>
 
                 <!-- Category Filter Buttons -->
@@ -125,7 +130,7 @@
                 </div>
 
                 <div class="mt-9 text-center reveal">
-                        <a href="products.html"
+                        <a href="products.html" data-i18n="view_all_btn"
                                 class="inline-flex items-center gap-2 bg-stone-900 hover:bg-stone-800 text-white font-bold text-sm px-7 py-3.5 rounded-xl shadow transition">
                                 View All 24 Products & Categories →
                         </a>

@@ -5,7 +5,10 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Contact Us | Basket Mitra</title>
-        <script src="https://cdn.tailwindcss.com"></script>
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Noto+Sans+Arabic:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap"
+                rel="stylesheet">
 </head>
 
 <body class="bg-stone-50 text-stone-800 font-sans">
@@ -15,23 +18,26 @@
                 <div class="grid md:grid-cols-2 gap-10 items-start">
                         <!-- Left Column: Store Info + Map -->
                         <div class="reveal space-y-6">
-                                <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Open 365 Days
-                                        • 7:00 AM to 10:30 PM</span>
-                                <h1 class="text-3xl md:text-4xl font-extrabold text-stone-900">Visit Our Lajpat Nagar
-                                        Store or Message on WhatsApp</h1>
+                                <span data-i18n="store_hours"
+                                        class="text-xs font-bold uppercase tracking-wider text-emerald-700">Open Daily:
+                                        7:00 AM – 10:30 PM</span>
+                                <h1 data-i18n="contact_title"
+                                        class="text-3xl md:text-4xl font-extrabold text-stone-900">
+                                        Visit Our Lajpat Nagar Store or Message on WhatsApp
+                                </h1>
                                 <p class="text-stone-600 text-sm leading-relaxed">
                                         Need a specific brand, imported spice, or urgent home delivery? Send your
-                                        grocery list directly to Basket Mitra's counter WhatsApp and get an instant bill
-                                        estimate.
+                                        grocery list directly to <strong data-i18n="brand_name">Basket Mitra</strong>'s
+                                        counter WhatsApp and get an instant bill estimate.
                                 </p>
 
                                 <div
                                         class="bg-white p-6 rounded-2xl border border-stone-200 space-y-3 text-sm shadow-sm">
-                                        <p><strong>📍 Main Flagship Store:</strong> Shop No. 14, Central Market, Near
-                                                Dolma Aunty Momos Lane, Lajpat Nagar II, New Delhi - 110024</p>
+                                        <p><strong>📍 Address:</strong> <span data-i18n="store_address">Shop No. 14,
+                                                        Central Market, Lajpat Nagar II, New Delhi - 110024</span></p>
                                         <p><strong>🚇 Nearest Metro Station:</strong> Lajpat Nagar Metro (Pink & Violet
                                                 Line, Gate No. 5 — 3 Mins Walk)</p>
-                                        <p><strong>📞 Counter Phone & WhatsApp:</strong> +91 12345 XXXXX / 011-2984XXXX
+                                        <p><strong>📞 Counter Phone & WhatsApp:</strong> +91 98765 43210 / 011-2984XXXX
                                         </p>
                                         <p><strong>💳 Accepted Payments:</strong> Paytm, Google Pay, PhonePe,
                                                 Credit/Debit Cards, Sodexo/Pluxee & Cash on Delivery</p>
@@ -85,7 +91,7 @@
                                                                 class="block text-xs font-bold text-stone-600 uppercase mb-1">Order
                                                                 Type</label>
                                                         <select id="c-type"
-                                                                class="w-full border border-stone-300 rounded-xl px-3.5 py-2.5 text-sm">
+                                                                class="w-full border border-stone-300 rounded-xl px-3.5 py-2.5 text-sm bg-white">
                                                                 <option value="Home Delivery Order">Home Delivery Order
                                                                 </option>
                                                                 <option value="Monthly Ration List">Monthly Ration List
@@ -108,7 +114,7 @@
 
                                         <button type="submit"
                                                 class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3.5 rounded-xl shadow transition">
-                                                📲 Send List Directly to Basket Mitra WhatsApp
+                                                📲 <span data-i18n="send_whatsapp_btn">Send Order on WhatsApp</span>
                                         </button>
                                 </form>
 
@@ -142,8 +148,9 @@
                         const loc = document.getElementById("c-locality").value.trim();
                         const type = document.getElementById("c-type").value;
                         const msg = document.getElementById("c-msg").value.trim();
+                        const langTag = (typeof currentLang !== "undefined" ? currentLang : "en").toUpperCase();
 
-                        const text = `*New ${type} - Basket Mitra*\n*Name:* ${name}\n*Phone:* ${phone}\n*Area:* ${loc}\n\n*List / Details:*\n${msg}`;
+                        const text = `*New ${type} - Basket Mitra* (${langTag})\n*Name:* ${name}\n*Phone:* ${phone}\n*Area:* ${loc}\n\n*List / Details:*\n${msg}`;
                         window.open(`https://wa.me/${STORE_WHATSAPP}?text=${encodeURIComponent(text)}`, "_blank");
                 }
         </script>
