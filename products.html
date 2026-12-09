@@ -5,11 +5,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>All Products | Basket Mitra Delhi Kirana</title>
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link
-        href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Noto+Sans+Arabic:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap"
-        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
 
 <body class="bg-stone-50 text-stone-800 font-sans">
@@ -20,18 +16,18 @@
         <div
             class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row md:items-center justify-between gap-6 reveal">
             <div>
-                <span data-i18n="brand_sub" class="text-xs font-bold uppercase tracking-wider text-amber-300">Lajpat
-                    Nagar • Free Delivery</span>
-                <h1 data-i18n="catalog_title" class="text-3xl md:text-4xl font-extrabold mt-1">Basket Mitra Grocery
-                    Catalog</h1>
-                <p data-i18n="catalog_sub" class="text-emerald-100 text-sm mt-2 max-w-2xl">
-                    Wholesale Delhi mandi rates • Fresh weekly stock
+                <span class="text-xs font-bold uppercase tracking-wider text-amber-300">Basket Mitra Full Store • 24+
+                    Essentials</span>
+                <h1 class="text-3xl md:text-4xl font-extrabold mt-1">All Kirana & Daily Ration Products</h1>
+                <p class="text-emerald-100 text-sm mt-2 max-w-2xl">
+                    Add items to your digital Tokri or click WhatsApp on any product for instant single-item delivery
+                    across Delhi.
                 </p>
             </div>
             <div class="flex items-center gap-3 shrink-0">
                 <button onclick="toggleCartDrawer()"
                     class="bg-amber-500 hover:bg-amber-600 text-stone-950 font-bold px-5 py-3 rounded-xl text-sm shadow transition">
-                    🛒 <span data-i18n="tokri_label">Basket</span>
+                    🛒 View Tokri & Checkout
                 </button>
             </div>
         </div>
@@ -41,12 +37,12 @@
     <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
         <div class="bg-white p-5 rounded-2xl border border-stone-200 shadow-sm mb-8 reveal space-y-4">
             <div class="flex flex-col md:flex-row gap-4 justify-between">
-                <input id="product-search" data-i18n-placeholder="search_placeholder" oninput="renderProducts()"
-                    type="text" placeholder="Search atta, dal, ghee, chai, almonds..."
+                <input id="product-search" oninput="renderProducts()" type="text"
+                    placeholder="Search atta, dal, ghee, paneer, namkeen, surf, chai..."
                     class="w-full md:w-96 border border-stone-300 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-emerald-600">
 
                 <div class="flex items-center gap-3">
-                    <label for="sort-products" class="text-xs font-bold text-stone-500 uppercase">Sort:</label>
+                    <label for="sort-products" class="text-xs font-bold text-stone-500 uppercase">Sort By:</label>
                     <select id="sort-products" onchange="renderProducts()"
                         class="border border-stone-300 rounded-xl px-3.5 py-2.5 text-sm bg-white focus:outline-none focus:border-emerald-600">
                         <option value="default">Featured (Delhi Bestsellers)</option>
@@ -88,8 +84,8 @@
 
         <!-- Product Count Indicator -->
         <div class="flex items-center justify-between mb-5 text-xs text-stone-500">
-            <span id="product-showing-count">Showing 24 of 24 products</span>
-            <span class="font-semibold text-emerald-700">Free Home Delivery above ₹499</span>
+            <span id="product-showing-count">Showing 24 products</span>
+            <span class="font-semibold text-emerald-700">Free Home Delivery on orders above ₹499</span>
         </div>
 
         <!-- Full 24-Product Grid -->
@@ -107,7 +103,7 @@
             </div>
             <button onclick="quickOrderItem('Custom Item / Parchi Request from Products Page', 0, 'Custom List')"
                 class="bg-green-600 hover:bg-green-700 text-white font-bold px-6 py-3.5 rounded-xl shadow shrink-0 transition">
-                <span data-i18n="hero_cta_parchi">📲 Send Grocery List on WhatsApp</span>
+                📲 Send Custom List on WhatsApp
             </button>
         </div>
     </section>
