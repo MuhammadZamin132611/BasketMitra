@@ -108,7 +108,7 @@ const GROCERY = [
     name: "MP Sharbati Chakki Atta",
     category: "Atta & Grains",
     unit: "10 Kg Bag",
-    image: "https://placehold.co/600x420/fef3c7/92400e?text=MP+Sharbati+Atta",
+    image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcS0tcDOHtEYY-w5bS9fZTLy5sGto_yB4YgyCGQGYjtjS25tzjpcbehTP6O_Snohaq_NKnCkX4r23wmvc7c",
     desc: "Freshly stone-ground whole wheat flour for soft rotis."
   },
   {
@@ -116,7 +116,7 @@ const GROCERY = [
     name: "India Gate Classic Basmati Rice",
     category: "Atta & Grains",
     unit: "5 Kg Pack",
-    image: "https://placehold.co/600x420/fef3c7/92400e?text=Classic+Basmati+Rice",
+    image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQOQU1_E7az6dt6iCBLRpzjoGg_bdKL7U5W2x1S4G1gG1eRQ9qco5XDqWcB7J7HWwou36ZmgzRSMA1i-HU",
     desc: "Extra-long slender grains ideal for biryani & pulao."
   },
   {
@@ -124,7 +124,7 @@ const GROCERY = [
     name: "Unpolished Arhar (Toor) Dal",
     category: "Dal & Pulses",
     unit: "1 Kg",
-    image: "https://placehold.co/600x420/fef3c7/92400e?text=Unpolished+Arhar+Dal",
+    image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSG2uNOKJduIkMb33vwGW0qQeKut2ZbsySa7M_SYnFq5-gOh89AkLLTnFPTJwdRqGqjf91Ihb7j9b0oMD8",
     desc: "Farm-direct unpolished dal, cooks fast with rich aroma."
   },
   {
@@ -132,7 +132,7 @@ const GROCERY = [
     name: "Kachi Ghani Mustard Oil",
     category: "Oils & Spices",
     unit: "1 Litre",
-    image: "https://placehold.co/600x420/fef3c7/92400e?text=Kachi+Ghani+Mustard+Oil",
+    image: "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQiNR-vpkoUe2O-ZKpx-Q--zaoddfXEfNEfpbLwfWxMILqMLps63pj051IVIP68jFiTWgDXKliqYBIPQxg",
     desc: "Pungent, pure sarson tel for authentic North Indian tadka."
   },
   {
@@ -140,7 +140,7 @@ const GROCERY = [
     name: "Kashmiri Red Rajma",
     category: "Dal & Pulses",
     unit: "1 Kg",
-    image: "https://placehold.co/600x420/fef3c7/92400e?text=Kashmiri+Red+Rajma",
+    image: "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcSOgp3Bbh-iBjj7swOm4RsPNo4is9voZEw7DU3r-PHZnriU0iH5zl1rnKZsxj9fZXmvX0KcKG7Z01TVXEo",
     desc: "Authentic Jammu/Kashmiri red kidney beans, creamy texture."
   },
   {
@@ -148,7 +148,7 @@ const GROCERY = [
     name: "Kabuli Chana (White Chickpeas)",
     category: "Dal & Pulses",
     unit: "1 Kg",
-    image: "https://placehold.co/600x420/fef3c7/92400e?text=Kabuli+Chana",
+    image: "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcRG_rt_mTDvUMGadPlMjZuH3Ac04HQCf3zNnNFiILxSHlZWFNqCSG0z7iBYYKWuUQtgq2_Pz9Q3wRTf1do",
     desc: "Large-grain chickpeas perfect for Dilli style Chole Bhature."
   },
   {
@@ -156,7 +156,7 @@ const GROCERY = [
     name: "Pure Cow Bilona Desi Ghee",
     category: "Oils & Spices",
     unit: "1 Litre Jar",
-    image: "https://placehold.co/600x420/fef3c7/92400e?text=Cow+Desi+Ghee",
+    image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcSixt4GXacTl8khBVg_vxHlzwHY63xD7avi0TIyZaDW6tI7yNgI7raAWnUOQmxzXxZfv-pwpsGQmZOxFKg",
     desc: "Traditional slow-simmered danedar cow ghee."
   },
   {
@@ -164,75 +164,156 @@ const GROCERY = [
     name: "Old Delhi Shahi Garam Masala",
     category: "Oils & Spices",
     unit: "250 g",
-    image: "https://placehold.co/600x420/fef3c7/92400e?text=Shahi+Garam+Masala",
+    image: "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcRF2jqGVZsRAThupTlNmhnl3tAnauEd0IP2fU5KC8u6LSuim6QbPz8BZAs2S8xKMPuneixzO2u-fOXXx2o",
     desc: "Hand-roasted whole spices ground fresh every week."
   }
 ];
 
 const FMCG = [
+  // ==================== PERSONAL CARE & BEAUTY ====================
+  // 1. Bath & Body
   {
     id: 21,
-    name: "Assam Kadak CTC Chai Patti",
-    category: "Tea & Beverages",
-    unit: "500 g",
-    image: "https://placehold.co/600x420/e0f2fe/075985?text=Assam+Kadak+Chai",
-    desc: "Rich colour and strong aroma for your morning adrak chai."
+    name: "Dettol Original Bathing Soap (Pack of 4)",
+    category: "Bath & Body",
+    unit: "4 x 125 g",
+    image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcRgOg2rMLmp3c_B4vMkeTmPW0d3mWI7zqIOlO3IkO7gHfD5I61-hY4GrCJ2mnT7hhmchdPiCksbIoHsKbc",
+    desc: "Antibacterial bathing soaps, moisturizing body wash, liquid handwash, and cooling talcum powder."
   },
   {
     id: 22,
-    name: "Bikaneri Aloo Bhujia Sev",
-    category: "Snacks & Biscuits",
-    unit: "400 g",
-    image: "https://placehold.co/600x420/e0f2fe/075985?text=Aloo+Bhujia+Sev",
-    desc: "Crispy spicy potato & moth dal sev for evening tea."
+    name: "Dettol Liquid Handwash & Body Wash Combo",
+    category: "Bath & Body",
+    unit: "200 ml + 250 ml",
+    image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcS1eT9IA4wSPORo31q7dZaQtXsMLaCOKqXX-qETpOsLcPw2NcvlIOZST38SDSq3Avj6RmnZk9Diou1ohFo",
+    desc: "Gentle germ-protection liquid handwash pump, refreshing shower gel, and soothing talcum powder."
   },
+
+  // 2. Hair Care
   {
     id: 23,
-    name: "Surf Excel Matic Liquid Detergent",
-    category: "Home Care",
-    unit: "1 Litre",
-    image: "https://placehold.co/600x420/e0f2fe/075985?text=Surf+Excel+Matic",
-    desc: "Tough stain removal for washing machines."
+    name: "Herbal Aloe & Amla Shampoo & Conditioner",
+    category: "Hair Care",
+    unit: "340 ml + 180 ml",
+    image: "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcQnXlwqx9o9pO7HaD5IDrEgNSi0humNzh4k5bEieEWogwTzT0b4hZNUOKFGpbtyBDjOMpiNizfMJ15Ie84",
+    desc: "Nourishing shampoos, smooth conditioners, coconut & almond hair oils, serums, and styling gels."
   },
   {
     id: 24,
-    name: "Vim Lemon Dishwash Gel",
-    category: "Home Care",
-    unit: "750 ml",
-    image: "https://placehold.co/600x420/e0f2fe/075985?text=Vim+Dishwash+Gel",
-    desc: "Concentrated lemon gel that cleans utensils easily."
+    name: "Pure Coconut & Almond Hair Oil + Serum",
+    category: "Hair Care",
+    unit: "200 ml + 100 ml",
+    image: "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcQnXlwqx9o9pO7HaD5IDrEgNSi0humNzh4k5bEieEWogwTzT0b4hZNUOKFGpbtyBDjOMpiNizfMJ15Ie84",
+    desc: "Non-sticky hair oils, anti-frizz hair serums, and strong-hold styling gels for daily hair care."
   },
+
+  // 3. Skin Care
   {
     id: 25,
-    name: "Lizol Disinfectant Floor Cleaner",
-    category: "Home Care",
-    unit: "1 Litre",
-    image: "https://placehold.co/600x420/e0f2fe/075985?text=Lizol+Floor+Cleaner",
-    desc: "Citrus fresh floor cleaner safe for marble & tiles."
+    name: "Vitamin C Hydrating Face Wash & Moisturizer",
+    category: "Skin Care",
+    unit: "100 ml + 100 g",
+    image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRDRQ6eN6EXKzj29HxzyvLCVk_FGvdMT6MLrK8HaGycmWDhhuLSHHZZFoH4RsTkrQqdo7UKD2vWY-w48d4",
+    desc: "Deep-cleansing face washes, daily moisturizers, cold creams, body lotions, SPF sunscreens, and lip balms."
   },
   {
     id: 26,
-    name: "Dettol Original Bathing Soap (Pack of 4)",
-    category: "Personal Care",
-    unit: "4 x 125 g",
-    image: "https://placehold.co/600x420/e0f2fe/075985?text=Dettol+Soap+Pack",
-    desc: "Trusted germ protection soap for everyday family hygiene."
+    name: "SPF 50 Sunscreen Lotion & Lip Care Pack",
+    category: "Skin Care",
+    unit: "100 ml + 4.5 g",
+    image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRDRQ6eN6EXKzj29HxzyvLCVk_FGvdMT6MLrK8HaGycmWDhhuLSHHZZFoH4RsTkrQqdo7UKD2vWY-w48d4",
+    desc: "Broad-spectrum sunscreens, nourishing winter creams, cocoa body lotions, and hydrating lip care."
   },
+
+  // 4. Oral Care
   {
     id: 27,
-    name: "Colgate Strong Teeth Toothpaste",
-    category: "Personal Care",
-    unit: "200 g Saver",
-    image: "https://placehold.co/600x420/e0f2fe/075985?text=Colgate+Strong+Teeth",
-    desc: "Calcium boost cavity protection toothpaste."
+    name: "Colgate Strong Teeth Toothpaste Saver Pack",
+    category: "Oral Care",
+    unit: "200 g Pack",
+    image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQ-CNR_BSqJCej4HmMPKGRHgbbsJXjoPyg-a-MKQziy3OWkQVMwI69A7SjE_P66KiMMZuYkk8bFFpvMoA4",
+    desc: "Fluoride & herbal toothpastes, soft-bristle toothbrushes, and fresh mint antibacterial mouthwash."
   },
   {
     id: 28,
-    name: "Britannia Marie Gold Biscuits",
-    category: "Snacks & Biscuits",
-    unit: "250 g Pack",
-    image: "https://placehold.co/600x420/e0f2fe/075985?text=Britannia+Marie+Gold",
-    desc: "Light, crispy tea-time biscuits enriched with vitamins."
+    name: "Soft Toothbrushes (Pack of 4) & Mouthwash",
+    category: "Oral Care",
+    unit: "4 Brushes + 250 ml",
+    image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQ-CNR_BSqJCej4HmMPKGRHgbbsJXjoPyg-a-MKQziy3OWkQVMwI69A7SjE_P66KiMMZuYkk8bFFpvMoA4",
+    desc: "Complete family oral hygiene set with zigzag toothbrushes, toothpaste, and refreshing mouthwash."
+  },
+
+  // 5. Fragrances & Grooming
+  {
+    id: 29,
+    name: "Long-Lasting Deodorant & Body Spray",
+    category: "Fragrances & Grooming",
+    unit: "150 ml Can",
+    image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcS1eT9IA4wSPORo31q7dZaQtXsMLaCOKqXX-qETpOsLcPw2NcvlIOZST38SDSq3Avj6RmnZk9Diou1ohFo",
+    desc: "Refreshing deodorants, pocket perfumes, no-gas body sprays, and daily shaving essentials."
+  },
+  {
+    id: 30,
+    name: "Men's Shaving Foam, Razors & Aftershave",
+    category: "Fragrances & Grooming",
+    unit: "Complete Kit",
+    image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcRgOg2rMLmp3c_B4vMkeTmPW0d3mWI7zqIOlO3IkO7gHfD5I61-hY4GrCJ2mnT7hhmchdPiCksbIoHsKbc",
+    desc: "Smooth shaving foam, twin/triple-blade razors, aftershave splash, and classic perfumes."
+  },
+
+  // ==================== HOME & HOUSEHOLD CARE ====================
+  // 6. Laundry
+  {
+    id: 31,
+    name: "Surf Excel Matic Liquid & Detergent Powder",
+    category: "Laundry",
+    unit: "1 L / 1 Kg",
+    image: "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcQDZ5HfLejvqzACaeM2I2W2xsM_w9BHxyfdmfo2Z1SiALQmWRXOD9-FYJdal6PpvRHIHPPu-IMCRdO4FiM",
+    desc: "High-efficiency detergent powders, Matic liquids, fabric conditioners, and tough stain removers."
+  },
+  {
+    id: 32,
+    name: "Fabric Conditioner & Liquid Stain Remover",
+    category: "Laundry",
+    unit: "860 ml + 500 ml",
+    image: "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcQDZ5HfLejvqzACaeM2I2W2xsM_w9BHxyfdmfo2Z1SiALQmWRXOD9-FYJdal6PpvRHIHPPu-IMCRdO4FiM",
+    desc: "After-wash fabric softeners and oxygen stain removers for bright, fragrant clothes."
+  },
+
+  // 7. Cleaning & Hygiene
+  {
+    id: 33,
+    name: "Vim Lemon Dishwash Gel & Scrub Bars",
+    category: "Cleaning & Hygiene",
+    unit: "750 ml + 3 Bars",
+    image: "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcQ-emlVr-L_QWQttotXu8otQWHsvToM-7MU9QaftZ27TWBFF3WqnlI6KR23t07ue94o3UZmt2vszHSwhwI",
+    desc: "Concentrated dishwashing liquids, anti-bacterial dish bars, and sparkling glass cleaners."
+  },
+  {
+    id: 34,
+    name: "Lizol Floor Cleaner, Toilet Cleaner & Disinfectant",
+    category: "Cleaning & Hygiene",
+    unit: "1 L + 500 ml",
+    image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcRM_UzP-aZysTBC_AyAE1RSTtznOggZ8D70vSvccFJeR_5D9mdigQGwO4QIdp1YAe9iGtgXil1pIBQJMeU",
+    desc: "99.9% germ-kill floor cleaners, toilet bowl cleaners, glass sprays, and multi-surface disinfectants."
+  },
+
+  // 8. Home & Everyday Supplies
+  {
+    id: 35,
+    name: "Room Air Freshener & Mosquito Repellent",
+    category: "Home & Everyday Supplies",
+    unit: "250 ml + Liquid Refill",
+    image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcRM_UzP-aZysTBC_AyAE1RSTtznOggZ8D70vSvccFJeR_5D9mdigQGwO4QIdp1YAe9iGtgXil1pIBQJMeU",
+    desc: "Floral air fresheners, liquid mosquito vaporizers, coils, and fragrant pooja agarbattis."
+  },
+  {
+    id: 36,
+    name: "Pooja Agarbatti, Tissues, Garbage Bags & Matchbox",
+    category: "Home & Everyday Supplies",
+    unit: "Monthly Utility Pack",
+    image: "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcQ-emlVr-L_QWQttotXu8otQWHsvToM-7MU9QaftZ27TWBFF3WqnlI6KR23t07ue94o3UZmt2vszHSwhwI",
+    desc: "Incense sticks (agarbattis), safety matchboxes, facial & kitchen tissues, and biodegradable garbage bags."
   }
 ];
 
