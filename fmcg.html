@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FMCG & Household Essentials | Basket Mitra Delhi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-stone-50 text-stone-800 font-sans">
+    <div id="header-placeholder"></div>
+
+    <section class="bg-gradient-to-r from-sky-900 to-emerald-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-300">Branded Daily Essentials</span>
+            <h1 class="text-3xl md:text-4xl font-extrabold mt-1">FMCG, Tea, Snacks & Home Care</h1>
+            <p class="text-sky-100 text-sm mt-2 max-w-2xl">
+                Tea, biscuits, namkeen, detergents, and personal care products from trusted brands delivered within 45
+                minutes in Delhi.
+            </p>
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        <div class="bg-white p-5 rounded-2xl border border-stone-200 shadow-sm mb-8 reveal space-y-4">
+            <div class="flex flex-col md:flex-row gap-4 justify-between">
+                <input id="product-search" oninput="renderProducts()" type="text"
+                    placeholder="Search chai, biscuits, surf, vim, soap..."
+                    class="w-full md:w-96 border border-stone-300 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-emerald-600">
+                <select id="sort-products" onchange="renderProducts()"
+                    class="border border-stone-300 rounded-xl px-3.5 py-2.5 text-sm bg-white">
+                    <option value="default">Sort: Featured</option>
+                    <option value="low-high">Price: Low to High</option>
+                    <option value="high-low">Price: High to Low</option>
+                    <option value="az">Name: A to Z</option>
+                </select>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-2 border-t border-stone-100">
+                <button onclick="filterCategory('All')" data-cat="All"
+                    class="cat-btn bg-emerald-700 text-white px-4 py-2 rounded-full text-xs font-bold shadow transition">All
+                    FMCG</button>
+                <button onclick="filterCategory('Tea & Beverages')" data-cat="Tea & Beverages"
+                    class="cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition">Tea
+                    & Beverages</button>
+                <button onclick="filterCategory('Snacks & Biscuits')" data-cat="Snacks & Biscuits"
+                    class="cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition">Snacks
+                    & Biscuits</button>
+                <button onclick="filterCategory('Home Care')" data-cat="Home Care"
+                    class="cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition">Home
+                    Care</button>
+                <button onclick="filterCategory('Personal Care')" data-cat="Personal Care"
+                    class="cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition">Personal
+                    Care</button>
+            </div>
+        </div>
+
+        <p id="product-showing-count" class="text-xs text-stone-500 mb-5"></p>
+        <div id="product-grid" data-section="FMCG" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+    </section>
+
+    <div id="footer-placeholder"></div>
+    <script src="app.js"></script>
+</body>
+
+</html>
