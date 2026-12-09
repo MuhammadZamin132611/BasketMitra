@@ -402,13 +402,13 @@ function highlightActiveNav() {
   });
 }
 
-function setupMobileMenu() {
-  const btn = document.getElementById("mobile-menu-btn");
-  const menu = document.getElementById("mobile-menu");
-  if (btn && menu) {
-    btn.addEventListener("click", () => menu.classList.toggle("hidden"));
-  }
-}
+// function setupMobileMenu() {
+//   const btn = document.getElementById("mobile-menu-btn");
+//   const menu = document.getElementById("mobile-menu");
+//   if (btn && menu) {
+//     btn.addEventListener("click", () => menu.classList.toggle("hidden"));
+//   }
+// }
 
 function updateProductCounts() {
   const totalBtnSpan = document.getElementById("total-products-count");
@@ -609,3 +609,112 @@ function showToast(text) {
   document.body.appendChild(toast);
   setTimeout(() => toast.remove(), 2200);
 }
+
+
+
+
+// menu code
+
+function closeAllMenus() {
+  document.getElementById("mobile-menu")?.classList.add("hidden");
+  document.getElementById("mobile-products-submenu")?.classList.add("hidden");
+  document.getElementById("desktop-products-panel")?.classList.add("hidden");
+  document.getElementById("desktop-products-arrow")?.classList.remove("rotate-180");
+  document.getElementById("cart-drawer")?.classList.add("hidden");
+}
+
+function highlightActiveNav() {
+  const currentPage = window.location.pathname.split("/").pop() || "index.html";
+  const categoryPages = ["dry-fruits.html", "grocery.html", "fmcg.html"];
+
+  document.querySelectorAll(".nav-link").forEach(link => {
+    const href = link.getAttribute("href");
+    const isCurrent = href === currentPage;
+    const isParentProducts = href === "products.html" && categoryPages.includes(currentPage);
+
+    if (isCurrent || isParentProducts) {
+      link.classList.add("text-emerald-700", "font-bold", "border-b-2", "border-emerald-600");
+    }
+  });
+
+  document.querySelectorAll(".nav-sublink").forEach(link => {
+    if (link.getAttribute("href") === currentPage) {
+      link.classList.add("bg-emerald-50", "text-emerald-800", "font-bold");
+    }
+  });
+}
+
+function setupMobileMenu() {
+  // Always start closed on load
+  closeAllMenus();
+
+  const btn = document.getElementById("mobile-menu-btn");
+  const menu = document.getElementById("mobile-menu");
+  const mobileSubBtn = document.getElementById("mobile-products-toggle");
+  const mobileSubMenu = document.getElementById("mobile-products-submenu");
+
+  const desktopDropdown = document.getElementById("desktop-products-dropdown");
+  const desktopBtn = document.getElementById("desktop-products-btn");
+  const desktopPanel = document.getElementById("desktop-products-panel");
+  const desktopArrow = document.getElementById("desktop-products-arrow");
+
+  // Mobile hamburger toggle
+  if (btn && menu) {
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      menu.classList.toggle("hidden");
+    });
+  }
+
+  // Mobile nested categories toggle
+  if (mobileSubBtn && mobileSubMenu) {
+    mobileSubBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      mobileSubMenu.classList.toggle("hidden");
+    });
+  }
+
+  // Desktop hover + click control
+  if (desktopDropdown && desktopPanel) {
+    desktopDropdown.addEventListener("mouseenter", () => {
+      desktopPanel.classList.remove("hidden");
+      desktopArrow?.classList.add("rotate-180");
+    });
+    desktopDropdown.addEventListener("mouseleave", () => {
+      desktopPanel.classList.add("hidden");
+      desktopArrow?.classList.remove("rotate-180");
+    });
+  }
+
+  if (desktopBtn && desktopPanel) {
+    desktopBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      desktopPanel.classList.toggle("hidden");
+      desktopArrow?.classList.toggle("rotate-180");
+    });
+  }
+
+  // Close menus before navigating to any link
+  document.querySelectorAll("header a").forEach(link => {
+    link.addEventListener("click", () => {
+      closeAllMenus();
+    });
+  });
+
+  // Close menus when clicking/tapping anywhere outside header
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest("header")) {
+      closeAllMenus();
+    }
+  });
+}
+
+// Reset menu state & refresh cart badge when browser restores page from Back/Forward cache
+window.addEventListener("pageshow", () => {
+  closeAllMenus();
+  updateCartUI();
+});
+
+window.addEventListener("pagehide", () => {
+  closeAllMenus();
+});
