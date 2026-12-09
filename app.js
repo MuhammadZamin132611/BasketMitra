@@ -103,69 +103,110 @@ const DRY_FRUITS = [
 ];
 
 const GROCERY = [
+  // 1. Wheat Flour (Atta)
   {
     id: 13,
-    name: "MP Sharbati Chakki Atta",
-    category: "Atta & Grains",
-    unit: "10 Kg Bag",
+    name: "Wheat Flour (Atta) — Aashirvaad & Fortune",
+    category: "Wheat Flour (Atta)",
+    unit: "5 Kg / 10 Kg",
     image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcS0tcDOHtEYY-w5bS9fZTLy5sGto_yB4YgyCGQGYjtjS25tzjpcbehTP6O_Snohaq_NKnCkX4r23wmvc7c",
-    desc: "Freshly stone-ground whole wheat flour for soft rotis."
+    desc: "Ashirwad & Fortune whole wheat chakki atta available in 5Kg and 10Kg packs."
   },
+
+  // 2. Pulses (Dal)
   {
     id: 14,
-    name: "India Gate Classic Basmati Rice",
-    category: "Atta & Grains",
-    unit: "5 Kg Pack",
-    image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQOQU1_E7az6dt6iCBLRpzjoGg_bdKL7U5W2x1S4G1gG1eRQ9qco5XDqWcB7J7HWwou36ZmgzRSMA1i-HU",
-    desc: "Extra-long slender grains ideal for biryani & pulao."
+    name: "Arhar Dal (Toor)",
+    category: "Pulses (Dal)",
+    unit: "1 Kg / 10 Kg",
+    image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSG2uNOKJduIkMb33vwGW0qQeKut2ZbsySa7M_SYnFq5-gOh89AkLLTnFPTJwdRqGqjf91Ihb7j9b0oMD8",
+    desc: "Unpolished Tata Sampan & Fortune Arhar dal for daily cooking."
   },
   {
     id: 15,
-    name: "Unpolished Arhar (Toor) Dal",
-    category: "Dal & Pulses",
-    unit: "1 Kg",
-    image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSG2uNOKJduIkMb33vwGW0qQeKut2ZbsySa7M_SYnFq5-gOh89AkLLTnFPTJwdRqGqjf91Ihb7j9b0oMD8",
-    desc: "Farm-direct unpolished dal, cooks fast with rich aroma."
+    name: "Chana Dal",
+    category: "Pulses (Dal)",
+    unit: "1 Kg / 5 Kg",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJisa1GD0ycU24z_iEpXZMN7EKnsWpzvTETxHmr5da487wXlcqh9xtEtR0&s=10",
+    desc: "Split Bengal gram (Chana Dal) from Tata Sampan & Fortune."
   },
   {
     id: 16,
-    name: "Kachi Ghani Mustard Oil",
-    category: "Oils & Spices",
-    unit: "1 Litre",
-    image: "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQiNR-vpkoUe2O-ZKpx-Q--zaoddfXEfNEfpbLwfWxMILqMLps63pj051IVIP68jFiTWgDXKliqYBIPQxg",
-    desc: "Pungent, pure sarson tel for authentic North Indian tadka."
+    name: "Moong Dal",
+    category: "Pulses (Dal)",
+    unit: "1 Kg / 10 Kg",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPdFs6eEZ8qtV8edWUErhRubo9e2fDqG4BdnKENRISZABxqt2wmu1PSwOC&s=10",
+    desc: "Split yellow Moong Dal from Tata Sampan & Fortune, light and easy to digest."
   },
   {
     id: 17,
-    name: "Kashmiri Red Rajma",
-    category: "Dal & Pulses",
-    unit: "1 Kg",
-    image: "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcSOgp3Bbh-iBjj7swOm4RsPNo4is9voZEw7DU3r-PHZnriU0iH5zl1rnKZsxj9fZXmvX0KcKG7Z01TVXEo",
-    desc: "Authentic Jammu/Kashmiri red kidney beans, creamy texture."
+    name: "Moong Sabut (Whole Green Moong)",
+    category: "Pulses (Dal)",
+    unit: "1 Kg / 5 Kg",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHZPsd8Jh7zikbFBdw4r3YuwmcWEYCMdpE7IWaZzN9yd_V-mu4L_ZPFYLf&s=10",
+    desc: "Whole green Moong Sabut rich in protein and fiber."
   },
   {
     id: 18,
-    name: "Kabuli Chana (White Chickpeas)",
-    category: "Dal & Pulses",
-    unit: "1 Kg",
-    image: "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcRG_rt_mTDvUMGadPlMjZuH3Ac04HQCf3zNnNFiILxSHlZWFNqCSG0z7iBYYKWuUQtgq2_Pz9Q3wRTf1do",
-    desc: "Large-grain chickpeas perfect for Dilli style Chole Bhature."
+    name: "Kala Chana",
+    category: "Pulses (Dal)",
+    unit: "1 Kg / 10 Kg",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVyAlwpd0HWMeUNxhOWzG_6D276lN1WlxwZQ30vVuMfgdDYvat2cviCTHf&s=10",
+    desc: "Bold desi brown/black Kala Chana from Tata Sampan & Fortune."
   },
   {
     id: 19,
-    name: "Pure Cow Bilona Desi Ghee",
-    category: "Oils & Spices",
-    unit: "1 Litre Jar",
-    image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcSixt4GXacTl8khBVg_vxHlzwHY63xD7avi0TIyZaDW6tI7yNgI7raAWnUOQmxzXxZfv-pwpsGQmZOxFKg",
-    desc: "Traditional slow-simmered danedar cow ghee."
+    name: "Rajma",
+    category: "Pulses (Dal)",
+    unit: "1 Kg / 10 Kg",
+    image: "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcSOgp3Bbh-iBjj7swOm4RsPNo4is9voZEw7DU3r-PHZnriU0iH5zl1rnKZsxj9fZXmvX0KcKG7Z01TVXEo",
+    desc: "Premium Rajma from Tata Sampan & Fortune for Dilli style Rajma Chawal."
   },
+
+  // 3. Rice
   {
     id: 20,
-    name: "Old Delhi Shahi Garam Masala",
-    category: "Oils & Spices",
-    unit: "250 g",
+    name: "Rice — India Gate & Fortune",
+    category: "Rice",
+    unit: "1 Kg / 2 Kg / 5 Kg",
+    image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQOQU1_E7az6dt6iCBLRpzjoGg_bdKL7U5W2x1S4G1gG1eRQ9qco5XDqWcB7J7HWwou36ZmgzRSMA1i-HU",
+    desc: "India Gate & Fortune long-grain Basmati rice in 1Kg, 2Kg, and 5Kg packs."
+  },
+  {
+    id: 21,
+    name: "Sugar",
+    category: "Sugar & Salt",
+    unit: "1 Kg Pack",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjKbLbFZGHMHaj0faikZoz9LDxLXbO6OQZdkcc2fcbN4tnSku24agL8rQ&s=10",
+    desc: "Fine crystal 1Kg white sugar packs from Dhampur and reputed local mills."
+  },
+
+  // 5. Spices
+  {
+    id: 22,
+    name: "Spices",
+    category: "Spices",
+    unit: "100 g / 250 g",
     image: "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcRF2jqGVZsRAThupTlNmhnl3tAnauEd0IP2fU5KC8u6LSuim6QbPz8BZAs2S8xKMPuneixzO2u-fOXXx2o",
-    desc: "Hand-roasted whole spices ground fresh every week."
+    desc: "Haldi, Dhanya, Mirch, Garam Masala, and Kitchen King from MDH, Everest & Catch."
+  },
+
+  // 6. Edible Oil
+  {
+    id: 23,
+    name: "Edible Oil",
+    category: "Edible Oil",
+    unit: "1 Litre Pouch",
+    image: "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQiNR-vpkoUe2O-ZKpx-Q--zaoddfXEfNEfpbLwfWxMILqMLps63pj051IVIP68jFiTWgDXKliqYBIPQxg",
+    desc: "Fortune & Dhara mustard and refined cooking oils."
+  },
+  {
+    id: 25,
+    name: "Tata Salt — Iodized Vacuum Evaporated",
+    category: "Sugar & Salt",
+    unit: "1 Kg Pack",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSu2UwvBBAh9u4eUxo-26STQ5Xz_jlIV8C_0HV7wzkL3E3k43p5j1H7uByJ&s=10",
+    desc: "Pure, free-flowing iodized Tata Salt 1Kg pack."
   }
 ];
 
