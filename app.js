@@ -2,53 +2,157 @@ const STORE_WHATSAPP = "919910994650"; // Replace with your 10-digit WhatsApp nu
 let cart = JSON.parse(localStorage.getItem("basket_mitra_cart")) || [];
 
 const PRODUCTS = [
-  // Atta, Rice & Grains
-  { id: 1, name: "MP Sharbati Chakki Atta", category: "Atta & Rice", price: 460, unit: "10 Kg Bag", badge: "Bestseller", desc: "Freshly stone-ground whole wheat flour for soft rotis." },
-  { id: 2, name: "India Gate Classic Basmati Rice", category: "Atta & Rice", price: 620, unit: "5 Kg Pack", badge: "Aged 2 Yrs", desc: "Extra-long slender grains ideal for biryani & pulao." },
-  { id: 3, name: "Desi Multigrain Atta (7 Grains)", category: "Atta & Rice", price: 295, unit: "5 Kg Bag", badge: "Healthy", desc: "Wheat, Chana, Oats, Jau, Ragi, Maize & Soyabean blend." },
-  { id: 4, name: "Thick Poha (Flattened Rice)", category: "Atta & Rice", price: 68, unit: "1 Kg", badge: "Fresh Stock", desc: "Clean, dust-free Indori style poha for morning nashta." },
+  {
+    id: 5,
+    name: "Kashmiri Akhrot Giri (Walnut Kernels)",
+    category: "Walnuts & Pistachios",
+    price: 540,
+    unit: "500 g",
+    badge: "Snow White",
+    image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQVgCuuFBjNlwL5zIf2MqTRrl16uMZcYonZukoL47-iaCcnfeuJQDZP19Zo-hVdCAPN-fFhbh459FXvSNw",
+    desc: "Vacuum-packed light halves from Kashmir, zero bitterness."
+  },
+  {
+    id: 1,
+    name: "California Almonds (Badam Giri)",
+    category: "Almonds & Cashews",
+    price: 420,
+    unit: "500 g",
+    badge: "Jumbo Grade",
+    image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcTAo3GuzxYj71N-ix7dNoswy4I_R9xm-bmbAC2EGcjxXbreRwf2FJAZmGqHTIIoEhI3oK_1K3S4xSydzZo",
+    desc: "Crunchy, sweet California almonds packed fresh from Khari Baoli."
+  },
+  {
+    id: 2,
+    name: "Mamra Kashmiri Badam",
+    category: "Almonds & Cashews",
+    price: 890,
+    unit: "250 g",
+    badge: "Rich in Oil",
+    image: "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcSQuqr5999XVMnoQDsqMXpHl13wRgaNZKhv9qqmu0t_M6HBz3a9kry49wyG8lDmKhDgM9vWUprQY4fH_cg",
+    desc: "Authentic high-oil Kashmiri Mamra almonds for daily nutrition."
+  },
+  {
+    id: 3,
+    name: "Goan Whole Cashews (Kaju W240)",
+    category: "Almonds & Cashews",
+    price: 465,
+    unit: "500 g",
+    badge: "Bestseller",
+    image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSUaUw0c5_Jn7R52RF9-U9X7T-8gfR1lJMfUIpLsfYTxiXzRFHdV8s68HtcHY8BphlQHmyF_PMZgisShpY",
+    desc: "Large, creamy whole white cashews for snacking and sweets."
+  },
+  {
+    id: 4,
+    name: "Roasted Salted Cashews (Kaju)",
+    category: "Almonds & Cashews",
+    price: 510,
+    unit: "500 g",
+    badge: "Party Snack",
+    image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQ-1XKDRAUiGnUgOZ9ueHcDErneVQu_PBxNWlDWBfSXsadEO_2RqTcxd5AbbW9B2vefmV_-Bm_fMhkHz5w",
+    desc: "Lightly roasted in rock salt for a crisp evening crunch."
+  },
+  {
+    id: 6,
+    name: "Iranian Roasted Salted Pista",
+    category: "Walnuts & Pistachios",
+    price: 580,
+    unit: "500 g",
+    badge: "Open Shell",
+    image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQUZ_BSjOcozyqWTVhxhC-3UV7ORmqn8HtJ97tOVSZoppoVCvf-GbBgkXV1U5L8jK-wNw0tcPtrJQpeaj0",
+    desc: "Naturally opened jumbo pistachios roasted with Himalayan salt."
+  },
+  {
+    id: 7,
+    name: "Peeled Green Pista Kernels",
+    category: "Walnuts & Pistachios",
+    price: 720,
+    unit: "250 g",
+    badge: "Mithai Grade",
+    image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcT5CwN6iwX1Rfo66S6hxHleHna-9qZidoqXl75OrHqgbxJwE_qXB8oBxGmK8lCGt4Yh6hJbch26PuIhSEg",
+    desc: "Vibrant green pistachio kernels ideal for kheer, halwa & garnishing."
+  },
 
-  // Dal & Pulses
-  { id: 5, name: "Unpolished Arhar (Toor) Dal", category: "Dal & Pulses", price: 158, unit: "1 Kg", badge: "Naya Bazaar", desc: "Farm-direct unpolished dal, cooks fast with rich aroma." },
-  { id: 6, name: "Kabuli Chana (White Chickpeas)", category: "Dal & Pulses", price: 145, unit: "1 Kg", badge: "Bold Size", desc: "Large-grain chickpeas perfect for Dilli style Chole Bhature." },
-  { id: 7, name: "Kashmiri Red Rajma", category: "Dal & Pulses", price: 165, unit: "1 Kg", badge: "Sunday Special", desc: "Authentic Jammu/Kashmiri red kidney beans, creamy texture." },
-  { id: 8, name: "Green Moong Dal Chilka", category: "Dal & Pulses", price: 132, unit: "1 Kg", badge: "High Protein", desc: "Split green gram with skin, easy to digest." },
+  // Raisins, Figs & Dates
+  {
+    id: 8,
+    name: "Afghani Green Kishmish (Raisins)",
+    category: "Raisins, Figs & Dates",
+    price: 210,
+    unit: "500 g",
+    badge: "Seedless",
+    image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQHw8EXqn6em_c1ob1zLLkVYn0ebM4qn-QS3ytlNs5H9BSuf79kBS7IRlnxv71WDLg9vzPF53WEh48-PJ8",
+    desc: "Long, naturally sweet green raisins without artificial polish."
+  },
+  {
+    id: 9,
+    name: "Afghani Anjeer (Dried Figs)",
+    category: "Raisins, Figs & Dates",
+    price: 650,
+    unit: "500 g",
+    badge: "Jumbo Soft",
+    image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRxOwpqMnbKxS78KYMym8XW59qiGemJtoj2X9G8T4oBDcrXWJDAwQ3y-tXuluxE6s4ey8k_9cq0z9-GxLg",
+    desc: "Soft, fiber-rich dried figs strung traditionally."
+  },
+  {
+    id: 10,
+    name: "Kimia Soft Dates (Khajoor)",
+    category: "Raisins, Figs & Dates",
+    price: 185,
+    unit: "500 g",
+    badge: "Melt-in-Mouth",
+    image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSJGBnnDuofT2K34QacAgRT34bL1SEyL0rSdfOw-7wQ4bXmwBR-REVRrcXu_yUaUatqmk6P8_sDkM3RvmA",
+    desc: "Dark, juicy Iranian Kimia dates packed with natural iron."
+  },
 
-  // Oils & Desi Ghee
-  { id: 9, name: "Kachi Ghani Mustard Oil", category: "Oils & Ghee", price: 165, unit: "1 Litre", badge: "Cold Pressed", desc: "Pungent, pure sarson tel for authentic North Indian tadka." },
-  { id: 10, name: "Pure Cow Bilona Desi Ghee", category: "Oils & Ghee", price: 640, unit: "1 Litre Jar", badge: "Pure A2", desc: "Traditional slow-simmered danedar cow ghee." },
-  { id: 11, name: "Fortune Sunlite Refined Oil", category: "Oils & Ghee", price: 138, unit: "1 Litre Pouch", badge: "Daily Use", desc: "Light sunflower oil fortified with Vitamin A & D." },
-
-  // Khari Baoli Masale & Dry Fruits
-  { id: 12, name: "Old Delhi Shahi Garam Masala", category: "Masale & Dry Fruits", price: 140, unit: "250 g", badge: "Khari Baoli", desc: "Hand-roasted whole spices ground fresh every week." },
-  { id: 13, name: "Salem Haldi (Turmeric) Powder", category: "Masale & Dry Fruits", price: 95, unit: "500 g", badge: "High Curcumin", desc: "Vibrant natural yellow colour with zero artificial dye." },
-  { id: 14, name: "California Almonds (Badam Giri)", category: "Masale & Dry Fruits", price: 420, unit: "500 g", badge: "Crunchy", desc: "Premium jumbo grade almonds in airtight pack." },
-  { id: 15, name: "Goan Whole Cashews (Kaju W240)", category: "Masale & Dry Fruits", price: 465, unit: "500 g", badge: "Premium", desc: "Sweet, crunchy whole white cashews for snacks & sweets." },
-
-  // Tea & Dairy
-  { id: 16, name: "Assam Kadak CTC Chai Patti", category: "Tea & Daily Needs", price: 240, unit: "500 g", badge: "Strong Taste", desc: "Rich colour and strong aroma for your morning adrak chai." },
-  { id: 17, name: "Sulphur-Free White Sugar", category: "Tea & Daily Needs", price: 48, unit: "1 Kg", badge: "Clean", desc: "Fine crystal sugar free from harmful sulphur." },
-  { id: 18, name: "Fresh Malai Paneer (Amul / Mother Dairy)", category: "Tea & Daily Needs", price: 92, unit: "200 g", badge: "Chilled", desc: "Soft, fresh dairy paneer delivered in insulated bags." },
-
-  // Snacks & Namkeen
-  { id: 19, name: "Bikaneri Aloo Bhujia Sev", category: "Snacks & Namkeen", price: 115, unit: "400 g", badge: "Chai Time", desc: "Crispy spicy potato & moth dal sev for evening tea." },
-  { id: 20, name: "Haldiram's Punjabi Tadka Mixture", category: "Snacks & Namkeen", price: 95, unit: "400 g", badge: "Dilli Favourite", desc: "Tangy, crunchy namkeen blend with peanuts & spices." },
-  { id: 21, name: "Roasted Salted Makhana (Fox Nuts)", category: "Snacks & Namkeen", price: 185, unit: "200 g", badge: "Guilt-Free", desc: "Crunchy Bihari makhana lightly roasted in rock salt." },
-
-  // Home & Cleaning
-  { id: 22, name: "Surf Excel Matic Liquid Detergent", category: "Home & Cleaning", price: 235, unit: "1 Litre", badge: "Top Load", desc: "Tough stain removal for washing machines." },
-  { id: 23, name: "Vim Lemon Dishwash Gel", category: "Home & Cleaning", price: 110, unit: "750 ml", badge: "Grease Cutter", desc: "Concentrated lemon gel that cleans utensils easily." },
-  { id: 24, name: "Lizol Disinfectant Floor Cleaner", category: "Home & Cleaning", price: 198, unit: "1 Litre", badge: "99.9% Germs", desc: "Citrus fresh floor cleaner safe for marble & tiles." }
+  // Seeds, Berries & Mixes
+  {
+    id: 11,
+    name: "Khari Baoli Royal Panchmeva Mix",
+    category: "Seeds & Trail Mix",
+    price: 495,
+    unit: "500 g",
+    badge: "Daily Immunity",
+    image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQ58Zp52OfhXqYxUqLkKYWu4gkDwYatil1330XJz6fqQJsxh8pGf-lLu9y6eZ8x20giO-ivJ2x9-LnFHvo",
+    desc: "Balanced blend of Badam, Kaju, Kishmish, Akhrot & Pista."
+  },
+  {
+    id: 12,
+    name: "Roasted Makhana & Pumpkin Seed Mix",
+    category: "Seeds & Trail Mix",
+    price: 240,
+    unit: "250 g",
+    badge: "Guilt-Free",
+    image: "https://www.myweekendkitchen.in/wp-content/uploads/2019/03/roasted_makhana_foxnuts-500x500.jpg",
+    desc: "Crunchy Bihari makhana tossed with roasted pumpkin & sunflower seeds."
+  }
 ];
 
 let activeCategory = "All";
 
 document.addEventListener("DOMContentLoaded", async () => {
   await loadSharedLayout();
+  updateProductCounts();
   renderProducts();
   initAnimations();
   updateCartUI();
 });
+
+function updateProductCounts() {
+  const total = PRODUCTS.length;
+
+  // Updates the "View All X Products & Categories" button on index.html
+  const totalBtnSpan = document.getElementById("total-products-count");
+  if (totalBtnSpan) {
+    totalBtnSpan.textContent = total;
+  }
+
+  // Optional: also keeps the "All" category filter button count accurate
+  const allCatBtn = document.querySelector('.cat-btn[data-cat="All"]');
+  if (allCatBtn) {
+    allCatBtn.textContent = `All Dry Fruits (${total})`;
+  }
+}
 
 async function loadSharedLayout() {
   try {
@@ -108,7 +212,10 @@ function renderProducts() {
 
   let filtered = PRODUCTS.filter(p => {
     const matchCat = activeCategory === "All" || p.category === activeCategory;
-    const matchSearch = p.name.toLowerCase().includes(searchVal) || p.desc.toLowerCase().includes(searchVal) || p.category.toLowerCase().includes(searchVal);
+    const matchSearch =
+      p.name.toLowerCase().includes(searchVal) ||
+      p.desc.toLowerCase().includes(searchVal) ||
+      p.category.toLowerCase().includes(searchVal);
     return matchCat && matchSearch;
   });
 
@@ -116,28 +223,43 @@ function renderProducts() {
   else if (sortVal === "high-low") filtered.sort((a, b) => b.price - a.price);
   else if (sortVal === "az") filtered.sort((a, b) => a.name.localeCompare(b.name));
 
-  // Limit to 8 items on Home Page when data-limit="8" is set
   const displayed = limit > 0 ? filtered.slice(0, limit) : filtered;
 
   const countLabel = document.getElementById("product-showing-count");
   if (countLabel) countLabel.textContent = `Showing ${displayed.length} of ${PRODUCTS.length} products`;
 
   if (displayed.length === 0) {
-    grid.innerHTML = `<div class="col-span-full text-center py-12 text-stone-500">Koi item nahi mila. Dusra naam search karein ya WhatsApp par list bhejein!</div>`;
+    grid.innerHTML = `<div class="col-span-full text-center py-12 text-stone-500">Koi dry fruit nahi mila. Dusra naam search karein ya WhatsApp par list bhejein!</div>`;
     return;
   }
 
   grid.innerHTML = displayed.map(p => `
-    <div class="bg-white rounded-2xl border border-stone-200 p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+    <div class="group bg-white rounded-2xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition flex flex-col justify-between">
       <div>
-        <div class="flex items-center justify-between gap-2">
-          <span class="text-[11px] font-bold text-amber-700 bg-amber-100 px-2.5 py-0.5 rounded">${p.category}</span>
-          <span class="text-[10px] font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">${p.badge}</span>
+        <!-- Product Image -->
+        <div class="relative h-48 bg-stone-100 overflow-hidden">
+          <img
+            src="${p.image}"
+            alt="${p.name}"
+            loading="lazy"
+            onerror="this.onerror=null;this.src='https://placehold.co/600x400/ecfdf5/065f46?text=${encodeURIComponent(p.name)}';"
+            class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+          />
+          <span class="absolute top-3 left-3 text-[10px] font-bold text-emerald-900 bg-white/95 backdrop-blur px-2.5 py-1 rounded-full shadow-sm">
+            ${p.badge}
+          </span>
         </div>
-        <h3 class="font-bold text-base text-stone-900 mt-3">${p.name}</h3>
-        <p class="text-xs text-stone-500 mt-1 leading-relaxed">${p.desc}</p>
+
+        <!-- Product Info -->
+        <div class="p-5 pb-0">
+          <span class="text-[11px] font-bold text-amber-700 bg-amber-100 px-2.5 py-0.5 rounded">${p.category}</span>
+          <h3 class="font-bold text-base text-stone-900 mt-2.5">${p.name}</h3>
+          <p class="text-xs text-stone-500 mt-1 leading-relaxed">${p.desc}</p>
+        </div>
       </div>
-      <div class="mt-5 pt-4 border-t border-stone-100">
+
+      <!-- Price & Actions -->
+      <div class="p-5 pt-4 mt-4 border-t border-stone-100">
         <div class="flex items-center justify-between mb-3">
           <span class="text-xl font-extrabold text-emerald-700">₹${p.price}</span>
           <span class="text-xs font-medium text-stone-500">${p.unit}</span>

@@ -101,22 +101,19 @@
                 <div class="flex flex-wrap gap-2 mb-8 reveal">
                         <button onclick="filterCategory('All')" data-cat="All"
                                 class="cat-btn bg-emerald-700 text-white px-4 py-2 rounded-full text-xs font-bold shadow transition">All
-                                Items (16)</button>
-                        <button onclick="filterCategory('Atta & Rice')" data-cat="Atta & Rice"
-                                class="cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition">Atta
-                                & Rice</button>
-                        <button onclick="filterCategory('Dal & Pulses')" data-cat="Dal & Pulses"
-                                class="cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition">Dal
-                                & Pulses</button>
-                        <button onclick="filterCategory('Oils & Ghee')" data-cat="Oils & Ghee"
-                                class="cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition">Oils
-                                & Ghee</button>
-                        <button onclick="filterCategory('Masale & Dry Fruits')" data-cat="Masale & Dry Fruits"
-                                class="cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition">Khari
-                                Baoli Masale & Dry Fruits</button>
-                        <button onclick="filterCategory('Tea & Daily Needs')" data-cat="Tea & Daily Needs"
-                                class="cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition">Tea
-                                & Daily Needs</button>
+                                Dry Fruits (12)</button>
+                        <button onclick="filterCategory('Walnuts & Pistachios')" data-cat="Walnuts & Pistachios"
+                                class="cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition">Walnuts
+                                & Pistachios</button>
+                        <button onclick="filterCategory('Almonds & Cashews')" data-cat="Almonds & Cashews"
+                                class="cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition">Almonds
+                                & Cashews</button>
+                        <button onclick="filterCategory('Raisins, Figs & Dates')" data-cat="Raisins, Figs & Dates"
+                                class="cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition">Raisins,
+                                Figs & Dates</button>
+                        <button onclick="filterCategory('Seeds & Trail Mix')" data-cat="Seeds & Trail Mix"
+                                class="cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition">Seeds
+                                & Trail Mix</button>
                 </div>
 
                 <!-- Dynamic Grid (Shows only 8 products on Home Page) -->
@@ -126,7 +123,7 @@
                 <div class="mt-9 text-center reveal">
                         <a href="products.html"
                                 class="inline-flex items-center gap-2 bg-stone-900 hover:bg-stone-800 text-white font-bold text-sm px-7 py-3.5 rounded-xl shadow transition">
-                                View All 24 Products & Categories →
+                                View All <span id="total-products-count"></span> Products & Categories →
                         </a>
                 </div>
         </section>
