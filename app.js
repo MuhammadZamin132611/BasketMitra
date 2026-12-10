@@ -381,16 +381,78 @@ function updateProductCounts() {
   if (totalBtnSpan) totalBtnSpan.textContent = DRY_FRUITS.length;
 }
 
+function renderProducts() {
+  renderAllProductGrids();
+}
+
 function filterCategory(category) {
   activeCategory = category;
+  const targetCat = category.trim().toLowerCase();
+
   document.querySelectorAll(".cat-btn").forEach(btn => {
-    if (btn.dataset.cat === category) {
-      btn.className = "cat-btn bg-emerald-700 text-white px-4 py-2 rounded-full text-xs font-bold shadow transition";
-    } else {
-      btn.className = "cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition";
-    }
+    const isMatch = (btn.dataset.cat || "").trim().toLowerCase() === targetCat;
+    btn.className = isMatch
+      ? "cat-btn bg-emerald-700 text-white px-4 py-2 rounded-full text-xs font-bold shadow transition"
+      : "cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition";
   });
+
   renderAllProductGrids();
+}
+
+const CATEGORY_GROUPS = {
+  "personal care": ["bath & body", "hair care", "skin care", "oral care"],
+  "home care": ["laundry", "cleaning & hygiene", "home & everyday supplies"]
+};
+
+function renderAllProductGrids() {
+  const searchVal = (document.getElementById("product-search")?.value || "").toLowerCase().trim();
+  const sortVal = document.getElementById("sort-products")?.value || "default";
+  const targetCat = (activeCategory || "All").trim().toLowerCase();
+
+  const grids = document.querySelectorAll(".product-grid-target, #product-grid");
+  grids.forEach(grid => {
+    const rawKey = (grid.dataset.section || "All").trim();
+    const sourceList =
+      PRODUCT_LISTS[rawKey] ||
+      PRODUCT_LISTS[rawKey.toUpperCase()] ||
+      PRODUCT_LISTS["All"] ||
+      [];
+    const limit = parseInt(grid.dataset.limit, 10) || 0;
+
+    let filtered = sourceList.filter(p => {
+      const itemCat = (p.category || "").trim().toLowerCase();
+      const groupedCats = CATEGORY_GROUPS[targetCat];
+
+      const matchCat =
+        targetCat === "all" ||
+        itemCat === targetCat ||
+        (groupedCats && groupedCats.includes(itemCat));
+
+      const matchSearch =
+        p.name.toLowerCase().includes(searchVal) ||
+        (p.desc || "").toLowerCase().includes(searchVal) ||
+        itemCat.includes(searchVal);
+
+      return matchCat && matchSearch;
+    });
+
+    if (sortVal === "az") filtered.sort((a, b) => a.name.localeCompare(b.name));
+    else if (sortVal === "za") filtered.sort((a, b) => b.name.localeCompare(a.name));
+
+    const displayed = limit > 0 ? filtered.slice(0, limit) : filtered;
+
+    const countLabel = document.getElementById("product-showing-count");
+    if (countLabel && grids.length === 1) {
+      countLabel.textContent = `Showing ${displayed.length} of ${filtered.length} items`;
+    }
+
+    if (displayed.length === 0) {
+      grid.innerHTML = `<div class="col-span-full text-center py-10 text-stone-500 text-sm">No items found. Try another search or category!</div>`;
+      return;
+    }
+
+    grid.innerHTML = displayed.map((item, idx) => createProductCardHTML(item, idx)).join("");
+  });
 }
 
 function createProductCardHTML(p, index = 0) {
@@ -434,47 +496,6 @@ function createProductCardHTML(p, index = 0) {
   `;
 }
 
-function renderAllProductGrids() {
-  const searchVal = (document.getElementById("product-search")?.value || "").toLowerCase().trim();
-  const sortVal = document.getElementById("sort-products")?.value || "default";
-
-  const grids = document.querySelectorAll(".product-grid-target, #product-grid");
-  grids.forEach(grid => {
-    const listKey = grid.dataset.section || "All";
-    const sourceList = PRODUCT_LISTS[listKey] || PRODUCT_LISTS["All"];
-    const limit = parseInt(grid.dataset.limit, 10) || 0;
-
-    let filtered = sourceList.filter(p => {
-      const matchCat = activeCategory === "All" || p.category === activeCategory;
-      const matchSearch =
-        p.name.toLowerCase().includes(searchVal) ||
-        p.desc.toLowerCase().includes(searchVal) ||
-        p.category.toLowerCase().includes(searchVal);
-      return matchCat && matchSearch;
-    });
-
-    if (sortVal === "az") filtered.sort((a, b) => a.name.localeCompare(b.name));
-    else if (sortVal === "za") filtered.sort((a, b) => b.name.localeCompare(a.name));
-
-    const displayed = limit > 0 ? filtered.slice(0, limit) : filtered;
-
-    const countLabel = document.getElementById("product-showing-count");
-    if (countLabel && grids.length === 1) {
-      countLabel.textContent = `Showing ${displayed.length} of ${filtered.length} items`;
-    }
-
-    if (displayed.length === 0) {
-      grid.innerHTML = `<div class="col-span-full text-center py-10 text-stone-500 text-sm">Koi item nahi mila. Dusra naam search karein!</div>`;
-      return;
-    }
-
-    grid.innerHTML = displayed.map(createProductCardHTML).join("");
-  });
-}
-
-function renderProducts() {
-  renderAllProductGrids();
-}
 
 function initAnimations() {
   const observer = new IntersectionObserver((entries) => {
