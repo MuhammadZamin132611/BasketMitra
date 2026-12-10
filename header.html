@@ -8,7 +8,8 @@
 </head>
 
 <body>
-      <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-stone-200 shadow-sm">
+      <header id="main-header"
+            class="fixed top-0 left-0 right-0 z-40 bg-white/95 backdrop-blur border-b border-stone-200 shadow-sm">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
                   <a href="index.html" class="flex items-center gap-2.5">
                         <span
@@ -16,8 +17,6 @@
                         <div>
                               <span class="font-extrabold text-lg text-stone-900 tracking-tight block leading-none">Basket
                                     Mitra</span>
-                              <!-- <span class="text-[11px] text-amber-600 font-semibold">Premium Dry Fruits • Khari Baoli
-                                    Quality</span> -->
                         </div>
                   </a>
 
@@ -86,7 +85,7 @@
 
             <!-- Mobile Dropdown -->
             <div id="mobile-menu"
-                  class="hidden md:hidden bg-white border-t border-stone-100 px-4 py-3 space-y-2 text-sm font-medium">
+                  class="hidden md:hidden bg-white border-t border-stone-100 px-4 py-3 space-y-2 text-sm font-medium shadow-lg">
                   <a href="index.html" class="nav-link block py-1.5 text-stone-700">Home</a>
 
                   <!-- Mobile Nested Products Menu -->
@@ -116,6 +115,9 @@
                   <a href="contact.html" class="nav-link block py-1.5 text-stone-700">Contact</a>
             </div>
       </header>
+
+      <!-- Spacer so page content starts cleanly below the fixed 64px header -->
+      <div class="h-16"></div>
 
       <!-- Slide-over WhatsApp Cart Drawer -->
       <div id="cart-drawer" class="hidden fixed inset-0 z-50 bg-black/50 flex justify-end">
