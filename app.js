@@ -393,18 +393,26 @@ function filterCategory(category) {
   renderAllProductGrids();
 }
 
-function createProductCardHTML(p) {
+function createProductCardHTML(p, index = 0) {
   const safeName = p.name.replace(/'/g, "\\'");
+  const isPriority = index < 8; // Load first 2 rows immediately
+
   return `
     <div class="group bg-white rounded-2xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition flex flex-col justify-between">
       <div>
-        <div class="relative h-52 bg-white border-b border-stone-100 p-3 flex items-center justify-center overflow-hidden">
+        <div class="relative h-52 bg-stone-100 animate-pulse border-b border-stone-100 p-3 flex items-center justify-center overflow-hidden">
           <img
             src="${p.image}"
             alt="${p.name}"
-            loading="lazy"
-            onerror="this.onerror=null;this.src='https://placehold.co/600x420/ecfdf5/065f46?text=${encodeURIComponent(p.name)}';"
-            class="w-full h-full object-contain group-hover:scale-105 transition duration-500"
+            width="300"
+            height="208"
+            loading="${isPriority ? "eager" : "lazy"}"
+            fetchpriority="${isPriority ? "high" : "low"}"
+            decoding="async"
+            referrerpolicy="no-referrer"
+            onload="this.parentElement.classList.remove('animate-pulse','bg-stone-100');this.parentElement.classList.add('bg-white');this.classList.remove('opacity-0');"
+            onerror="this.onerror=null;this.parentElement.classList.remove('animate-pulse');this.src='https://placehold.co/600x420/ecfdf5/065f46?text=${encodeURIComponent(p.name)}';this.classList.remove('opacity-0');"
+            class="w-full h-full object-contain opacity-0 group-hover:scale-105 transition-all duration-300"
           />
         </div>
         <div class="p-5 pb-0">
