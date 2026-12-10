@@ -218,7 +218,7 @@ const FMCG = [
     name: "Dettol Original Bathing Soap (Pack of 4)",
     category: "Bath & Body",
     unit: "4 x 125 g",
-    image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcRgOg2rMLmp3c_B4vMkeTmPW0d3mWI7zqIOlO3IkO7gHfD5I61-hY4GrCJ2mnT7hhmchdPiCksbIoHsKbc",
+    image: "/images/DettolMegaSuperPackSoapDisplay.png",
     desc: "Antibacterial bathing soaps, moisturizing body wash, liquid handwash, and cooling talcum powder."
   },
   {
@@ -226,7 +226,7 @@ const FMCG = [
     name: "Dettol Liquid Handwash & Body Wash Combo",
     category: "Bath & Body",
     unit: "200 ml + 250 ml",
-    image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcS1eT9IA4wSPORo31q7dZaQtXsMLaCOKqXX-qETpOsLcPw2NcvlIOZST38SDSq3Avj6RmnZk9Diou1ohFo",
+    image: "/images/DettolHandwashComboDisplay.png",
     desc: "Gentle germ-protection liquid handwash pump, refreshing shower gel, and soothing talcum powder."
   },
 
@@ -236,15 +236,15 @@ const FMCG = [
     name: "Herbal Aloe & Amla Shampoo & Conditioner",
     category: "Hair Care",
     unit: "340 ml + 180 ml",
-    image: "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcQnXlwqx9o9pO7HaD5IDrEgNSi0humNzh4k5bEieEWogwTzT0b4hZNUOKFGpbtyBDjOMpiNizfMJ15Ie84",
+    image: "/images/AloeVeraSkincareDuowithFreshBotanicals.png",
     desc: "Nourishing shampoos, smooth conditioners, coconut & almond hair oils, serums, and styling gels."
   },
   {
     id: 24,
-    name: "Pure Coconut & Almond Hair Oil + Serum",
+    name: "Pure Coconut & Almond Hair Oil",
     category: "Hair Care",
     unit: "200 ml + 100 ml",
-    image: "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcQnXlwqx9o9pO7HaD5IDrEgNSi0humNzh4k5bEieEWogwTzT0b4hZNUOKFGpbtyBDjOMpiNizfMJ15Ie84",
+    image: "/images/ParachuteandHairOilBottles.png",
     desc: "Non-sticky hair oils, anti-frizz hair serums, and strong-hold styling gels for daily hair care."
   },
 
@@ -254,7 +254,7 @@ const FMCG = [
     name: "Vitamin C Hydrating Face Wash & Moisturizer",
     category: "Skin Care",
     unit: "100 ml + 100 g",
-    image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRDRQ6eN6EXKzj29HxzyvLCVk_FGvdMT6MLrK8HaGycmWDhhuLSHHZZFoH4RsTkrQqdo7UKD2vWY-w48d4",
+    image: "/images/GarnierVitaminCBrightCompleteSet.png",
     desc: "Deep-cleansing face washes, daily moisturizers, cold creams, body lotions, SPF sunscreens, and lip balms."
   },
   {
@@ -262,7 +262,7 @@ const FMCG = [
     name: "SPF 50 Sunscreen Lotion & Lip Care Pack",
     category: "Skin Care",
     unit: "100 ml + 4.5 g",
-    image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRDRQ6eN6EXKzj29HxzyvLCVk_FGvdMT6MLrK8HaGycmWDhhuLSHHZZFoH4RsTkrQqdo7UKD2vWY-w48d4",
+    image: "/images/WishCareSkincareTrioonWhite.png",
     desc: "Broad-spectrum sunscreens, nourishing winter creams, cocoa body lotions, and hydrating lip care."
   },
 
@@ -272,7 +272,7 @@ const FMCG = [
     name: "Colgate Strong Teeth Toothpaste Saver Pack",
     category: "Oral Care",
     unit: "200 g Pack",
-    image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQ-CNR_BSqJCej4HmMPKGRHgbbsJXjoPyg-a-MKQziy3OWkQVMwI69A7SjE_P66KiMMZuYkk8bFFpvMoA4",
+    image: "/images/ColgateStrongTeethSaverPack.png",
     desc: "Fluoride & herbal toothpastes, soft-bristle toothbrushes, and fresh mint antibacterial mouthwash."
   },
   {
@@ -280,7 +280,7 @@ const FMCG = [
     name: "Soft Toothbrushes (Pack of 4) & Mouthwash",
     category: "Oral Care",
     unit: "4 Brushes + 250 ml",
-    image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQ-CNR_BSqJCej4HmMPKGRHgbbsJXjoPyg-a-MKQziy3OWkQVMwI69A7SjE_P66KiMMZuYkk8bFFpvMoA4",
+    image: "/images/Oral-BExtraSoftFamilyPack.png",
     desc: "Complete family oral hygiene set with zigzag toothbrushes, toothpaste, and refreshing mouthwash."
   },
 
@@ -298,7 +298,7 @@ const FMCG = [
     name: "Men's Shaving Foam, Razors & Aftershave",
     category: "Fragrances & Grooming",
     unit: "Complete Kit",
-    image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcRgOg2rMLmp3c_B4vMkeTmPW0d3mWI7zqIOlO3IkO7gHfD5I61-hY4GrCJ2mnT7hhmchdPiCksbIoHsKbc",
+    image: "/images/GilletteSensitiveFoamCanProductShot.png",
     desc: "Smooth shaving foam, twin/triple-blade razors, aftershave splash, and classic perfumes."
   },
 
@@ -309,7 +309,7 @@ const FMCG = [
     name: "Surf Excel Matic Liquid & Detergent Powder",
     category: "Laundry",
     unit: "1 L / 1 Kg",
-    image: "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcQDZ5HfLejvqzACaeM2I2W2xsM_w9BHxyfdmfo2Z1SiALQmWRXOD9-FYJdal6PpvRHIHPPu-IMCRdO4FiM",
+    image: "/images/SurfExcelMaticFrontLoadPouch.png",
     desc: "High-efficiency detergent powders, Matic liquids, fabric conditioners, and tough stain removers."
   },
   {
@@ -317,7 +317,7 @@ const FMCG = [
     name: "Fabric Conditioner & Liquid Stain Remover",
     category: "Laundry",
     unit: "860 ml + 500 ml",
-    image: "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcQDZ5HfLejvqzACaeM2I2W2xsM_w9BHxyfdmfo2Z1SiALQmWRXOD9-FYJdal6PpvRHIHPPu-IMCRdO4FiM",
+    image: "/images/UltraMuscleWashingGelJug.png",
     desc: "After-wash fabric softeners and oxygen stain removers for bright, fragrant clothes."
   },
 
@@ -327,7 +327,7 @@ const FMCG = [
     name: "Vim Lemon Dishwash Gel & Scrub Bars",
     category: "Cleaning & Hygiene",
     unit: "750 ml + 3 Bars",
-    image: "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcQ-emlVr-L_QWQttotXu8otQWHsvToM-7MU9QaftZ27TWBFF3WqnlI6KR23t07ue94o3UZmt2vszHSwhwI",
+    image: "/images/VimShopandLiquid.jpg",
     desc: "Concentrated dishwashing liquids, anti-bacterial dish bars, and sparkling glass cleaners."
   },
   {
@@ -335,7 +335,7 @@ const FMCG = [
     name: "Lizol Floor Cleaner, Toilet Cleaner & Disinfectant",
     category: "Cleaning & Hygiene",
     unit: "1 L + 500 ml",
-    image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcRM_UzP-aZysTBC_AyAE1RSTtznOggZ8D70vSvccFJeR_5D9mdigQGwO4QIdp1YAe9iGtgXil1pIBQJMeU",
+    image: "/images/liazol.jpg",
     desc: "99.9% germ-kill floor cleaners, toilet bowl cleaners, glass sprays, and multi-surface disinfectants."
   },
 
@@ -345,7 +345,7 @@ const FMCG = [
     name: "Room Air Freshener & Mosquito Repellent",
     category: "Home & Everyday Supplies",
     unit: "250 ml + Liquid Refill",
-    image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcRM_UzP-aZysTBC_AyAE1RSTtznOggZ8D70vSvccFJeR_5D9mdigQGwO4QIdp1YAe9iGtgXil1pIBQJMeU",
+    image: "/images/odonil.jpg",
     desc: "Floral air fresheners, liquid mosquito vaporizers, coils, and fragrant pooja agarbattis."
   },
   {
@@ -353,7 +353,7 @@ const FMCG = [
     name: "Pooja Agarbatti, Tissues, Garbage Bags & Matchbox",
     category: "Home & Everyday Supplies",
     unit: "Monthly Utility Pack",
-    image: "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcQ-emlVr-L_QWQttotXu8otQWHsvToM-7MU9QaftZ27TWBFF3WqnlI6KR23t07ue94o3UZmt2vszHSwhwI",
+    image: "/images/pujaAgerbatti.jpg",
     desc: "Incense sticks (agarbattis), safety matchboxes, facial & kitchen tissues, and biodegradable garbage bags."
   }
 ];
