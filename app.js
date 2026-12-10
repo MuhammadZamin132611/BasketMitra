@@ -8,7 +8,7 @@ const DRY_FRUITS = [
     id: 1,
     name: "California Almonds (Badam Giri)",
     category: "Almonds & Cashews",
-    unit: "500 g",
+    unit: "250g, 500g, 1kg",
     image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcTAo3GuzxYj71N-ix7dNoswy4I_R9xm-bmbAC2EGcjxXbreRwf2FJAZmGqHTIIoEhI3oK_1K3S4xSydzZo",
     desc: "Crunchy, sweet California almonds packed fresh from Khari Baoli."
   },
@@ -16,15 +16,15 @@ const DRY_FRUITS = [
     id: 2,
     name: "Mamra Kashmiri Badam",
     category: "Almonds & Cashews",
-    unit: "250 g",
+    unit: "250g, 500g, 1kg",
     image: "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcSQuqr5999XVMnoQDsqMXpHl13wRgaNZKhv9qqmu0t_M6HBz3a9kry49wyG8lDmKhDgM9vWUprQY4fH_cg",
     desc: "Authentic high-oil Kashmiri Mamra almonds for daily nutrition."
   },
   {
     id: 3,
-    name: "Goan Whole Cashews (Kaju W240)",
+    name: "Goa Whole Cashews (Kaju)",
     category: "Almonds & Cashews",
-    unit: "500 g",
+    unit: "250g, 500g, 1kg",
     image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSUaUw0c5_Jn7R52RF9-U9X7T-8gfR1lJMfUIpLsfYTxiXzRFHdV8s68HtcHY8BphlQHmyF_PMZgisShpY",
     desc: "Large, creamy whole white cashews for snacking and sweets."
   },
@@ -32,7 +32,7 @@ const DRY_FRUITS = [
     id: 4,
     name: "Kashmiri Akhrot Giri (Walnut Kernels)",
     category: "Walnuts & Pistachios",
-    unit: "500 g",
+    unit: "250g, 500g, 1kg",
     image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQVgCuuFBjNlwL5zIf2MqTRrl16uMZcYonZukoL47-iaCcnfeuJQDZP19Zo-hVdCAPN-fFhbh459FXvSNw",
     desc: "Vacuum-packed light halves from Kashmir, zero bitterness."
   },
@@ -40,7 +40,7 @@ const DRY_FRUITS = [
     id: 5,
     name: "Roasted Salted Cashews (Kaju)",
     category: "Almonds & Cashews",
-    unit: "500 g",
+    unit: "250g, 500g, 1kg",
     image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQ-1XKDRAUiGnUgOZ9ueHcDErneVQu_PBxNWlDWBfSXsadEO_2RqTcxd5AbbW9B2vefmV_-Bm_fMhkHz5w",
     desc: "Lightly roasted in rock salt for a crisp evening crunch."
   },
@@ -48,7 +48,7 @@ const DRY_FRUITS = [
     id: 6,
     name: "Iranian Roasted Salted Pista",
     category: "Walnuts & Pistachios",
-    unit: "500 g",
+    unit: "250g, 500g, 1kg",
     image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQUZ_BSjOcozyqWTVhxhC-3UV7ORmqn8HtJ97tOVSZoppoVCvf-GbBgkXV1U5L8jK-wNw0tcPtrJQpeaj0",
     desc: "Naturally opened jumbo pistachios roasted with Himalayan salt."
   },
@@ -56,7 +56,7 @@ const DRY_FRUITS = [
     id: 7,
     name: "Peeled Green Pista Kernels",
     category: "Walnuts & Pistachios",
-    unit: "250 g",
+    unit: "250g, 500g, 1kg",
     image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcT5CwN6iwX1Rfo66S6hxHleHna-9qZidoqXl75OrHqgbxJwE_qXB8oBxGmK8lCGt4Yh6hJbch26PuIhSEg",
     desc: "Vibrant green pistachio kernels ideal for kheer, halwa & garnishing."
   },
@@ -64,7 +64,7 @@ const DRY_FRUITS = [
     id: 8,
     name: "Afghani Green Kishmish (Raisins)",
     category: "Raisins, Figs & Dates",
-    unit: "500 g",
+    unit: "250g, 500g, 1kg",
     image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQHw8EXqn6em_c1ob1zLLkVYn0ebM4qn-QS3ytlNs5H9BSuf79kBS7IRlnxv71WDLg9vzPF53WEh48-PJ8",
     desc: "Long, naturally sweet green raisins without artificial polish."
   },
@@ -72,7 +72,7 @@ const DRY_FRUITS = [
     id: 9,
     name: "Afghani Anjeer (Dried Figs)",
     category: "Raisins, Figs & Dates",
-    unit: "500 g",
+    unit: "250g, 500g, 1kg",
     image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRxOwpqMnbKxS78KYMym8XW59qiGemJtoj2X9G8T4oBDcrXWJDAwQ3y-tXuluxE6s4ey8k_9cq0z9-GxLg",
     desc: "Soft, fiber-rich dried figs strung traditionally."
   },
@@ -80,23 +80,23 @@ const DRY_FRUITS = [
     id: 10,
     name: "Kimia Soft Dates (Khajoor)",
     category: "Raisins, Figs & Dates",
-    unit: "500 g",
+    unit: "250g, 500g, 1kg",
     image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSJGBnnDuofT2K34QacAgRT34bL1SEyL0rSdfOw-7wQ4bXmwBR-REVRrcXu_yUaUatqmk6P8_sDkM3RvmA",
     desc: "Dark, juicy Iranian Kimia dates packed with natural iron."
   },
   {
     id: 11,
-    name: "Khari Baoli Royal Panchmeva Mix",
+    name: "Royal Panchmeva Mix",
     category: "Seeds & Trail Mix",
-    unit: "500 g",
+    unit: "250g, 500g, 1kg",
     image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQ58Zp52OfhXqYxUqLkKYWu4gkDwYatil1330XJz6fqQJsxh8pGf-lLu9y6eZ8x20giO-ivJ2x9-LnFHvo",
     desc: "Balanced blend of Badam, Kaju, Kishmish, Akhrot & Pista."
   },
   {
     id: 12,
-    name: "Roasted Makhana & Pumpkin Seed Mix",
+    name: "Roasted Makhana",
     category: "Seeds & Trail Mix",
-    unit: "250 g",
+    unit: "250g, 500g, 1kg",
     image: "https://www.myweekendkitchen.in/wp-content/uploads/2019/03/roasted_makhana_foxnuts-500x500.jpg",
     desc: "Crunchy Bihari makhana tossed with roasted pumpkin & sunflower seeds."
   }
@@ -106,9 +106,9 @@ const GROCERY = [
   // 1. Wheat Flour (Atta)
   {
     id: 13,
-    name: "Wheat Flour (Atta) — Aashirvaad & Fortune",
+    name: "Wheat Flour (Atta)",
     category: "Wheat Flour (Atta)",
-    unit: "5 Kg / 10 Kg",
+    unit: "5 Kg / 10 Kg / 30Kg",
     image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcS0tcDOHtEYY-w5bS9fZTLy5sGto_yB4YgyCGQGYjtjS25tzjpcbehTP6O_Snohaq_NKnCkX4r23wmvc7c",
     desc: "Ashirwad & Fortune whole wheat chakki atta available in 5Kg and 10Kg packs."
   },
@@ -118,7 +118,7 @@ const GROCERY = [
     id: 14,
     name: "Arhar Dal (Toor)",
     category: "Pulses (Dal)",
-    unit: "1 Kg / 10 Kg",
+    unit: "1 Kg / 5 Kg / 10 Kg / 30Kg",
     image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSG2uNOKJduIkMb33vwGW0qQeKut2ZbsySa7M_SYnFq5-gOh89AkLLTnFPTJwdRqGqjf91Ihb7j9b0oMD8",
     desc: "Unpolished Tata Sampan & Fortune Arhar dal for daily cooking."
   },
@@ -126,7 +126,7 @@ const GROCERY = [
     id: 15,
     name: "Chana Dal",
     category: "Pulses (Dal)",
-    unit: "1 Kg / 5 Kg",
+    unit: "1 Kg / 5 Kg / 10 Kg / 30Kg",
     image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJisa1GD0ycU24z_iEpXZMN7EKnsWpzvTETxHmr5da487wXlcqh9xtEtR0&s=10",
     desc: "Split Bengal gram (Chana Dal) from Tata Sampan & Fortune."
   },
@@ -134,7 +134,7 @@ const GROCERY = [
     id: 16,
     name: "Moong Dal",
     category: "Pulses (Dal)",
-    unit: "1 Kg / 10 Kg",
+    unit: "1 Kg / 5 Kg / 10 Kg / 30Kg",
     image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPdFs6eEZ8qtV8edWUErhRubo9e2fDqG4BdnKENRISZABxqt2wmu1PSwOC&s=10",
     desc: "Split yellow Moong Dal from Tata Sampan & Fortune, light and easy to digest."
   },
@@ -142,7 +142,7 @@ const GROCERY = [
     id: 17,
     name: "Moong Sabut (Whole Green Moong)",
     category: "Pulses (Dal)",
-    unit: "1 Kg / 5 Kg",
+    unit: "1 Kg / 5 Kg / 10 Kg / 30Kg",
     image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHZPsd8Jh7zikbFBdw4r3YuwmcWEYCMdpE7IWaZzN9yd_V-mu4L_ZPFYLf&s=10",
     desc: "Whole green Moong Sabut rich in protein and fiber."
   },
@@ -150,15 +150,15 @@ const GROCERY = [
     id: 18,
     name: "Kala Chana",
     category: "Pulses (Dal)",
-    unit: "1 Kg / 10 Kg",
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVyAlwpd0HWMeUNxhOWzG_6D276lN1WlxwZQ30vVuMfgdDYvat2cviCTHf&s=10",
+    unit: "1 Kg / 5 Kg / 10 Kg / 30Kg",
+    image: "/images/BowlofGoldenChickpeas.png",
     desc: "Bold desi brown/black Kala Chana from Tata Sampan & Fortune."
   },
   {
     id: 19,
     name: "Rajma",
     category: "Pulses (Dal)",
-    unit: "1 Kg / 10 Kg",
+    unit: "1 Kg / 5 Kg / 10 Kg / 30Kg",
     image: "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcSOgp3Bbh-iBjj7swOm4RsPNo4is9voZEw7DU3r-PHZnriU0iH5zl1rnKZsxj9fZXmvX0KcKG7Z01TVXEo",
     desc: "Premium Rajma from Tata Sampan & Fortune for Dilli style Rajma Chawal."
   },
@@ -168,8 +168,8 @@ const GROCERY = [
     id: 20,
     name: "Rice — India Gate & Fortune",
     category: "Rice",
-    unit: "1 Kg / 2 Kg / 5 Kg",
-    image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQOQU1_E7az6dt6iCBLRpzjoGg_bdKL7U5W2x1S4G1gG1eRQ9qco5XDqWcB7J7HWwou36ZmgzRSMA1i-HU",
+    unit: "1 Kg / 5 Kg / 10 Kg / 30Kg",
+    image: "/images/BowlofUncookedWhiteRice.png",
     desc: "India Gate & Fortune long-grain Basmati rice in 1Kg, 2Kg, and 5Kg packs."
   },
   {
@@ -177,7 +177,7 @@ const GROCERY = [
     name: "Sugar",
     category: "Sugar & Salt",
     unit: "1 Kg Pack",
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjKbLbFZGHMHaj0faikZoz9LDxLXbO6OQZdkcc2fcbN4tnSku24agL8rQ&s=10",
+    image: "/images/Sugar.jpg",
     desc: "Fine crystal 1Kg white sugar packs from Dhampur and reputed local mills."
   },
 
@@ -186,23 +186,23 @@ const GROCERY = [
     id: 22,
     name: "Spices",
     category: "Spices",
-    unit: "100 g / 250 g",
+    unit: "100 g / 250 g / 500g",
     image: "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcRF2jqGVZsRAThupTlNmhnl3tAnauEd0IP2fU5KC8u6LSuim6QbPz8BZAs2S8xKMPuneixzO2u-fOXXx2o",
     desc: "Haldi, Dhanya, Mirch, Garam Masala, and Kitchen King from MDH, Everest & Catch."
   },
 
   // 6. Edible Oil
   {
-    id: 23,
-    name: "Edible Oil",
-    category: "Edible Oil",
-    unit: "1 Litre Pouch",
-    image: "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQiNR-vpkoUe2O-ZKpx-Q--zaoddfXEfNEfpbLwfWxMILqMLps63pj051IVIP68jFiTWgDXKliqYBIPQxg",
-    desc: "Fortune & Dhara mustard and refined cooking oils."
-  },
+  id: 23,
+  name: "Edible Oil",
+  category: "Edible Oil",
+  unit: "1 Litre / 5 Litre / 10 Litre",
+  image: "/images/FortuneMustardOilBottleProductShot.png",
+  desc: "Fortune & Dhara mustard and refined cooking oils."
+},
   {
     id: 25,
-    name: "Tata Salt — Iodized Vacuum Evaporated",
+    name: "Tata Salt",
     category: "Sugar & Salt",
     unit: "1 Kg Pack",
     image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSu2UwvBBAh9u4eUxo-26STQ5Xz_jlIV8C_0HV7wzkL3E3k43p5j1H7uByJ&s=10",
