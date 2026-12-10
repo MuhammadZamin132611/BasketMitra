@@ -9,7 +9,7 @@ const DRY_FRUITS = [
     name: "California Almonds (Badam Giri)",
     category: "Almonds & Cashews",
     unit: "250g, 500g, 1kg",
-    image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcTAo3GuzxYj71N-ix7dNoswy4I_R9xm-bmbAC2EGcjxXbreRwf2FJAZmGqHTIIoEhI3oK_1K3S4xSydzZo",
+    image: "/images/CaliforniaAlmonds.png",
     desc: "Crunchy, sweet California almonds packed fresh from Khari Baoli."
   },
   {
@@ -17,7 +17,7 @@ const DRY_FRUITS = [
     name: "Mamra Kashmiri Badam",
     category: "Almonds & Cashews",
     unit: "250g, 500g, 1kg",
-    image: "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcSQuqr5999XVMnoQDsqMXpHl13wRgaNZKhv9qqmu0t_M6HBz3a9kry49wyG8lDmKhDgM9vWUprQY4fH_cg",
+    image: "/images/MamraKashmiriBadam.png",
     desc: "Authentic high-oil Kashmiri Mamra almonds for daily nutrition."
   },
   {
@@ -25,7 +25,7 @@ const DRY_FRUITS = [
     name: "Goa Whole Cashews (Kaju)",
     category: "Almonds & Cashews",
     unit: "250g, 500g, 1kg",
-    image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSUaUw0c5_Jn7R52RF9-U9X7T-8gfR1lJMfUIpLsfYTxiXzRFHdV8s68HtcHY8BphlQHmyF_PMZgisShpY",
+    image: "/images/GoaWholeCashews.png",
     desc: "Large, creamy whole white cashews for snacking and sweets."
   },
   {
@@ -33,7 +33,7 @@ const DRY_FRUITS = [
     name: "Kashmiri Akhrot Giri (Walnut Kernels)",
     category: "Walnuts & Pistachios",
     unit: "250g, 500g, 1kg",
-    image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQVgCuuFBjNlwL5zIf2MqTRrl16uMZcYonZukoL47-iaCcnfeuJQDZP19Zo-hVdCAPN-fFhbh459FXvSNw",
+    image: "/images/KashmiriAkhrotGiri.png",
     desc: "Vacuum-packed light halves from Kashmir, zero bitterness."
   },
   {
@@ -41,7 +41,7 @@ const DRY_FRUITS = [
     name: "Roasted Salted Cashews (Kaju)",
     category: "Almonds & Cashews",
     unit: "250g, 500g, 1kg",
-    image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQ-1XKDRAUiGnUgOZ9ueHcDErneVQu_PBxNWlDWBfSXsadEO_2RqTcxd5AbbW9B2vefmV_-Bm_fMhkHz5w",
+    image: "/images/RoastedSaltedCashews.png",
     desc: "Lightly roasted in rock salt for a crisp evening crunch."
   },
   {
@@ -49,7 +49,7 @@ const DRY_FRUITS = [
     name: "Iranian Roasted Salted Pista",
     category: "Walnuts & Pistachios",
     unit: "250g, 500g, 1kg",
-    image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQUZ_BSjOcozyqWTVhxhC-3UV7ORmqn8HtJ97tOVSZoppoVCvf-GbBgkXV1U5L8jK-wNw0tcPtrJQpeaj0",
+    image: "/images/IranianRoastedSaltedPista.png",
     desc: "Naturally opened jumbo pistachios roasted with Himalayan salt."
   },
   {
@@ -57,7 +57,7 @@ const DRY_FRUITS = [
     name: "Peeled Green Pista Kernels",
     category: "Walnuts & Pistachios",
     unit: "250g, 500g, 1kg",
-    image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcT5CwN6iwX1Rfo66S6hxHleHna-9qZidoqXl75OrHqgbxJwE_qXB8oBxGmK8lCGt4Yh6hJbch26PuIhSEg",
+    image: "/images/PeeledGreenPista.png",
     desc: "Vibrant green pistachio kernels ideal for kheer, halwa & garnishing."
   },
   {
@@ -65,7 +65,7 @@ const DRY_FRUITS = [
     name: "Afghani Green Kishmish (Raisins)",
     category: "Raisins, Figs & Dates",
     unit: "250g, 500g, 1kg",
-    image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQHw8EXqn6em_c1ob1zLLkVYn0ebM4qn-QS3ytlNs5H9BSuf79kBS7IRlnxv71WDLg9vzPF53WEh48-PJ8",
+    image: "/images/AfghaniGreenKishmish.png",
     desc: "Long, naturally sweet green raisins without artificial polish."
   },
   {
@@ -73,7 +73,7 @@ const DRY_FRUITS = [
     name: "Afghani Anjeer (Dried Figs)",
     category: "Raisins, Figs & Dates",
     unit: "250g, 500g, 1kg",
-    image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRxOwpqMnbKxS78KYMym8XW59qiGemJtoj2X9G8T4oBDcrXWJDAwQ3y-tXuluxE6s4ey8k_9cq0z9-GxLg",
+    image: "/images/AfghaniAnjeer.png",
     desc: "Soft, fiber-rich dried figs strung traditionally."
   },
   {
@@ -81,7 +81,7 @@ const DRY_FRUITS = [
     name: "Kimia Soft Dates (Khajoor)",
     category: "Raisins, Figs & Dates",
     unit: "250g, 500g, 1kg",
-    image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSJGBnnDuofT2K34QacAgRT34bL1SEyL0rSdfOw-7wQ4bXmwBR-REVRrcXu_yUaUatqmk6P8_sDkM3RvmA",
+    image: "/images/Khajoor.png",
     desc: "Dark, juicy Iranian Kimia dates packed with natural iron."
   },
   {
@@ -89,15 +89,15 @@ const DRY_FRUITS = [
     name: "Royal Panchmeva Mix",
     category: "Seeds & Trail Mix",
     unit: "250g, 500g, 1kg",
-    image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQ58Zp52OfhXqYxUqLkKYWu4gkDwYatil1330XJz6fqQJsxh8pGf-lLu9y6eZ8x20giO-ivJ2x9-LnFHvo",
+    image: "/images/RoyalPanchmevaMix.png",
     desc: "Balanced blend of Badam, Kaju, Kishmish, Akhrot & Pista."
   },
   {
     id: 12,
-    name: "Roasted Makhana",
+    name: "Makhana",
     category: "Seeds & Trail Mix",
     unit: "250g, 500g, 1kg",
-    image: "https://www.myweekendkitchen.in/wp-content/uploads/2019/03/roasted_makhana_foxnuts-500x500.jpg",
+    image: "/images/Makhana.png",
     desc: "Crunchy Bihari makhana tossed with roasted pumpkin & sunflower seeds."
   }
 ];
@@ -424,13 +424,13 @@ function createProductCardHTML(p) {
   return `
     <div class="group bg-white rounded-2xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-lg transition flex flex-col justify-between">
       <div>
-        <div class="relative h-48 bg-stone-100 overflow-hidden">
+        <div class="relative h-52 bg-white border-b border-stone-100 p-3 flex items-center justify-center overflow-hidden">
           <img
             src="${p.image}"
             alt="${p.name}"
             loading="lazy"
             onerror="this.onerror=null;this.src='https://placehold.co/600x420/ecfdf5/065f46?text=${encodeURIComponent(p.name)}';"
-            class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+            class="w-full h-full object-contain group-hover:scale-105 transition duration-500"
           />
         </div>
         <div class="p-5 pb-0">
