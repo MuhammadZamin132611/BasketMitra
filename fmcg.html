@@ -11,86 +11,88 @@
 <body class="bg-stone-50 text-stone-800 font-sans">
     <div id="header-placeholder"></div>
 
-    <section
-        class="relative bg-[#0D584F] bg-no-repeat bg-right bg-contain text-white overflow-hidden min-h-[460px] md:min-h-[520px] flex items-center"
-        style="background-image: url('images/fmcg-banner.png');">
-
-        <!-- Smooth Readability Gradient Overlay -->
-        <div
-            class="absolute inset-0 bg-gradient-to-r from-[#0D584F] via-[#0D584F]/95 md:via-[#0D584F]/50 to-transparent pointer-events-none">
+    <section class="relative bg-[#0D584F] text-white overflow-hidden">
+        <!-- Responsive Background Banner Image (Dry-Fruits Hero Style) -->
+        <div class="absolute inset-0 flex justify-end">
+            <img src="images/fmcg-banner.png" alt="Personal Care & Home Hygiene Essentials"
+                class="h-full w-auto max-w-none md:max-w-full object-contain object-right">
+            <!-- Mobile & Desktop readability gradient overlay -->
+            <div
+                class="absolute inset-0 bg-gradient-to-r from-[#0D584F] via-[#0D584F]/95 to-transparent md:via-[#0D584F]/40">
+            </div>
         </div>
 
         <!-- Hero Content -->
-        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16 z-10 w-full reveal">
-            <div class="max-w-xl lg:max-w-2xl">
+        <div
+            class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-[420px] md:min-h-[480px] flex items-center reveal">
+            <div class="max-w-xl py-10 md:py-14">
                 <!-- Top Tag Badge -->
                 <div
-                    class="inline-flex items-center gap-2 bg-amber-400/15 border border-amber-300/30 text-amber-300 text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full mb-4">
+                    class="inline-flex items-center gap-2 bg-amber-400/20 border border-amber-300/40 text-amber-300 text-xs font-bold uppercase tracking-wider px-3 py-1.5 rounded-full">
                     <span>✨</span>
                     <span>Trusted Brands • Daily Home & Personal Essentials</span>
                 </div>
 
                 <!-- Main Heading -->
-                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight text-white">
-                    Personal Care &<br class="hidden sm:inline" />
-                    <span class="text-amber-300">Home Hygiene Essentials</span>
+                <h1 class="text-3xl md:text-4xl lg:text-5xl font-extrabold mt-3 leading-tight tracking-tight">
+                    Personal Care & <span class="text-amber-300">Home Hygiene Essentials</span>
                 </h1>
 
                 <!-- Tagline & Description -->
-                <p class="text-emerald-100 text-sm md:text-base mt-4 leading-relaxed font-normal max-w-lg">
+                <p class="text-emerald-100 text-sm md:text-base mt-3 leading-relaxed">
                     Everyday skincare, haircare, oral hygiene, and powerful home cleaning supplies from top trusted
                     brands delivered fresh across Delhi.
                 </p>
 
                 <!-- FMCG Categories Grid -->
-                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mt-6 max-w-lg">
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mt-5 text-xs md:text-sm font-medium text-white/95">
                     <div
-                        class="flex items-center justify-center sm:justify-start bg-white/10 hover:bg-white/15 border border-white/10 px-3 py-2 rounded-xl transition-colors">
-                        <span class="text-xs md:text-sm font-semibold text-white/95">Soaps & Bodywash</span>
+                        class="flex items-center justify-center sm:justify-start bg-white/10 backdrop-blur-sm px-2.5 py-1.5 rounded-lg border border-white/10">
+                        <span>Soaps & Bodywash</span>
                     </div>
                     <div
-                        class="flex items-center justify-center sm:justify-start bg-white/10 hover:bg-white/15 border border-white/10 px-3 py-2 rounded-xl transition-colors">
-                        <span class="text-xs md:text-sm font-semibold text-white/95">Shampoo & Oil</span>
+                        class="flex items-center justify-center sm:justify-start bg-white/10 backdrop-blur-sm px-2.5 py-1.5 rounded-lg border border-white/10">
+                        <span>Shampoo & Oil</span>
                     </div>
                     <div
-                        class="flex items-center justify-center sm:justify-start bg-white/10 hover:bg-white/15 border border-white/10 px-3 py-2 rounded-xl transition-colors">
-                        <span class="text-xs md:text-sm font-semibold text-white/95">Face & Skincare</span>
+                        class="flex items-center justify-center sm:justify-start bg-white/10 backdrop-blur-sm px-2.5 py-1.5 rounded-lg border border-white/10">
+                        <span>Face & Skincare</span>
                     </div>
                     <div
-                        class="flex items-center justify-center sm:justify-start bg-white/10 hover:bg-white/15 border border-white/10 px-3 py-2 rounded-xl transition-colors">
-                        <span class="text-xs md:text-sm font-semibold text-white/95">Oral Care</span>
+                        class="flex items-center justify-center sm:justify-start bg-white/10 backdrop-blur-sm px-2.5 py-1.5 rounded-lg border border-white/10">
+                        <span>Oral Care</span>
                     </div>
                     <div
-                        class="flex items-center justify-center sm:justify-start bg-white/10 hover:bg-white/15 border border-white/10 px-3 py-2 rounded-xl transition-colors">
-                        <span class="text-xs md:text-sm font-semibold text-white/95">Detergents</span>
+                        class="flex items-center justify-center sm:justify-start bg-white/10 backdrop-blur-sm px-2.5 py-1.5 rounded-lg border border-white/10">
+                        <span>Detergents</span>
                     </div>
                     <div
-                        class="flex items-center justify-center sm:justify-start bg-white/10 hover:bg-white/15 border border-white/10 px-3 py-2 rounded-xl transition-colors">
-                        <span class="text-xs md:text-sm font-semibold text-white/95">Dishwash & Bars</span>
+                        class="flex items-center justify-center sm:justify-start bg-white/10 backdrop-blur-sm px-2.5 py-1.5 rounded-lg border border-white/10">
+                        <span>Dishwash & Bars</span>
                     </div>
                     <div
-                        class="flex items-center justify-center sm:justify-start bg-white/10 hover:bg-white/15 border border-white/10 px-3 py-2 rounded-xl transition-colors">
-                        <span class="text-xs md:text-sm font-semibold text-white/95">Floor & Toilet</span>
+                        class="flex items-center justify-center sm:justify-start bg-white/10 backdrop-blur-sm px-2.5 py-1.5 rounded-lg border border-white/10">
+                        <span>Floor & Toilet</span>
                     </div>
                     <div
-                        class="flex items-center justify-center sm:justify-start bg-white/10 hover:bg-white/15 border border-white/10 px-3 py-2 rounded-xl transition-colors">
-                        <span class="text-xs md:text-sm font-semibold text-white/95">Handwash & Care</span>
+                        class="flex items-center justify-center sm:justify-start bg-white/10 backdrop-blur-sm px-2.5 py-1.5 rounded-lg border border-white/10">
+                        <span>Handwash & Care</span>
                     </div>
                 </div>
 
                 <!-- Trust Badges Strip -->
                 <div
-                    class="mt-7 pt-4 border-t border-white/15 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-medium text-emerald-100">
+                    class="mt-6 pt-4 border-t border-white/15 flex flex-wrap items-center gap-4 md:gap-6 text-xs text-emerald-100 font-medium">
                     <div class="flex items-center gap-1.5">
-                        <span class="text-amber-300 text-sm">✓</span>
+                        <span class="text-amber-300">✔</span>
                         <span>100% Genuine Branded Products</span>
                     </div>
                     <div class="flex items-center gap-1.5">
-                        <span class="text-amber-300 text-sm">📦</span>
+                        <span class="text-amber-300">📦</span>
                         <span>Fresh Stock & Best Value</span>
                     </div>
                     <div class="flex items-center gap-1.5">
-                        <span class="text-amber-300 text-sm">🚚</span>
+                        <span class="text-amber-300">🚚</span>
                         <span>Express Delhi Delivery</span>
                     </div>
                 </div>
