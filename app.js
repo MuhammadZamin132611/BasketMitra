@@ -402,14 +402,6 @@ function highlightActiveNav() {
   });
 }
 
-// function setupMobileMenu() {
-//   const btn = document.getElementById("mobile-menu-btn");
-//   const menu = document.getElementById("mobile-menu");
-//   if (btn && menu) {
-//     btn.addEventListener("click", () => menu.classList.toggle("hidden"));
-//   }
-// }
-
 function updateProductCounts() {
   const totalBtnSpan = document.getElementById("total-products-count");
   if (totalBtnSpan) totalBtnSpan.textContent = DRY_FRUITS.length;
@@ -452,7 +444,7 @@ function createProductCardHTML(p) {
       </div>
       <div class="p-5 pt-4 mt-4 border-t border-stone-100">
         <div class="grid grid-cols-2 gap-2">
-          <button onclick="addToCart('${safeName}', '${p.unit}')" class="bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold py-2.5 rounded-lg transition">+ Add Tokri</button>
+          <button onclick="addToCart('${safeName}', '${p.unit}')" class="bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold py-2.5 rounded-lg transition">+ Add Baskit</button>
           <button onclick="quickOrderItem('${safeName}', '${p.unit}')" class="bg-green-100 hover:bg-green-200 text-green-800 text-xs font-bold py-2.5 rounded-lg transition">WhatsApp</button>
         </div>
       </div>
@@ -526,7 +518,7 @@ function addToCart(name, unit) {
   if (existing) existing.qty += 1;
   else cart.push({ name, unit, qty: 1 });
   saveCart();
-  showToast(`${name} added to Tokri!`);
+  showToast(`${name} added to Basket!`);
 }
 
 function changeQty(index, delta) {
@@ -550,7 +542,7 @@ function updateCartUI() {
   if (!listEl) return;
 
   if (cart.length === 0) {
-    listEl.innerHTML = `<p class="text-stone-500 text-sm text-center py-6">Aapki tokri khali hai. Samaan add karein!</p>`;
+    listEl.innerHTML = `<p class="text-stone-500 text-sm text-center py-6">Aapki Basket khali hai. Samaan add karein!</p>`;
     if (totalEl) totalEl.textContent = "0 Items";
     return;
   }
