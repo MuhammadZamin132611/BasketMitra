@@ -109,7 +109,7 @@ const GROCERY = [
     name: "Wheat Flour (Atta)",
     category: "Wheat Flour (Atta)",
     unit: "5 Kg / 10 Kg / 30Kg",
-    image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcS0tcDOHtEYY-w5bS9fZTLy5sGto_yB4YgyCGQGYjtjS25tzjpcbehTP6O_Snohaq_NKnCkX4r23wmvc7c",
+    image: "/images/AashirvaadWheatFlour.png",
     desc: "Ashirwad & Fortune whole wheat chakki atta available in 5Kg and 10Kg packs."
   },
 
@@ -119,7 +119,7 @@ const GROCERY = [
     name: "Arhar Dal (Toor)",
     category: "Pulses (Dal)",
     unit: "1 Kg / 5 Kg / 10 Kg / 30Kg",
-    image: "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSG2uNOKJduIkMb33vwGW0qQeKut2ZbsySa7M_SYnFq5-gOh89AkLLTnFPTJwdRqGqjf91Ihb7j9b0oMD8",
+    image: "/images/ArharDal.png",
     desc: "Unpolished Tata Sampan & Fortune Arhar dal for daily cooking."
   },
   {
@@ -127,7 +127,7 @@ const GROCERY = [
     name: "Chana Dal",
     category: "Pulses (Dal)",
     unit: "1 Kg / 5 Kg / 10 Kg / 30Kg",
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJisa1GD0ycU24z_iEpXZMN7EKnsWpzvTETxHmr5da487wXlcqh9xtEtR0&s=10",
+    image: "/images/ChanaDal.png",
     desc: "Split Bengal gram (Chana Dal) from Tata Sampan & Fortune."
   },
   {
@@ -135,7 +135,7 @@ const GROCERY = [
     name: "Moong Dal",
     category: "Pulses (Dal)",
     unit: "1 Kg / 5 Kg / 10 Kg / 30Kg",
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPdFs6eEZ8qtV8edWUErhRubo9e2fDqG4BdnKENRISZABxqt2wmu1PSwOC&s=10",
+    image: "/images/MoongDal.png",
     desc: "Split yellow Moong Dal from Tata Sampan & Fortune, light and easy to digest."
   },
   {
@@ -143,7 +143,7 @@ const GROCERY = [
     name: "Moong Sabut (Whole Green Moong)",
     category: "Pulses (Dal)",
     unit: "1 Kg / 5 Kg / 10 Kg / 30Kg",
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHZPsd8Jh7zikbFBdw4r3YuwmcWEYCMdpE7IWaZzN9yd_V-mu4L_ZPFYLf&s=10",
+    image: "/images/MoongSabut.png",
     desc: "Whole green Moong Sabut rich in protein and fiber."
   },
   {
@@ -151,7 +151,7 @@ const GROCERY = [
     name: "Kala Chana",
     category: "Pulses (Dal)",
     unit: "1 Kg / 5 Kg / 10 Kg / 30Kg",
-    image: "/images/BowlofGoldenChickpeas.png",
+    image: "/images/KalaChana.png",
     desc: "Bold desi brown/black Kala Chana from Tata Sampan & Fortune."
   },
   {
@@ -159,7 +159,7 @@ const GROCERY = [
     name: "Rajma",
     category: "Pulses (Dal)",
     unit: "1 Kg / 5 Kg / 10 Kg / 30Kg",
-    image: "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcSOgp3Bbh-iBjj7swOm4RsPNo4is9voZEw7DU3r-PHZnriU0iH5zl1rnKZsxj9fZXmvX0KcKG7Z01TVXEo",
+    image: "/images/Rajma.png",
     desc: "Premium Rajma from Tata Sampan & Fortune for Dilli style Rajma Chawal."
   },
 
@@ -169,7 +169,7 @@ const GROCERY = [
     name: "Rice — India Gate & Fortune",
     category: "Rice",
     unit: "1 Kg / 5 Kg / 10 Kg / 30Kg",
-    image: "/images/BowlofUncookedWhiteRice.png",
+    image: "/images/Rice.png",
     desc: "India Gate & Fortune long-grain Basmati rice in 1Kg, 2Kg, and 5Kg packs."
   },
   {
@@ -177,29 +177,29 @@ const GROCERY = [
     name: "Sugar",
     category: "Sugar & Salt",
     unit: "1 Kg Pack",
-    image: "/images/Sugar.jpg",
+    image: "/images/Sugar.png",
     desc: "Fine crystal 1Kg white sugar packs from Dhampur and reputed local mills."
   },
 
   // 5. Spices
   {
     id: 22,
-    name: "Spices",
+    name: "All Spices",
     category: "Spices",
     unit: "100 g / 250 g / 500g",
-    image: "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcRF2jqGVZsRAThupTlNmhnl3tAnauEd0IP2fU5KC8u6LSuim6QbPz8BZAs2S8xKMPuneixzO2u-fOXXx2o",
+    image: "/images/Spices.png",
     desc: "Haldi, Dhanya, Mirch, Garam Masala, and Kitchen King from MDH, Everest & Catch."
   },
 
   // 6. Edible Oil
   {
-  id: 23,
-  name: "Edible Oil",
-  category: "Edible Oil",
-  unit: "1 Litre / 5 Litre / 10 Litre",
-  image: "/images/FortuneMustardOilBottleProductShot.png",
-  desc: "Fortune & Dhara mustard and refined cooking oils."
-},
+    id: 23,
+    name: "Edible Oil",
+    category: "Edible Oil",
+    unit: "1 Litre / 5 Litre / 10 Litre",
+    image: "/images/FortuneMustardOilBottleProductShot.png",
+    desc: "Fortune & Dhara mustard and refined cooking oils."
+  },
   {
     id: 25,
     name: "Tata Salt",
@@ -284,24 +284,6 @@ const FMCG = [
     desc: "Complete family oral hygiene set with zigzag toothbrushes, toothpaste, and refreshing mouthwash."
   },
 
-  // 5. Fragrances & Grooming
-  {
-    id: 29,
-    name: "Long-Lasting Deodorant & Body Spray",
-    category: "Fragrances & Grooming",
-    unit: "150 ml Can",
-    image: "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcS1eT9IA4wSPORo31q7dZaQtXsMLaCOKqXX-qETpOsLcPw2NcvlIOZST38SDSq3Avj6RmnZk9Diou1ohFo",
-    desc: "Refreshing deodorants, pocket perfumes, no-gas body sprays, and daily shaving essentials."
-  },
-  {
-    id: 30,
-    name: "Men's Shaving Foam, Razors & Aftershave",
-    category: "Fragrances & Grooming",
-    unit: "Complete Kit",
-    image: "/images/GilletteSensitiveFoamCanProductShot.png",
-    desc: "Smooth shaving foam, twin/triple-blade razors, aftershave splash, and classic perfumes."
-  },
-
   // ==================== HOME & HOUSEHOLD CARE ====================
   // 6. Laundry
   {
@@ -347,14 +329,6 @@ const FMCG = [
     unit: "250 ml + Liquid Refill",
     image: "/images/odonil.jpg",
     desc: "Floral air fresheners, liquid mosquito vaporizers, coils, and fragrant pooja agarbattis."
-  },
-  {
-    id: 36,
-    name: "Pooja Agarbatti, Tissues, Garbage Bags & Matchbox",
-    category: "Home & Everyday Supplies",
-    unit: "Monthly Utility Pack",
-    image: "/images/pujaAgerbatti.jpg",
-    desc: "Incense sticks (agarbattis), safety matchboxes, facial & kitchen tissues, and biodegradable garbage bags."
   }
 ];
 
