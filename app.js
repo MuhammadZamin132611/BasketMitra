@@ -545,7 +545,7 @@ function updateCartUI() {
   if (!listEl) return;
 
   if (cart.length === 0) {
-    listEl.innerHTML = `<p class="text-stone-500 text-sm text-center py-6">Aapki Basket khali hai. Samaan add karein!</p>`;
+    listEl.innerHTML = `<p class="text-stone-500 text-sm text-center py-6">Your basket is empty. Add items to get started!</p>`;
     if (totalEl) totalEl.textContent = "0 Items";
     return;
   }
@@ -557,14 +557,29 @@ function updateCartUI() {
         <p class="text-xs text-stone-500">Pack Size: ${item.unit}</p>
       </div>
       <div class="flex items-center gap-2">
-        <button onclick="changeQty(${idx}, -1)" class="w-6 h-6 rounded bg-stone-200 hover:bg-stone-300 font-bold text-sm">-</button>
+        <button type="button" onclick="changeQty(${idx}, -1, event)" class="w-6 h-6 rounded bg-stone-200 hover:bg-stone-300 font-bold text-sm">-</button>
         <span class="text-sm font-medium w-4 text-center">${item.qty}</span>
-        <button onclick="changeQty(${idx}, 1)" class="w-6 h-6 rounded bg-emerald-600 text-white hover:bg-emerald-700 font-bold text-sm">+</button>
+        <button type="button" onclick="changeQty(${idx}, 1, event)" class="w-6 h-6 rounded bg-emerald-600 text-white hover:bg-emerald-700 font-bold text-sm">+</button>
       </div>
     </div>
   `).join("");
 
   if (totalEl) totalEl.textContent = `${totalItems} Item${totalItems > 1 ? "s" : ""}`;
+}
+
+function changeQty(idx, delta, e) {
+  if (e) e.stopPropagation();
+  if (!cart[idx]) return;
+
+  cart[idx].qty += delta;
+  if (cart[idx].qty <= 0) {
+    cart.splice(idx, 1);
+  }
+
+  localStorage.setItem("basket_mitra_cart", JSON.stringify(cart));
+  updateCartUI();
+  // Explicitly keep drawer open while adjusting items
+  document.getElementById("cart-drawer")?.classList.remove("hidden");
 }
 
 function toggleCartDrawer() {
