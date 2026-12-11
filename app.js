@@ -635,7 +635,7 @@ function closeAllMenus() {
 
 function highlightActiveNav() {
   const currentPage = window.location.pathname.split("/").pop() || "index.html";
-  const categoryPages = ["dry-fruits.html", "grocery.html", "fmcg.html"];
+  const categoryPages = ["dry-fruits.html", "grocery.html", "fmcg.html", "bharat-organics.html"];
 
   document.querySelectorAll(".nav-link").forEach(link => {
     const href = link.getAttribute("href");

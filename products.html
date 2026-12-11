@@ -12,54 +12,66 @@
     <div id="header-placeholder"></div>
 
     <!-- Banner -->
-    <section class="relative bg-[#10534A] text-white overflow-hidden">
-        <!-- Responsive Background Banner Image (Dry-Fruits Hero Style) -->
-        <div class="absolute inset-0 flex justify-end">
+    <section class="relative bg-[#0D584F] text-white overflow-hidden">
+        <!-- Seamless Background Image Layer (Dry-Fruits Hero Style) -->
+        <div class="absolute inset-0 flex justify-end pointer-events-none">
+            <!-- Exact Base Color -->
+            <div class="absolute inset-0 bg-[#0D584F]"></div>
+
+            <!-- Right-aligned Banner Image -->
             <img src="images/products-banner.png" alt="Dry Fruits, Grocery & FMCG Store"
-                class="h-full w-auto max-w-none md:max-w-full object-contain object-right">
-            <!-- Mobile & Desktop readability gradient overlay -->
+                class="relative h-full w-auto max-w-none md:max-w-[68%] lg:max-w-[65%] object-contain object-right z-10">
+
+            <!-- Seamless Left-to-Right Fade (Eliminates Sharp Edge Seam) -->
             <div
-                class="absolute inset-0 bg-gradient-to-r from-[#10534A] via-[#10534A]/95 to-transparent md:via-[#10534A]/40">
+                class="absolute inset-0 bg-gradient-to-r from-[#0D584F] via-[#0D584F] via-[30%] md:via-[42%] to-transparent z-20">
+            </div>
+
+            <!-- Subtle Top & Bottom Edge Blend -->
+            <div class="absolute inset-0 bg-gradient-to-t from-[#0D584F]/60 via-transparent to-[#0D584F]/40 z-20">
             </div>
         </div>
 
         <!-- Hero Content -->
         <div
-            class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-[420px] md:min-h-[480px] flex items-center reveal">
-            <div class="max-w-xl py-10 md:py-14">
+            class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-[420px] md:min-h-[480px] flex items-center z-30 reveal">
+            <div class="max-w-xl lg:max-w-2xl py-10 md:py-14">
                 <!-- Top Badge -->
                 <div
-                    class="inline-flex items-center gap-2 bg-amber-400/20 border border-amber-300/40 text-amber-300 text-xs font-bold uppercase tracking-wider px-3 py-1.5 rounded-full">
+                    class="inline-flex items-center gap-2 bg-amber-400/15 border border-amber-300/30 text-amber-300 text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full">
                     <span>🛒</span>
                     <span>Basket Mitra Departments • Complete Daily Store</span>
                 </div>
 
                 <!-- Main Heading -->
-                <h1 class="text-3xl md:text-4xl lg:text-5xl font-extrabold mt-3 leading-tight tracking-tight">
-                    Dry Fruits, Grocery <span class="text-amber-300">& FMCG Store</span>
+                <h1
+                    class="text-3xl md:text-4xl lg:text-5xl font-extrabold mt-3.5 leading-tight tracking-tight text-white">
+                    Dry Fruits, Grocery<br class="hidden sm:inline" />
+                    <span class="text-amber-300">&amp; FMCG Store</span>
                 </h1>
 
                 <!-- Tagline & Description -->
-                <p class="text-emerald-100 text-sm md:text-base mt-3 leading-relaxed">
+                <p class="text-emerald-100 text-sm md:text-base mt-3.5 leading-relaxed max-w-lg">
                     Browse our top bestsellers across every department—premium Khari Baoli dry fruits, Naya Bazaar
-                    staples & spices, and trusted daily home & personal care brands—or open a dedicated category page to
+                    staples &amp; spices, and trusted daily home &amp; personal care brands—or open a dedicated category
+                    page to
                     view the full range.
                 </p>
 
                 <!-- Department Navigation Buttons -->
                 <div class="flex flex-wrap gap-2.5 mt-6">
                     <a href="dry-fruits.html"
-                        class="inline-flex items-center gap-1.5 bg-amber-400 hover:bg-amber-300 text-emerald-950 font-bold px-4 py-2.5 rounded-xl text-xs md:text-sm shadow-lg shadow-black/20 transition-all duration-200">
+                        class="inline-flex items-center gap-2 bg-amber-400 hover:bg-amber-300 text-emerald-950 font-bold px-4 py-2.5 rounded-xl text-xs md:text-sm shadow-lg shadow-black/20 transition-all duration-200">
                         <span>🌰</span>
                         <span>Dry Fruits</span>
                     </a>
                     <a href="grocery.html"
-                        class="inline-flex items-center gap-1.5 bg-white/15 hover:bg-white/25 backdrop-blur-sm border border-white/15 text-white font-bold px-4 py-2.5 rounded-xl text-xs md:text-sm transition-all duration-200">
+                        class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/15 text-white font-semibold px-4 py-2.5 rounded-xl text-xs md:text-sm transition-all duration-200">
                         <span>🌾</span>
-                        <span>Grocery & Spices</span>
+                        <span>Grocery &amp; Spices</span>
                     </a>
                     <a href="fmcg.html"
-                        class="inline-flex items-center gap-1.5 bg-white/15 hover:bg-white/25 backdrop-blur-sm border border-white/15 text-white font-bold px-4 py-2.5 rounded-xl text-xs md:text-sm transition-all duration-200">
+                        class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/15 text-white font-semibold px-4 py-2.5 rounded-xl text-xs md:text-sm transition-all duration-200">
                         <span>🧴</span>
                         <span>FMCG Care</span>
                     </a>
@@ -67,10 +79,10 @@
 
                 <!-- Bottom Trust Badges Strip -->
                 <div
-                    class="mt-6 pt-4 border-t border-white/15 flex flex-wrap items-center gap-4 md:gap-6 text-xs text-emerald-100 font-medium">
+                    class="mt-7 pt-4 border-t border-white/15 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-emerald-100 font-medium">
                     <div class="flex items-center gap-1.5">
                         <span class="text-amber-300">✔</span>
-                        <span>100% Authentic & Fresh</span>
+                        <span>100% Authentic &amp; Fresh</span>
                     </div>
                     <div class="flex items-center gap-1.5">
                         <span class="text-amber-300">📦</span>
