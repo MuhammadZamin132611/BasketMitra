@@ -335,6 +335,14 @@ const FMCG = [
 const BHARAT_ORGANICS = [
   {
     id: 101,
+    name: "Organic Whole Wheat Atta",
+    category: "Organic Pulses & Dal",
+    unit: "5 Kg Pack",
+    image: "images/BharatOrganicsWholeWheatAttaPackage.png",
+    desc: "Farm-fresh unpolished organic arhar dal rich in plant protein, natural aroma, and essential nutrients."
+  },
+  {
+    id: 101,
     name: "Organic Unpolished Toor (Arhar) Dal",
     category: "Organic Pulses & Dal",
     unit: "1 Kg Pack",
@@ -452,7 +460,47 @@ const BHARAT_ORGANICS = [
     unit: "1 Kg Pack",
     image: "images/BharatOrganicsUradDalPackage.png",
     desc: "Authentic whole black urad (Kaali Dal) ideal for rich Dal Makhani and traditional North Indian recipes."
-  }
+  },
+  {
+    id: 115,
+    name: "Organic Khandsari Sugar",
+    category: "Organic Whole Pulses",
+    unit: "500Gm, 1 Kg Pack",
+    image: "images/BharatOrganicsKhandsariSugarPouch.png",
+    desc: "Authentic whole black urad (Kaali Dal) ideal for rich Dal Makhani and traditional North Indian recipes."
+  },
+  {
+    id: 115,
+    name: "Organic Jaggery Powder",
+    category: "Organic Whole Pulses",
+    unit: "500Gm, 1 Kg Pack",
+    image: "images/BharatOrganicsJaggeryPowderPack.png",
+    desc: "Authentic whole black urad (Kaali Dal) ideal for rich Dal Makhani and traditional North Indian recipes."
+  },
+  {
+    id: 115,
+    name: "Organic Brown Sugar",
+    category: "Organic Whole Pulses",
+    unit: "500Gm, 1 Kg Pack",
+    image: "images/BharatOrganicsBrownSugarPack.png",
+    desc: "Authentic whole black urad (Kaali Dal) ideal for rich Dal Makhani and traditional North Indian recipes."
+  },
+  {
+    id: 115,
+    name: "Organic Jaggery Cube Jar",
+    category: "Organic Whole Pulses",
+    unit: "500Gm, 1 Kg Pack",
+    image: "images/BharatOrganicsJaggeryCubes.png",
+    desc: "Authentic whole black urad (Kaali Dal) ideal for rich Dal Makhani and traditional North Indian recipes."
+  },
+  {
+    id: 115,
+    name: "Organic Apple Cider Vinegar",
+    category: "Organic Whole Pulses",
+    unit: "",
+    image: "images/OrganicAppleCiderVinegarBottle.png",
+    desc: "Authentic whole black urad (Kaali Dal) ideal for rich Dal Makhani and traditional North Indian recipes."
+  },
 ];
 
 // 2. NOW MAP THEM INTO PRODUCT_LISTS
