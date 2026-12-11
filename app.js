@@ -336,122 +336,122 @@ const BHARAT_ORGANICS = [
   {
     id: 101,
     name: "Organic Unpolished Toor (Arhar) Dal",
-    category: "Organic Grains & Atta",
-    unit: "5 Kg Pack",
+    category: "Organic Pulses & Dal",
+    unit: "1 Kg Pack",
     image: "images/BharatOrganicsArharDalPackaging.png",
-    desc: "Stone-ground 100% certified organic MP Sharbati wheat flour with natural bran and fiber intact."
+    desc: "Farm-fresh unpolished organic arhar dal rich in plant protein, natural aroma, and essential nutrients."
   },
   {
     id: 102,
     name: "Organic Unpolished Moong Dal (Dhuli)",
-    category: "Organic Grains & Atta",
-    unit: "1 Kg / 5 Kg",
+    category: "Organic Pulses & Dal",
+    unit: "1 Kg Pack",
     image: "images/BharatOrganicsMoongDalPouch.png",
-    desc: "Aromatic long-grain Himalayan organic basmati rice grown without synthetic fertilizers."
+    desc: "Light, easy-to-digest split yellow moong dal grown without synthetic fertilizers or artificial polishing."
   },
   {
     id: 103,
     name: "Organic Unpolished Kabuli (Safed) Chana",
-    category: "Organic Grains & Atta",
-    unit: "2 Kg Pack",
+    category: "Organic Beans & Chana",
+    unit: "1 Kg Pack",
     image: "images/BharatOrganicsUnpolishedChickpeas.png",
-    desc: "Low-GI heirloom Emmer (Khapli) wheat blended with organic ragi, jowar, and chana."
+    desc: "Bold, protein-rich organic white chickpeas ideal for Punjabi chole, hummus, and healthy salads."
   },
   {
     id: 104,
     name: "Organic Unpolished Brown (Kala) Chana",
-    category: "Organic Pulses & Millets",
+    category: "Organic Beans & Chana",
     unit: "1 Kg Pack",
     image: "images/BharatOrganicsBrownChanaPackage.png",
-    desc: "Farm-fresh unpolished organic arhar dal rich in plant protein and natural flavor."
+    desc: "High-fiber organic black chickpeas sourced from certified farms for curries, sprouts, and roasted snacks."
   },
   {
     id: 105,
     name: "Organic Unpolished Rajma Chitra",
-    category: "Organic Pulses & Millets",
+    category: "Organic Beans & Chana",
     unit: "1 Kg Pack",
     image: "images/BharatOrganicsRajmaChitraPackaging.png",
-    desc: "Chemical-free split yellow moong dal and Himalayan organic rajma beans."
+    desc: "Creamy, quick-cooking Himalayan organic speckled kidney beans with rich authentic flavor."
   },
   {
     id: 106,
     name: "Organic Unpolished Chana Dal",
-    category: "Organic Pulses & Millets",
+    category: "Organic Pulses & Dal",
     unit: "1 Kg Pack",
     image: "images/BharatOrganicsChanaDalPackage.png",
-    desc: "Gluten-free ancient Indian Siridhanya millets for wholesome rotis, khichdi, and porridge."
+    desc: "Naturally sweet, unpolished split Bengal gram packed with dietary fiber and complex carbohydrates."
   },
   {
     id: 107,
     name: "Organic Unpolished Moong Whole (Sabut)",
-    category: "Cold-Pressed Oils & Ghee",
-    unit: "1 Litre Bottle",
+    category: "Organic Whole Pulses",
+    unit: "1 Kg Pack",
     image: "images/BharatOrganicsMoongBeansPack.png",
-    desc: "First-press organic black & yellow mustard oil extracted at low temperatures in wooden ghani."
+    desc: "Whole green gram beans rich in antioxidants and minerals—ideal for sprouting, sabut dal, and khichdi."
   },
   {
     id: 108,
-    name: "Organics Unpolished Urad Dal (Dhuli)",
-    category: "Cold-Pressed Oils & Ghee",
-    unit: "500 ml / 1 L Glass Jar",
+    name: "Organic Unpolished Urad Dal (Dhuli)",
+    category: "Organic Pulses & Dal",
+    unit: "1 Kg Pack",
     image: "images/BharatOrganicsUradDalPackaging.png",
-    desc: "Hand-churned Vedic Bilona A2 ghee made from curd of grass-fed indigenous Gir cows."
+    desc: "Pure unpolished white urad dal for crisp South Indian idli/dosa batters, vadas, and daily tadka."
   },
   {
     id: 109,
-    name: "Organics Unpolished Masoor Malka (Red)",
-    category: "Cold-Pressed Oils & Ghee",
-    unit: "1 Litre Bottle",
+    name: "Organic Unpolished Masoor Malka (Red)",
+    category: "Organic Pulses & Dal",
+    unit: "1 Kg Pack",
     image: "images/BharatOrganicsMasoorDalPackage.png",
-    desc: "Unrefined, hexane-free cold-pressed peanut and virgin coconut oils for daily cooking."
+    desc: "Fast-cooking unpolished pink lentils rich in iron and folate for everyday comforting dal."
   },
   {
     id: 110,
-    name: "Organics Unpolished Moong Split (Chilka)",
-    category: "Organic Spices & Sweeteners",
-    unit: "200 g Pack",
+    name: "Organic Unpolished Moong Split (Chilka)",
+    category: "Organic Pulses & Dal",
+    unit: "1 Kg Pack",
     image: "images/BharatOrganicsMoongDalPackage.png",
-    desc: "High-curcumin organic Lakadong turmeric, Kashmiri chilli, and aromatic coriander powders."
+    desc: "Skin-on split green moong dal retaining full natural fiber, vitamins, and earthy taste."
   },
   {
     id: 111,
-    name: "Organics Unpolished Urad Gota White",
-    category: "Organic Spices & Sweeteners",
+    name: "Organic Unpolished Urad Gota White",
+    category: "Organic Whole Pulses",
     unit: "1 Kg Pack",
     image: "images/BharatOrganicsUradBeansPackage.png",
-    desc: "Sulphur-free, chemical-free natural sugarcane jaggery powder and bite-sized cubes."
+    desc: "Whole husked white urad beans sorted cleanly for fermentation batters, papad, and traditional sweets."
   },
   {
     id: 112,
-    name: "Organics Unpolished Urad Split (Chilka)",
-    category: "Organic Spices & Sweeteners",
-    unit: "500 g + 1 Kg",
+    name: "Organic Unpolished Urad Split (Chilka)",
+    category: "Organic Pulses & Dal",
+    unit: "1 Kg Pack",
     image: "images/BharatOrganicsSplitUradDal.png",
-    desc: "Unprocessed NMR-tested wildflower honey paired with mineral-rich rock salt."
+    desc: "Unpolished split black gram with nutrient-dense outer husk intact for wholesome homestyle curries."
   },
   {
-    id: 112,
-    name: "Organics Unpolished Masoor Dal Split",
-    category: "Organic Spices & Sweeteners",
-    unit: "500 g + 1 Kg",
+    id: 113,
+    name: "Organic Unpolished Masoor Dal Split",
+    category: "Organic Pulses & Dal",
+    unit: "1 Kg Pack",
     image: "images/BharatOrganicsMasoorDalPackaging.png",
-    desc: "Unprocessed NMR-tested wildflower honey paired with mineral-rich rock salt."
+    desc: "Chemical-free split brown/red masoor dal cleaned hygienically and packed without artificial shine."
   },
   {
-    id: 112,
-    name: "Organics Unpolished Masoor Whole (Sabut)",
-    category: "Organic Spices & Sweeteners",
-    unit: "500 g + 1 Kg",
+    id: 114,
+    name: "Organic Unpolished Masoor Whole (Sabut)",
+    category: "Organic Whole Pulses",
+    unit: "1 Kg Pack",
     image: "images/BharatOrganicsMasoorSabutPacket.png",
-    desc: "Unprocessed NMR-tested wildflower honey paired with mineral-rich rock salt."
+    desc: "Hearty whole brown lentils high in plant protein and dietary fiber for rich slow-cooked dals."
   },
   {
-    id: 112,
-    name: "Organics Unpolished Urad Whole (Sabut)",
-    category: "Organic Spices & Sweeteners",
-    unit: "500 g + 1 Kg",
+    id: 115,
+    name: "Organic Unpolished Urad Whole (Sabut)",
+    category: "Organic Whole Pulses",
+    unit: "1 Kg Pack",
     image: "images/BharatOrganicsUradDalPackage.png",
-    desc: "Unprocessed NMR-tested wildflower honey paired with mineral-rich rock salt."
+    desc: "Authentic whole black urad (Kaali Dal) ideal for rich Dal Makhani and traditional North Indian recipes."
   }
 ];
 
