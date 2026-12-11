@@ -332,12 +332,124 @@ const FMCG = [
   }
 ];
 
+const BHARAT_ORGANICS = [
+  // 1. Organic Grains & Atta
+  {
+    id: 101,
+    name: "Bharat Organics Whole Wheat Chakki Atta",
+    category: "Organic Grains & Atta",
+    unit: "5 Kg Pack",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0wL5Q9vZ6xJ8qP3tY2mK7nB4cV1fH8sD9wE&s=10",
+    desc: "Stone-ground 100% certified organic MP Sharbati wheat flour with natural bran and fiber intact."
+  },
+  {
+    id: 102,
+    name: "Bharat Organics Aged Organic Basmati Rice",
+    category: "Organic Grains & Atta",
+    unit: "1 Kg / 5 Kg",
+    image: "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3mN8pL2vK9wR4xJ7qY5bF1cH6sD0eG2uA8z&s=10",
+    desc: "Aromatic long-grain Himalayan organic basmati rice grown without synthetic fertilizers."
+  },
+  {
+    id: 103,
+    name: "Bharat Organics Multigrain & Khapli Wheat Atta",
+    category: "Organic Grains & Atta",
+    unit: "2 Kg Pack",
+    image: "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7vB2nM9kL4xP8wR1tY6fC3hJ5sD0eG9uA2z&s=10",
+    desc: "Low-GI heirloom Emmer (Khapli) wheat blended with organic ragi, jowar, and chana."
+  },
+
+  // 2. Organic Pulses & Millets
+  {
+    id: 104,
+    name: "Bharat Organics Unpolished Toor / Arhar Dal",
+    category: "Organic Pulses & Millets",
+    unit: "1 Kg Pack",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4wK9pL3vM8xR2tY7bF5cH1jN6sD0eG8uA4z&s=10",
+    desc: "Farm-fresh unpolished organic arhar dal rich in plant protein and natural flavor."
+  },
+  {
+    id: 105,
+    name: "Bharat Organics Organic Moong Dal & Rajma Chitra",
+    category: "Organic Pulses & Millets",
+    unit: "1 Kg Pack",
+    image: "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcV8nM3pL7vK2xR9wY4tF6cH1jB5sD0eG7uA3z&s=10",
+    desc: "Chemical-free split yellow moong dal and Himalayan organic rajma beans."
+  },
+  {
+    id: 106,
+    name: "Bharat Organics Ragi, Jowar & Foxtail Millets",
+    category: "Organic Pulses & Millets",
+    unit: "1 Kg Pack",
+    image: "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcW5kL9pM2vN8xR4tY7bF3cH6jQ1sD0eG5uA9z&s=10",
+    desc: "Gluten-free ancient Indian Siridhanya millets for wholesome rotis, khichdi, and porridge."
+  },
+
+  // 3. Cold-Pressed Oils & Ghee
+  {
+    id: 107,
+    name: "Bharat Organics Wood-Pressed Kachi Ghani Mustard Oil",
+    category: "Cold-Pressed Oils & Ghee",
+    unit: "1 Litre Bottle",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6knsF9MEVlFQ67zNnhjmw5l2_UniubPAI_HdhxSfTAivd35DZ00gUBPFv&s=10",
+    desc: "First-press organic black & yellow mustard oil extracted at low temperatures in wooden ghani."
+  },
+  {
+    id: 108,
+    name: "Bharat Organics Pure A2 Gir Cow Bilona Ghee",
+    category: "Cold-Pressed Oils & Ghee",
+    unit: "500 ml / 1 L Glass Jar",
+    image: "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcX9mN4pL8vK3xR7wY2tF5cH1jB6sD0eG4uA7z&s=10",
+    desc: "Hand-churned Vedic Bilona A2 ghee made from curd of grass-fed indigenous Gir cows."
+  },
+  {
+    id: 109,
+    name: "Bharat Organics Cold-Pressed Groundnut & Coconut Oil",
+    category: "Cold-Pressed Oils & Ghee",
+    unit: "1 Litre Bottle",
+    image: "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcY2kL8pM4vN9xR3tY7bF5cH1jQ6sD0eG3uA8z&s=10",
+    desc: "Unrefined, hexane-free cold-pressed peanut and virgin coconut oils for daily cooking."
+  },
+
+  // 4. Organic Spices & Sweeteners
+  {
+    id: 110,
+    name: "Bharat Organics Lakadong Haldi, Mirch & Dhania Powder",
+    category: "Organic Spices & Sweeteners",
+    unit: "200 g Pack",
+    image: "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcZ7nM3pL9vK4xR8wY2tF6cH1jB5sD0eG2uA6z&s=10",
+    desc: "High-curcumin organic Lakadong turmeric, Kashmiri chilli, and aromatic coriander powders."
+  },
+  {
+    id: 111,
+    name: "Bharat Organics Organic Jaggery (Gud) Powder & Cubes",
+    category: "Organic Spices & Sweeteners",
+    unit: "1 Kg Pack",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcA4kL8pM3vN9xR2tY7bF5cH1jQ6sD0eG1uA5z&s=10",
+    desc: "Sulphur-free, chemical-free natural sugarcane jaggery powder and bite-sized cubes."
+  },
+  {
+    id: 112,
+    name: "Bharat Organics Raw Wild Forest Honey & Himalayan Pink Salt",
+    category: "Organic Spices & Sweeteners",
+    unit: "500 g + 1 Kg",
+    image: "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcB8nM4pL9vK3xR7wY2tF5cH1jB6sD0eG9uA4z&s=10",
+    desc: "Unprocessed NMR-tested wildflower honey paired with mineral-rich rock salt."
+  }
+];
+
 // 2. NOW MAP THEM INTO PRODUCT_LISTS
 const PRODUCT_LISTS = {
-  "Dry Fruits": DRY_FRUITS,
-  "Grocery": GROCERY,
-  "FMCG": FMCG,
-  "All": [...DRY_FRUITS, ...GROCERY, ...FMCG]
+  DRY_FRUITS: typeof DRY_FRUITS !== "undefined" ? DRY_FRUITS : [],
+  GROCERY: typeof GROCERY !== "undefined" ? GROCERY : [],
+  FMCG: typeof FMCG !== "undefined" ? FMCG : [],
+  BHARAT_ORGANICS: typeof BHARAT_ORGANICS !== "undefined" ? BHARAT_ORGANICS : [],
+  All: [
+    ...(typeof DRY_FRUITS !== "undefined" ? DRY_FRUITS : []),
+    ...(typeof GROCERY !== "undefined" ? GROCERY : []),
+    ...(typeof FMCG !== "undefined" ? FMCG : []),
+    ...(typeof BHARAT_ORGANICS !== "undefined" ? BHARAT_ORGANICS : [])
+  ]
 };
 
 document.addEventListener("DOMContentLoaded", async () => {
