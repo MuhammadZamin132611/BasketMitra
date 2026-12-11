@@ -334,18 +334,18 @@ const FMCG = [
 
 const BHARAT_ORGANICS = [
   {
-    id: 101,
+    id: 100,
     name: "Organic Whole Wheat Atta",
-    category: "Organic Pulses & Dal",
+    category: "Organic Atta & Flour",
     unit: "5 Kg Pack",
     image: "images/BharatOrganicsWholeWheatAttaPackage.png",
-    desc: "Farm-fresh unpolished organic arhar dal rich in plant protein, natural aroma, and essential nutrients."
+    desc: "Stone-ground 100% certified organic whole wheat chakki atta with natural bran and dietary fiber intact for soft rotis."
   },
   {
     id: 101,
     name: "Organic Unpolished Toor (Arhar) Dal",
     category: "Organic Pulses & Dal",
-    unit: "1 Kg Pack",
+    unit: "500 Gm, 1 Kg",
     image: "images/BharatOrganicsArharDalPackaging.png",
     desc: "Farm-fresh unpolished organic arhar dal rich in plant protein, natural aroma, and essential nutrients."
   },
@@ -353,7 +353,7 @@ const BHARAT_ORGANICS = [
     id: 102,
     name: "Organic Unpolished Moong Dal (Dhuli)",
     category: "Organic Pulses & Dal",
-    unit: "1 Kg Pack",
+    unit: "500 Gm, 1 Kg",
     image: "images/BharatOrganicsMoongDalPouch.png",
     desc: "Light, easy-to-digest split yellow moong dal grown without synthetic fertilizers or artificial polishing."
   },
@@ -361,7 +361,7 @@ const BHARAT_ORGANICS = [
     id: 103,
     name: "Organic Unpolished Kabuli (Safed) Chana",
     category: "Organic Beans & Chana",
-    unit: "1 Kg Pack",
+    unit: "500 Gm, 1 Kg",
     image: "images/BharatOrganicsUnpolishedChickpeas.png",
     desc: "Bold, protein-rich organic white chickpeas ideal for Punjabi chole, hummus, and healthy salads."
   },
@@ -369,7 +369,7 @@ const BHARAT_ORGANICS = [
     id: 104,
     name: "Organic Unpolished Brown (Kala) Chana",
     category: "Organic Beans & Chana",
-    unit: "1 Kg Pack",
+    unit: "500 Gm, 1 Kg",
     image: "images/BharatOrganicsBrownChanaPackage.png",
     desc: "High-fiber organic black chickpeas sourced from certified farms for curries, sprouts, and roasted snacks."
   },
@@ -377,7 +377,7 @@ const BHARAT_ORGANICS = [
     id: 105,
     name: "Organic Unpolished Rajma Chitra",
     category: "Organic Beans & Chana",
-    unit: "1 Kg Pack",
+    unit: "500 Gm, 1 Kg",
     image: "images/BharatOrganicsRajmaChitraPackaging.png",
     desc: "Creamy, quick-cooking Himalayan organic speckled kidney beans with rich authentic flavor."
   },
@@ -385,7 +385,7 @@ const BHARAT_ORGANICS = [
     id: 106,
     name: "Organic Unpolished Chana Dal",
     category: "Organic Pulses & Dal",
-    unit: "1 Kg Pack",
+    unit: "500 Gm, 1 Kg",
     image: "images/BharatOrganicsChanaDalPackage.png",
     desc: "Naturally sweet, unpolished split Bengal gram packed with dietary fiber and complex carbohydrates."
   },
@@ -393,7 +393,7 @@ const BHARAT_ORGANICS = [
     id: 107,
     name: "Organic Unpolished Moong Whole (Sabut)",
     category: "Organic Whole Pulses",
-    unit: "1 Kg Pack",
+    unit: "500 Gm, 1 Kg",
     image: "images/BharatOrganicsMoongBeansPack.png",
     desc: "Whole green gram beans rich in antioxidants and minerals—ideal for sprouting, sabut dal, and khichdi."
   },
@@ -401,7 +401,7 @@ const BHARAT_ORGANICS = [
     id: 108,
     name: "Organic Unpolished Urad Dal (Dhuli)",
     category: "Organic Pulses & Dal",
-    unit: "1 Kg Pack",
+    unit: "500 Gm, 1 Kg",
     image: "images/BharatOrganicsUradDalPackaging.png",
     desc: "Pure unpolished white urad dal for crisp South Indian idli/dosa batters, vadas, and daily tadka."
   },
@@ -409,7 +409,7 @@ const BHARAT_ORGANICS = [
     id: 109,
     name: "Organic Unpolished Masoor Malka (Red)",
     category: "Organic Pulses & Dal",
-    unit: "1 Kg Pack",
+    unit: "500 Gm, 1 Kg",
     image: "images/BharatOrganicsMasoorDalPackage.png",
     desc: "Fast-cooking unpolished pink lentils rich in iron and folate for everyday comforting dal."
   },
@@ -417,7 +417,7 @@ const BHARAT_ORGANICS = [
     id: 110,
     name: "Organic Unpolished Moong Split (Chilka)",
     category: "Organic Pulses & Dal",
-    unit: "1 Kg Pack",
+    unit: "500 Gm, 1 Kg",
     image: "images/BharatOrganicsMoongDalPackage.png",
     desc: "Skin-on split green moong dal retaining full natural fiber, vitamins, and earthy taste."
   },
@@ -425,7 +425,7 @@ const BHARAT_ORGANICS = [
     id: 111,
     name: "Organic Unpolished Urad Gota White",
     category: "Organic Whole Pulses",
-    unit: "1 Kg Pack",
+    unit: "500 Gm, 1 Kg",
     image: "images/BharatOrganicsUradBeansPackage.png",
     desc: "Whole husked white urad beans sorted cleanly for fermentation batters, papad, and traditional sweets."
   },
@@ -433,7 +433,7 @@ const BHARAT_ORGANICS = [
     id: 112,
     name: "Organic Unpolished Urad Split (Chilka)",
     category: "Organic Pulses & Dal",
-    unit: "1 Kg Pack",
+    unit: "500 Gm, 1 Kg",
     image: "images/BharatOrganicsSplitUradDal.png",
     desc: "Unpolished split black gram with nutrient-dense outer husk intact for wholesome homestyle curries."
   },
@@ -441,7 +441,7 @@ const BHARAT_ORGANICS = [
     id: 113,
     name: "Organic Unpolished Masoor Dal Split",
     category: "Organic Pulses & Dal",
-    unit: "1 Kg Pack",
+    unit: "500 Gm, 1 Kg",
     image: "images/BharatOrganicsMasoorDalPackaging.png",
     desc: "Chemical-free split brown/red masoor dal cleaned hygienically and packed without artificial shine."
   },
@@ -449,7 +449,7 @@ const BHARAT_ORGANICS = [
     id: 114,
     name: "Organic Unpolished Masoor Whole (Sabut)",
     category: "Organic Whole Pulses",
-    unit: "1 Kg Pack",
+    unit: "500 Gm, 1 Kg",
     image: "images/BharatOrganicsMasoorSabutPacket.png",
     desc: "Hearty whole brown lentils high in plant protein and dietary fiber for rich slow-cooked dals."
   },
@@ -457,50 +457,50 @@ const BHARAT_ORGANICS = [
     id: 115,
     name: "Organic Unpolished Urad Whole (Sabut)",
     category: "Organic Whole Pulses",
-    unit: "1 Kg Pack",
+    unit: "500 Gm, 1 Kg",
     image: "images/BharatOrganicsUradDalPackage.png",
     desc: "Authentic whole black urad (Kaali Dal) ideal for rich Dal Makhani and traditional North Indian recipes."
   },
   {
-    id: 115,
+    id: 116,
     name: "Organic Khandsari Sugar",
-    category: "Organic Whole Pulses",
-    unit: "500Gm, 1 Kg Pack",
+    category: "Organic Sweeteners",
+    unit: "500 Gm",
     image: "images/BharatOrganicsKhandsariSugarPouch.png",
-    desc: "Authentic whole black urad (Kaali Dal) ideal for rich Dal Makhani and traditional North Indian recipes."
+    desc: "Unrefined, sulphur-free traditional raw cane khandsari sugar retaining natural molasses minerals."
   },
   {
-    id: 115,
+    id: 117,
     name: "Organic Jaggery Powder",
-    category: "Organic Whole Pulses",
-    unit: "500Gm, 1 Kg Pack",
+    category: "Organic Sweeteners",
+    unit: "500 Gm",
     image: "images/BharatOrganicsJaggeryPowderPack.png",
-    desc: "Authentic whole black urad (Kaali Dal) ideal for rich Dal Makhani and traditional North Indian recipes."
+    desc: "Chemical-free natural organic gur powder—easy to dissolve in tea, milk, desserts, and daily cooking."
   },
   {
-    id: 115,
+    id: 118,
     name: "Organic Brown Sugar",
-    category: "Organic Whole Pulses",
-    unit: "500Gm, 1 Kg Pack",
+    category: "Organic Sweeteners",
+    unit: "500 Gm",
     image: "images/BharatOrganicsBrownSugarPack.png",
-    desc: "Authentic whole black urad (Kaali Dal) ideal for rich Dal Makhani and traditional North Indian recipes."
+    desc: "Rich, moist unbleached organic cane brown sugar ideal for baking, coffee, and healthy sweetening."
   },
   {
-    id: 115,
+    id: 119,
     name: "Organic Jaggery Cube Jar",
-    category: "Organic Whole Pulses",
-    unit: "500Gm, 1 Kg Pack",
+    category: "Organic Sweeteners",
+    unit: "500 Gm",
     image: "images/BharatOrganicsJaggeryCubes.png",
-    desc: "Authentic whole black urad (Kaali Dal) ideal for rich Dal Makhani and traditional North Indian recipes."
+    desc: "Bite-sized pure organic sugarcane jaggery cubes packed hygienically for post-meal digestion and snacking."
   },
   {
-    id: 115,
+    id: 120,
     name: "Organic Apple Cider Vinegar",
-    category: "Organic Whole Pulses",
+    category: "Organic Wellness",
     unit: "",
     image: "images/OrganicAppleCiderVinegarBottle.png",
-    desc: "Authentic whole black urad (Kaali Dal) ideal for rich Dal Makhani and traditional North Indian recipes."
-  },
+    desc: "Raw, unfiltered organic Himalayan apple cider vinegar with 'The Mother' for gut health, immunity, and weight management."
+  }
 ];
 
 // 2. NOW MAP THEM INTO PRODUCT_LISTS
