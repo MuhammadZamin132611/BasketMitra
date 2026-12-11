@@ -32,83 +32,95 @@
     <div id="header-placeholder"></div>
 
     <!-- Hero Section -->
-    <section class="relative bg-gradient-to-br from-emerald-950 via-teal-900 to-emerald-800 text-white overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-20 relative z-10">
-            <!-- Department Quick Switcher -->
-            <div class="flex flex-wrap items-center gap-2 mb-6">
-                <a href="dry-fruits.html"
-                    class="bg-white/10 hover:bg-white/20 text-emerald-100 text-xs font-semibold px-3.5 py-1.5 rounded-full transition">
-                    🌰 Dry Fruits
-                </a>
-                <a href="grocery.html"
-                    class="bg-white/10 hover:bg-white/20 text-emerald-100 text-xs font-semibold px-3.5 py-1.5 rounded-full transition">
-                    🌾 Grocery
-                </a>
-                <a href="fmcg.html"
-                    class="bg-white/10 hover:bg-white/20 text-emerald-100 text-xs font-semibold px-3.5 py-1.5 rounded-full transition">
-                    🧴 FMCG
-                </a>
-                <a href="bharat-organics.html"
-                    class="bg-amber-400 text-emerald-950 text-xs font-extrabold px-3.5 py-1.5 rounded-full shadow">
-                    🌿 Bharat Organics
-                </a>
+    <section class="relative bg-[#0D584F] text-white overflow-hidden">
+        <!-- Seamless Background Image Layer (Dry-Fruits Hero Style) -->
+        <div class="absolute inset-0 flex justify-end pointer-events-none">
+            <!-- Exact Base Color -->
+            <div class="absolute inset-0 bg-[#0D584F]"></div>
+
+            <!-- Right-aligned Banner Image -->
+            <img src="images/bharat-organics-banner.png"
+                alt="Bharat Organics Certified Organic Staples, Spices & Dry Fruits"
+                class="relative h-full w-auto max-w-none md:max-w-[68%] lg:max-w-[65%] object-contain object-right z-10">
+
+            <!-- Seamless Left-to-Right Fade (Eliminates Sharp Edge Seam) -->
+            <div
+                class="absolute inset-0 bg-gradient-to-r from-[#0D584F] via-[#0D584F] via-[30%] md:via-[42%] to-transparent z-20">
             </div>
 
-            <div class="grid lg:grid-cols-12 gap-10 items-center">
-                <div class="lg:col-span-7">
-                    <span
-                        class="inline-block bg-amber-500/20 border border-amber-400/40 text-amber-200 text-xs font-bold px-3 py-1 rounded-full mb-4">
-                        🌿 100% Chemical-Free &amp; Farm-Direct • NPOP &amp; Jaivik Bharat Certified
-                    </span>
-                    <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold leading-tight">
-                        Pure <span class="text-amber-300">Bharat Organics</span> — From Trusted Indian Farms to Your
-                        Kitchen
-                    </h1>
-                    <p class="mt-4 text-emerald-100 text-base md:text-lg leading-relaxed max-w-2xl">
-                        Unpolished organic dals, stone-ground whole grains, wood-pressed oils, pure A2 Gir cow ghee, and
-                        natural
-                        jaggery—sourced directly from certified organic farmers and delivered across Delhi.
-                    </p>
+            <!-- Subtle Top & Bottom Edge Blend -->
+            <div class="absolute inset-0 bg-gradient-to-t from-[#0D584F]/60 via-transparent to-[#0D584F]/40 z-20">
+            </div>
+        </div>
 
-                    <!-- Trust Pills -->
-                    <div class="mt-6 flex flex-wrap gap-3 text-xs font-semibold text-emerald-100">
-                        <span class="bg-white/10 border border-white/15 px-3 py-1.5 rounded-lg">✅ Zero Pesticides &amp;
-                            Chemicals</span>
-                        <span class="bg-white/10 border border-white/15 px-3 py-1.5 rounded-lg">🌾 Unpolished &amp;
-                            Nutrient-Rich</span>
-                        <span class="bg-white/10 border border-white/15 px-3 py-1.5 rounded-lg">⚡ Express Delhi
-                            Delivery</span>
-                    </div>
+        <!-- Hero Content -->
+        <div
+            class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-[420px] md:min-h-[480px] flex items-center z-30 reveal">
+            <div class="max-w-xl lg:max-w-2xl py-10 md:py-14">
+                <!-- Department Quick Switcher -->
+                <div class="flex flex-wrap items-center gap-2 mb-5">
+                    <a href="dry-fruits.html"
+                        class="bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/15 text-emerald-100 text-xs font-semibold px-3.5 py-1.5 rounded-full transition">
+                        🌰 Dry Fruits
+                    </a>
+                    <a href="grocery.html"
+                        class="bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/15 text-emerald-100 text-xs font-semibold px-3.5 py-1.5 rounded-full transition">
+                        🌾 Grocery
+                    </a>
+                    <a href="fmcg.html"
+                        class="bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/15 text-emerald-100 text-xs font-semibold px-3.5 py-1.5 rounded-full transition">
+                        🧴 FMCG
+                    </a>
+                    <a href="bharat-organics.html"
+                        class="bg-amber-400 text-emerald-950 text-xs font-extrabold px-3.5 py-1.5 rounded-full shadow-lg shadow-black/20">
+                        🌿 Bharat Organics
+                    </a>
                 </div>
 
-                <!-- Organic Promise Card -->
-                <div class="lg:col-span-5">
-                    <div
-                        class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-6 space-y-4 shadow-xl">
-                        <div class="flex items-center justify-between border-b border-white/15 pb-3">
-                            <span class="text-xs font-bold uppercase tracking-wider text-amber-300">Why Bharat
-                                Organics?</span>
-                            <span
-                                class="bg-emerald-500/30 text-emerald-100 text-[11px] font-bold px-2.5 py-0.5 rounded-full">Farm
-                                Traceable</span>
-                        </div>
-                        <ul class="space-y-3 text-sm text-emerald-50">
-                            <li class="flex items-start gap-2.5">
-                                <span class="text-amber-300 font-bold">01.</span>
-                                <span><strong>Cold-Pressed &amp; Bilona Processed:</strong> Retains natural
-                                    antioxidants, aroma, and healthy fats.</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <span class="text-amber-300 font-bold">02.</span>
-                                <span><strong>Unpolished Grains &amp; Pulses:</strong> No artificial shine, wax, or
-                                    chemical bleaching agents.</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <span class="text-amber-300 font-bold">03.</span>
-                                <span><strong>One-Tap WhatsApp Ordering:</strong> Add organic essentials to your basket
-                                    and confirm in seconds.</span>
-                            </li>
-                        </ul>
+                <!-- Top Tag Badge -->
+                <div
+                    class="inline-flex items-center gap-2 bg-amber-400/15 border border-amber-300/30 text-amber-300 text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full">
+                    <span>🌿</span>
+                    <span>100% Chemical-Free &amp; Farm-Direct • NPOP &amp; Jaivik Bharat</span>
+                </div>
+
+                <!-- Main Heading -->
+                <h1
+                    class="text-3xl md:text-4xl lg:text-5xl font-extrabold mt-3.5 leading-tight tracking-tight text-white">
+                    Pure <span class="text-amber-300">Bharat Organics</span> — From Trusted Indian Farms to Your Kitchen
+                </h1>
+
+                <!-- Tagline & Description -->
+                <p class="text-emerald-100 text-sm md:text-base mt-3.5 leading-relaxed max-w-lg">
+                    Unpolished organic dals, stone-ground whole grains, wood-pressed oils, pure A2 Gir cow ghee, and
+                    natural jaggery—sourced directly from certified organic farmers and delivered across Delhi.
+                </p>
+
+                <!-- Trust Pills -->
+                <div class="mt-6 flex flex-wrap gap-2.5 text-xs font-semibold text-emerald-100">
+                    <span class="bg-white/10 backdrop-blur-sm border border-white/15 px-3 py-1.5 rounded-lg">✅ Zero
+                        Pesticides &amp; Chemicals</span>
+                    <span class="bg-white/10 backdrop-blur-sm border border-white/15 px-3 py-1.5 rounded-lg">🌾
+                        Unpolished
+                        &amp; Nutrient-Rich</span>
+                    <span class="bg-white/10 backdrop-blur-sm border border-white/15 px-3 py-1.5 rounded-lg">⚡ Express
+                        Delhi Delivery</span>
+                </div>
+
+                <!-- Bottom Trust Badges Strip -->
+                <div
+                    class="mt-7 pt-4 border-t border-white/15 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-emerald-100 font-medium">
+                    <div class="flex items-center gap-1.5">
+                        <span class="text-amber-300">✔</span>
+                        <span>NPOP &amp; Jaivik Bharat Certified</span>
+                    </div>
+                    <div class="flex items-center gap-1.5">
+                        <span class="text-amber-300">📦</span>
+                        <span>Farm-Traceable Sealed Packs</span>
+                    </div>
+                    <div class="flex items-center gap-1.5">
+                        <span class="text-amber-300">🚚</span>
+                        <span>Same-Day Delhi Delivery</span>
                     </div>
                 </div>
             </div>
