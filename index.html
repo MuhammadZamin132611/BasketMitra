@@ -11,79 +11,133 @@
 <body class="bg-stone-50 text-stone-800 font-sans">
         <div id="header-placeholder"></div>
 
-        <!-- Hero Section -->
-        <section class="bg-gradient-to-br from-emerald-900 via-emerald-800 to-teal-800 text-white">
+        <section id="home-hero-slider" class="relative bg-[#0D584F] text-white overflow-hidden">
+                <!-- Full-Bleed Seamless Background Image Slider -->
+                <div class="absolute inset-0 pointer-events-none select-none overflow-hidden">
+                        <!-- Base Color -->
+                        <div class="absolute inset-0 bg-[#0D584F]"></div>
+
+                        <!-- Slide 1: All-in-One Basket -->
+                        <img src="images/home-banner.png" alt="Basket Mitra Dry Fruits, Groceries & FMCG"
+                                class="hero-slide absolute inset-y-0 right-0 h-full w-auto max-w-none object-contain object-right opacity-100 transition-opacity duration-1000 ease-in-out z-10">
+
+                        <!-- Slide 2: Dry Fruits -->
+                        <img src="images/home-banner1.png" alt="Premium Dry Fruits & Nuts"
+                                class="hero-slide absolute inset-y-0 right-0 h-full w-auto max-w-none object-contain object-right opacity-0 transition-opacity duration-1000 ease-in-out z-10">
+
+                        <!-- Slide 3: Grocery & Spices -->
+                        <img src="images/home-banner2.png" alt="Atta, Pulses, Oils & Spices"
+                                class="hero-slide absolute inset-y-0 right-0 h-full w-auto max-w-none object-contain object-right opacity-0 transition-opacity duration-1000 ease-in-out z-10">
+
+                        <!-- Slide 4: FMCG & Household Care -->
+                        <img src="images/home-banner3.png" alt="Personal Care & Home Hygiene Essentials"
+                                class="hero-slide absolute inset-y-0 right-0 h-full w-auto max-w-none object-contain object-right opacity-0 transition-opacity duration-1000 ease-in-out z-10">
+
+                        <img src="images/home-banner4.png" alt="Personal Care & Home Hygiene Essentials"
+                                class="hero-slide absolute inset-y-0 right-0 h-full w-auto max-w-none object-contain object-right opacity-0 transition-opacity duration-1000 ease-in-out z-10">
+
+                        <img src="images/home-banner5.png" alt="Personal Care & Home Hygiene Essentials"
+                                class="hero-slide absolute inset-y-0 right-0 h-full w-auto max-w-none object-contain object-right opacity-0 transition-opacity duration-1000 ease-in-out z-10">
+
+                        <!-- Mobile Readability Overlay (Covers text area on small screens) -->
+                        <div class="absolute inset-0 bg-[#0D584F]/85 md:hidden z-20"></div>
+
+                        <!-- Desktop Left-Side Gradient Fade (Keeps left text crisp, right products 100% clear) -->
+                        <div
+                                class="hidden md:block absolute inset-y-0 left-0 w-[62%] bg-gradient-to-r from-[#0D584F] via-[#0D584F]/95 to-transparent z-20">
+                        </div>
+
+                        <!-- Subtle Bottom Edge Blend -->
+                        <div
+                                class="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#0D584F] to-transparent z-20">
+                        </div>
+                </div>
+
+                <!-- Main Hero Content -->
                 <div
-                        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-20 grid md:grid-cols-2 gap-10 items-center">
-                        <div class="reveal">
+                        class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-[480px] md:min-h-[540px] py-12 md:py-16 flex flex-col justify-between z-30">
+
+                        <!-- Left Text Column -->
+                        <div class="max-w-xl lg:max-w-2xl reveal my-auto">
                                 <span
-                                        class="inline-block bg-amber-500/20 border border-amber-400/40 text-amber-200 text-xs font-bold px-3 py-1 rounded-full mb-4">
-                                        ⚡ 45-Min Express Delhi Delivery • Retail &amp; Wholesale Quality
+                                        class="inline-flex items-center gap-1.5 bg-amber-400/15 border border-amber-300/35 text-amber-300 text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full mb-4">
+                                        <span>⚡</span>
+                                        <span>45-Min Express Delhi Delivery • Retail &amp; Wholesale</span>
                                 </span>
-                                <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">
+
+                                <h1
+                                        class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight text-white">
                                         Premium Dry Fruits, Groceries &amp; Daily Essentials — <span
                                                 class="text-amber-300">Direct on WhatsApp!</span>
                                 </h1>
-                                <p class="mt-4 text-emerald-100 text-base md:text-lg leading-relaxed">
+
+                                <p
+                                        class="mt-4 text-emerald-100 text-sm sm:text-base md:text-lg leading-relaxed max-w-lg">
                                         From Kashmiri Mamra Almonds and Goan Cashews to Aashirvaad Atta, Tata Sampann
                                         Pulses, and everyday household care—build your basket and get fresh doorstep
                                         delivery across Delhi.
                                 </p>
-                                <div class="mt-7 flex flex-wrap gap-4">
+
+                                <!-- Action Buttons -->
+                                <div class="mt-7 flex flex-wrap gap-3.5">
                                         <a href="#catalog"
-                                                class="bg-amber-500 hover:bg-amber-600 text-stone-950 font-bold px-6 py-3.5 rounded-xl shadow-lg transition">
+                                                class="bg-amber-400 hover:bg-amber-300 text-emerald-950 font-bold px-6 py-3.5 rounded-xl shadow-lg shadow-black/20 transition">
                                                 Shop 16+ Ration Items
                                         </a>
-                                        <button onclick="quickOrderItem('Handwritten Parchi / Custom List Order', 0, 'Custom List')"
-                                                class="bg-green-600 hover:bg-green-500 text-white font-semibold px-6 py-3.5 rounded-xl shadow transition">
-                                                📲 Send Parchi Photo on WhatsApp
+                                        <button type="button"
+                                                onclick="quickOrderItem('Handwritten Parchi / Custom List Order', 0, 'Custom List')"
+                                                class="bg-emerald-600/90 hover:bg-emerald-500 border border-emerald-400/30 text-white font-semibold px-6 py-3.5 rounded-xl shadow transition">
+                                                📲 Send Requirement Photo on WhatsApp
                                         </button>
                                 </div>
 
                                 <!-- Trust Strip -->
-                                <div class="grid grid-cols-3 gap-4 mt-8 pt-6 border-t border-white/15 text-xs">
+                                <div
+                                        class="grid grid-cols-3 gap-4 sm:gap-6 mt-8 pt-6 border-t border-white/15 max-w-md text-xs">
                                         <div>
-                                                <span class="block text-lg font-extrabold text-amber-300">5+
+                                                <span class="block text-base sm:text-lg font-extrabold text-amber-300">5+
                                                         Years</span>
                                                 <span class="text-emerald-200">Trusted in Delhi</span>
                                         </div>
                                         <div>
-                                                <span class="block text-lg font-extrabold text-amber-300">Free
+                                                <span class="block text-base sm:text-lg font-extrabold text-amber-300">Free
                                                         Delivery</span>
                                                 <span class="text-emerald-200">Orders above ₹499</span>
                                         </div>
                                         <div>
-                                                <span class="block text-lg font-extrabold text-amber-300">COD /
-                                                        UPI</span>
+                                                <span class="block text-base sm:text-lg font-extrabold text-amber-300">COD
+                                                        / UPI</span>
                                                 <span class="text-emerald-200">Pay at Doorstep</span>
                                         </div>
                                 </div>
                         </div>
 
-                        <div
-                                class="reveal bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-6 space-y-4">
-                                <h3 class="font-bold text-lg text-amber-300">3-Step Easy WhatsApp Order</h3>
-                                <div class="flex items-start gap-3">
-                                        <span
-                                                class="bg-amber-500 text-stone-950 font-bold w-7 h-7 rounded-full flex items-center justify-center shrink-0">1</span>
-                                        <p class="text-sm text-emerald-50">Filter categories or search items below and
-                                                click <b>+ Add Basket</b>.</p>
-                                </div>
-                                <div class="flex items-start gap-3">
-                                        <span
-                                                class="bg-amber-500 text-stone-950 font-bold w-7 h-7 rounded-full flex items-center justify-center shrink-0">2</span>
-                                        <p class="text-sm text-emerald-50">Open your <b>Basket</b> at the top right,
-                                                select your Delhi colony, and enter your house address.</p>
-                                </div>
-                                <div class="flex items-start gap-3">
-                                        <span
-                                                class="bg-amber-500 text-stone-950 font-bold w-7 h-7 rounded-full flex items-center justify-center shrink-0">3</span>
-                                        <p class="text-sm text-emerald-50">Hit <b>Send Order on WhatsApp</b> — our rider
-                                                dispatches within 30–45 minutes!</p>
+                        <!-- Bottom Bar: Slide Label + Interactive Dots -->
+                        <div class="mt-8 pt-4 flex items-center justify-between max-w-xl lg:max-w-2xl">
+                                <span id="hero-slide-caption"
+                                        class="text-xs font-semibold uppercase tracking-wider text-emerald-200/90 bg-white/10 backdrop-blur-sm border border-white/10 px-3 py-1 rounded-full">
+                                        Complete Monthly Basket
+                                </span>
+
+                                <div class="flex items-center gap-2 bg-[#093E37]/80 backdrop-blur-sm border border-white/15 px-3 py-2 rounded-full"
+                                        aria-label="Hero Slide Controls">
+                                        <button type="button" onclick="goToHeroSlide(0)"
+                                                class="hero-dot h-2 w-7 rounded-full bg-amber-400 transition-all duration-300"
+                                                aria-label="Slide 1"></button>
+                                        <button type="button" onclick="goToHeroSlide(1)"
+                                                class="hero-dot h-2 w-2 rounded-full bg-white/35 hover:bg-white/70 transition-all duration-300"
+                                                aria-label="Slide 2"></button>
+                                        <button type="button" onclick="goToHeroSlide(2)"
+                                                class="hero-dot h-2 w-2 rounded-full bg-white/35 hover:bg-white/70 transition-all duration-300"
+                                                aria-label="Slide 3"></button>
+                                        <button type="button" onclick="goToHeroSlide(3)"
+                                                class="hero-dot h-2 w-2 rounded-full bg-white/35 hover:bg-white/70 transition-all duration-300"
+                                                aria-label="Slide 4"></button>
                                 </div>
                         </div>
                 </div>
         </section>
+
 
         <!-- Product Catalog with Search & Filter -->
         <section id="catalog" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">

@@ -728,3 +728,93 @@ window.addEventListener("pageshow", () => {
 window.addEventListener("pagehide", () => {
   closeAllMenus();
 });
+
+
+// home image slider
+
+document.addEventListener('DOMContentLoaded', function () {
+  const heroSection = document.getElementById('home-hero-slider');
+  if (!heroSection) return;
+
+  const slides = heroSection.querySelectorAll('.hero-slide');
+  const dots = heroSection.querySelectorAll('.hero-dot');
+  const captionEl = document.getElementById('hero-slide-caption');
+  const captions = [
+    'Complete Monthly Basket',
+    'Khari Baoli Dry Fruits & Nuts',
+    'Naya Bazaar Staples & Spices',
+    'Daily FMCG & Home Care'
+  ];
+
+  if (!slides.length) return;
+
+  // Preload all slide images upfront so transitions never flicker
+  slides.forEach((slide) => {
+    const preloader = new Image();
+    preloader.src = slide.getAttribute('src');
+  });
+
+  let currentSlide = 0;
+  const intervalMs = 3500;
+  let timer = null;
+
+  function showSlide(index) {
+    currentSlide = ((index % slides.length) + slides.length) % slides.length;
+
+    slides.forEach((slide, i) => {
+      if (i === currentSlide) {
+        slide.classList.remove('opacity-0');
+        slide.classList.add('opacity-100');
+      } else {
+        slide.classList.remove('opacity-100');
+        slide.classList.add('opacity-0');
+      }
+    });
+
+    dots.forEach((dot, i) => {
+      if (i === currentSlide) {
+        dot.classList.remove('w-2', 'bg-white/35');
+        dot.classList.add('w-7', 'bg-amber-400');
+      } else {
+        dot.classList.remove('w-7', 'bg-amber-400');
+        dot.classList.add('w-2', 'bg-white/35');
+      }
+    });
+
+    if (captionEl && captions[currentSlide]) {
+      captionEl.textContent = captions[currentSlide];
+    }
+  }
+
+  function startInfiniteLoop() {
+    stopInfiniteLoop();
+    timer = setInterval(() => {
+      showSlide(currentSlide + 1);
+    }, intervalMs);
+  }
+
+  function stopInfiniteLoop() {
+    if (timer) {
+      clearInterval(timer);
+      timer = null;
+    }
+  }
+
+  window.goToHeroSlide = function (index) {
+    showSlide(index);
+    startInfiniteLoop();
+  };
+
+  // Keep looping smoothly when switching browser tabs
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) {
+      stopInfiniteLoop();
+    } else {
+      startInfiniteLoop();
+    }
+  });
+
+  // Initialize first slide and start continuous infinite loop
+  showSlide(0);
+  startInfiniteLoop();
+});
