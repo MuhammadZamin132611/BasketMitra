@@ -10,7 +10,7 @@ const DRY_FRUITS = [
     category: "Almonds & Cashews",
     unit: "250g, 500g, 1kg",
     image: "/images/CaliforniaAlmonds.png",
-    desc: "Crunchy, sweet California almonds packed fresh from Khari Baoli."
+    desc: "Crunchy, sweet California almonds packed fresh."
   },
   {
     id: 2,
@@ -503,17 +503,125 @@ const BHARAT_ORGANICS = [
   }
 ];
 
+const DAILY_SNACKS = [
+  // 1. Roasted Makhana & Trail Mix
+  {
+    id: 201,
+    name: "Peri-Peri & Pudina Roasted Makhana",
+    category: "Roasted Makhana & Trail Mix",
+    unit: "100 g Pouch",
+    image: "images/RoastedMakhanaPack.png",
+    desc: "Crunchy fox nuts slow-roasted in olive oil with tangy peri-peri and refreshing mint seasoning."
+  },
+  {
+    id: 202,
+    name: "7-in-1 Super Seeds & Berry Trail Mix",
+    category: "Roasted Makhana & Trail Mix",
+    unit: "250 g Jar / Pouch",
+    image: "images/SeedBerryTrailMix.png",
+    desc: "Power blend of roasted almonds, cashews, pumpkin seeds, sunflower seeds, cranberries, and black raisins."
+  },
+  {
+    id: 203,
+    name: "Himalayan Pink Salt Roasted Makhana",
+    category: "Roasted Makhana & Trail Mix",
+    unit: "100 g Pouch",
+    image: "images/SaltedMakhanaPack.png",
+    desc: "Light, guilt-free crunchy lotus seeds lightly seasoned with mineral-rich Himalayan rock salt."
+  },
+
+  // 2. Namkeen & Bhujia
+  {
+    id: 204,
+    name: "Bikaneri Aloo & Besan Bhujia",
+    category: "Namkeen & Bhujia",
+    unit: "400 g / 1 Kg Pack",
+    image: "images/BikaneriBhujiaPack.png",
+    desc: "Authentic crispy Rajasthani moth-bean and potato sev spiced with traditional aromatic masalas."
+  },
+  {
+    id: 205,
+    name: "Classic Salted Moong Dal & Navratan Mix",
+    category: "Namkeen & Bhujia",
+    unit: "400 g Pack",
+    image: "images/MoongDalNavratanMix.png",
+    desc: "Golden fried split moong lentils paired with crunchy nuts, sev, and sweet-tangy spices."
+  },
+  {
+    id: 206,
+    name: "Roasted Chana Jor Garam & Masala Peanuts",
+    category: "Namkeen & Bhujia",
+    unit: "250 g Pack",
+    image: "images/MasalaPeanutsChanaPack.png",
+    desc: "High-protein crunchy spiced peanuts and flattened black gram for evening tea-time munching."
+  },
+
+  // 3. Biscuits & Rusks
+  {
+    id: 207,
+    name: "Multigrain & Oats Digestive Biscuits",
+    category: "Biscuits & Rusks",
+    unit: "400 g Family Pack",
+    image: "images/DigestiveBiscuitsPack.png",
+    desc: "High-fiber whole wheat, rolled oats, and bran biscuits baked crisp for healthy tea-time dipping."
+  },
+  {
+    id: 208,
+    name: "Crispy Suji & Elaichi Tea Rusks (Toast)",
+    category: "Biscuits & Rusks",
+    unit: "300 g Pack",
+    image: "images/SujiElaichiRuskPack.png",
+    desc: "Double-baked golden semolina rusks infused with aromatic green cardamom."
+  },
+  {
+    id: 209,
+    name: "Bakery Style Jeera & Butter Cookies",
+    category: "Biscuits & Rusks",
+    unit: "350 g Box",
+    image: "images/JeeraButterCookies.png",
+    desc: "Melt-in-mouth savory roasted cumin cookies and rich butter biscuits."
+  },
+
+  // 4. Healthy & Baked Snacks
+  {
+    id: 210,
+    name: "Whole Wheat Methi & Masala Khakhra",
+    category: "Healthy & Baked Snacks",
+    unit: "200 g Vacuum Pack",
+    image: "images/MasalaKhakhraPack.png",
+    desc: "Paper-thin roasted Gujarati whole wheat crisps flavored with kasuri methi and mild spices."
+  },
+  {
+    id: 211,
+    name: "Baked Ragi & Jowar Multigrain Chips",
+    category: "Healthy & Baked Snacks",
+    unit: "150 g Pouch",
+    image: "images/BakedRagiChipsPack.png",
+    desc: "Non-fried crispy millet triangles seasoned with tangy tomato and herbs."
+  },
+  {
+    id: 212,
+    name: "Crispy Banana Chips (Coconut Oil Roasted)",
+    category: "Healthy & Baked Snacks",
+    unit: "200 g Pack",
+    image: "images/BananaChipsPack.png",
+    desc: "Thinly sliced raw Nendran banana wafers cooked in pure coconut oil with black pepper."
+  }
+];
+
 // 2. NOW MAP THEM INTO PRODUCT_LISTS
 const PRODUCT_LISTS = {
   DRY_FRUITS: typeof DRY_FRUITS !== "undefined" ? DRY_FRUITS : [],
   GROCERY: typeof GROCERY !== "undefined" ? GROCERY : [],
   FMCG: typeof FMCG !== "undefined" ? FMCG : [],
   BHARAT_ORGANICS: typeof BHARAT_ORGANICS !== "undefined" ? BHARAT_ORGANICS : [],
+  DAILY_SNACKS: typeof DAILY_SNACKS !== "undefined" ? DAILY_SNACKS : [],
   All: [
     ...(typeof DRY_FRUITS !== "undefined" ? DRY_FRUITS : []),
     ...(typeof GROCERY !== "undefined" ? GROCERY : []),
     ...(typeof FMCG !== "undefined" ? FMCG : []),
-    ...(typeof BHARAT_ORGANICS !== "undefined" ? BHARAT_ORGANICS : [])
+    ...(typeof BHARAT_ORGANICS !== "undefined" ? BHARAT_ORGANICS : []),
+    ...(typeof DAILY_SNACKS !== "undefined" ? DAILY_SNACKS : [])
   ]
 };
 
@@ -812,7 +920,7 @@ function closeAllMenus() {
 
 function highlightActiveNav() {
   const currentPage = window.location.pathname.split("/").pop() || "index.html";
-  const categoryPages = ["dry-fruits.html", "grocery.html", "fmcg.html", "bharat-organics.html"];
+  const categoryPages = ["dry-fruits.html", "grocery.html", "fmcg.html", "bharat-organics.html", "daily-snacks.html"];
 
   document.querySelectorAll(".nav-link").forEach(link => {
     const href = link.getAttribute("href");
@@ -918,7 +1026,6 @@ document.addEventListener('DOMContentLoaded', function () {
   const captionEl = document.getElementById('hero-slide-caption');
   const captions = [
     'Complete Monthly Basket',
-    'Khari Baoli Dry Fruits & Nuts',
     'Naya Bazaar Staples & Spices',
     'Daily FMCG & Home Care'
   ];
