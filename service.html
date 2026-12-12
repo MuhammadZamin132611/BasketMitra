@@ -4,255 +4,396 @@
 <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Services | Basket Mitra</title>
+        <title>Services — Retail, Wholesale &amp; Bulk Supply | Basket Mitra</title>
+        <meta name="description"
+                content="Basket Mitra services for Retail Home Delivery, Wholesale Monthly Supply, and Bulk Orders across Dry Fruits, Rice, Dal, Grocery & FMCG in Delhi." />
+
         <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+                rel="stylesheet">
+        <style>
+                body {
+                        font-family: 'Plus Jakarta Sans', sans-serif;
+                }
+        </style>
 </head>
 
-<body class="bg-stone-50 text-stone-800 font-sans">
+<body class="bg-stone-50 text-stone-800 antialiased">
+
+        <!-- Shared Header -->
         <div id="header-placeholder"></div>
-        
 
+        <!-- 1. Home Delivery Hero Banner (Using 1.jpeg & #0D584F Theme) -->
         <section class="relative bg-[#0D584F] text-white overflow-hidden">
-                <!-- Seamless Background Image Layer (Dry-Fruits & About Hero Style) -->
-                <div class="absolute inset-0 flex justify-end pointer-events-none">
-                        <!-- Exact Base Color -->
-                        <div class="absolute inset-0 bg-[#0D584F]"></div>
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-20 relative z-10">
+                        <div class="grid lg:grid-cols-12 gap-10 items-center">
+                                <!-- Left Copy -->
+                                <div class="lg:col-span-6">
+                                        <span
+                                                class="inline-block bg-amber-500/20 border border-amber-400/40 text-amber-200 text-xs font-bold px-3.5 py-1.5 rounded-full mb-4">
+                                                🚚 Retail • Wholesale • Bulk Supply Across Delhi
+                                        </span>
+                                        <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold leading-tight">
+                                                Doorstep Home Delivery to <span class="text-amber-300">Wholesale &amp;
+                                                        Bulk</span> Supply
+                                        </h1>
+                                        <p class="mt-4 text-emerald-100 text-base md:text-lg leading-relaxed">
+                                                Whether you need everyday family groceries delivered to your doorstep,
+                                                monthly wholesale supply, or bulk sacks
+                                                for offices, PGs, and events—order directly via WhatsApp with
+                                                transparent Delhi pricing.
+                                        </p>
 
-                        <!-- Right-aligned Banner Image -->
-                        <img src="images/service-banner.png"
-                                alt="Basket Mitra Services - Custom Gift Hampers, Bulk Orders & Delhi Delivery"
-                                class="relative h-full w-auto max-w-none md:max-w-[68%] lg:max-w-[65%] object-contain object-right z-10">
+                                        <!-- Service Mode Badges -->
+                                        <div class="mt-6 flex flex-wrap gap-2.5 text-xs font-bold">
+                                                <a href="#service-tiers"
+                                                        class="bg-amber-400 hover:bg-amber-300 text-emerald-950 px-5 py-2.5 rounded-xl shadow transition">
+                                                        Explore Service Plans
+                                                </a>
+                                                <button onclick="quickOrderItem('Basket Mitra Service Inquiry', 'Custom Requirement')"
+                                                        class="bg-white/10 hover:bg-white/20 border border-white/20 text-white px-5 py-2.5 rounded-xl transition">
+                                                        💬 Order on WhatsApp
+                                                </button>
+                                        </div>
+                                </div>
 
-                        <!-- Seamless Left-to-Right Fade (Eliminates Sharp Edge Seam) -->
-                        <div
-                                class="absolute inset-0 bg-gradient-to-r from-[#0D584F] via-[#0D584F] via-30% md:via-42% to-transparent z-20">
-                        </div>
-
-                        <!-- Subtle Top & Bottom Edge Blend -->
-                        <div
-                                class="absolute inset-0 bg-gradient-to-t from-[#0D584F]/60 via-transparent to-[#0D584F]/40 z-20">
+                                <!-- Right Hero Image (1.jpeg - Home Delivery Hero Banner) -->
+                                <div class="lg:col-span-6">
+                                        <div
+                                                class="relative rounded-3xl overflow-hidden border-2 border-white/15 shadow-2xl bg-[#10534A]">
+                                                <img src="images/service1.jpeg" alt="Basket Mitra Doorstep Home Delivery"
+                                                        class="w-full h-72 sm:h-80 md:h-96 object-cover object-center" />
+                                                <div
+                                                        class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0D584F] via-[#0D584F]/70 to-transparent p-5 flex items-center justify-between">
+                                                        <div>
+                                                                <p
+                                                                        class="text-xs font-bold uppercase tracking-wider text-amber-300">
+                                                                        Express Doorstep Service</p>
+                                                                <p class="text-sm font-semibold text-white">Fresh
+                                                                        groceries, pulses, oils &amp; daily essentials
+                                                                        packed
+                                                                        with care</p>
+                                                        </div>
+                                                        <span
+                                                                class="hidden sm:inline-block bg-emerald-500/30 border border-emerald-300/30 text-white text-xs font-bold px-3 py-1 rounded-full">
+                                                                Fast Dispatch
+                                                        </span>
+                                                </div>
+                                        </div>
+                                </div>
                         </div>
                 </div>
+        </section>
 
-                <!-- Hero Content -->
+        <!-- 2. Retail, Wholesale & Bulk Quantity Cards (With 2.jpeg Wholesale Banner) -->
+        <section id="service-tiers" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+                <!-- Grocery & Wholesale Visual Banner (2.jpeg) -->
                 <div
-                        class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-[420px] md:min-h-[480px] flex items-center z-30 reveal">
-                        <div class="max-w-xl lg:max-w-2xl py-10 md:py-14">
-                                <!-- Top Tag Badge -->
-                                <div
-                                        class="inline-flex items-center gap-2 bg-amber-400/15 border border-amber-300/30 text-amber-300 text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full">
-                                        <span>🎁</span>
-                                        <span>Tailored Solutions • Retail, Bulk & Festive Gifting</span>
-                                </div>
-
-                                <!-- Main Heading -->
-                                <h1
-                                        class="text-3xl md:text-4xl lg:text-5xl font-extrabold mt-3.5 leading-tight tracking-tight text-white">
-                                        Our Services &<br class="hidden sm:inline" />
-                                        <span class="text-amber-300">Custom Gifting Solutions</span>
-                                </h1>
-
-                                <!-- Tagline & Description -->
-                                <p class="text-emerald-100 text-sm md:text-base mt-3.5 leading-relaxed max-w-lg">
-                                        From monthly household ration subscriptions and wholesale bulk supplies to
-                                        bespoke wedding and corporate dry fruit hampers—delivered fresh and on time
-                                        across Delhi NCR.
-                                </p>
-
-                                <!-- Service Highlight Pills Grid -->
-                                <div
-                                        class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mt-5 max-w-lg text-xs md:text-sm font-medium text-white/95">
-                                        <div
-                                                class="flex items-center justify-center sm:justify-start bg-white/10 backdrop-blur-sm px-2.5 py-1.5 rounded-lg border border-white/10">
-                                                <span>🎁 Gift Hampers</span>
-                                        </div>
-                                        <div
-                                                class="flex items-center justify-center sm:justify-start bg-white/10 backdrop-blur-sm px-2.5 py-1.5 rounded-lg border border-white/10">
-                                                <span>🏢 Bulk & Corporate</span>
-                                        </div>
-                                        <div
-                                                class="flex items-center justify-center sm:justify-start bg-white/10 backdrop-blur-sm px-2.5 py-1.5 rounded-lg border border-white/10">
-                                                <span>📦 Monthly Ration</span>
-                                        </div>
-                                        <div
-                                                class="flex items-center justify-center sm:justify-start bg-white/10 backdrop-blur-sm px-2.5 py-1.5 rounded-lg border border-white/10">
-                                                <span>🚚 Express Delivery</span>
+                        class="relative rounded-3xl overflow-hidden bg-[#10534A] text-white shadow-lg mb-14 border border-emerald-900/20">
+                        <div class="grid lg:grid-cols-12 items-center">
+                                <div class="lg:col-span-6 p-7 sm:p-10">
+                                        <span
+                                                class="inline-block bg-amber-400/20 border border-amber-300/40 text-amber-200 text-xs font-bold px-3 py-1 rounded-full mb-3">
+                                                🌾 Retail, Wholesale &amp; Bulk Solutions
+                                        </span>
+                                        <h2 class="text-2xl sm:text-3xl font-extrabold leading-snug">
+                                                Flexible Quantities for Every Kitchen, Shop &amp; Institution
+                                        </h2>
+                                        <p class="mt-3 text-emerald-100 text-sm md:text-base leading-relaxed">
+                                                Buy single retail packs for daily cooking, stock up on monthly family
+                                                combos at wholesale margins, or place
+                                                custom bulk orders with dedicated dispatch and GST billing.
+                                        </p>
+                                        <div class="mt-5 grid grid-cols-3 gap-3 text-center">
+                                                <div class="bg-white/10 rounded-2xl p-3 border border-white/10">
+                                                        <p class="text-amber-300 font-extrabold text-base sm:text-lg">
+                                                                Retail</p>
+                                                        <p class="text-[11px] text-emerald-100 mt-0.5">250g – 5kg Packs
+                                                        </p>
+                                                </div>
+                                                <div class="bg-white/10 rounded-2xl p-3 border border-white/10">
+                                                        <p class="text-amber-300 font-extrabold text-base sm:text-lg">
+                                                                Wholesale</p>
+                                                        <p class="text-[11px] text-emerald-100 mt-0.5">Monthly &amp;
+                                                                Carton Deals</p>
+                                                </div>
+                                                <div class="bg-white/10 rounded-2xl p-3 border border-white/10">
+                                                        <p class="text-amber-300 font-extrabold text-base sm:text-lg">
+                                                                Bulk</p>
+                                                        <p class="text-[11px] text-emerald-100 mt-0.5">25kg – 50kg Sacks
+                                                                &amp; Tins</p>
+                                                </div>
                                         </div>
                                 </div>
-
-                                <!-- Action Buttons -->
-                                <div class="flex flex-wrap gap-2.5 mt-6">
-                                        <a href="#services-list"
-                                                class="inline-flex items-center gap-2 bg-amber-400 hover:bg-amber-300 text-emerald-950 font-bold px-4 py-2.5 rounded-xl text-xs md:text-sm shadow-lg shadow-black/20 transition-all duration-200">
-                                                <span>✨</span>
-                                                <span>Explore Services</span>
-                                        </a>
-                                        <a href="contact.html"
-                                                class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/15 text-white font-semibold px-4 py-2.5 rounded-xl text-xs md:text-sm transition-all duration-200">
-                                                <span>💬</span>
-                                                <span>Request Bulk Quote</span>
-                                        </a>
-                                </div>
-
-                                <!-- Bottom Trust Badges Strip -->
-                                <div
-                                        class="mt-7 pt-4 border-t border-white/15 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-emerald-100 font-medium">
-                                        <div class="flex items-center gap-1.5">
-                                                <span class="text-amber-300">🎀</span>
-                                                <span>Custom Eco & Luxury Packing</span>
-                                        </div>
-                                        <div class="flex items-center gap-1.5">
-                                                <span class="text-amber-300">🏷️</span>
-                                                <span>Wholesale Margin Rates</span>
-                                        </div>
-                                        <div class="flex items-center gap-1.5">
-                                                <span class="text-amber-300">⚡</span>
-                                                <span>Same-Day Delhi Dispatch</span>
-                                        </div>
+                                <div class="lg:col-span-6 h-64 sm:h-80 lg:h-full">
+                                        <img src="images/service2.jpeg" alt="Grocery and Wholesale Supply Banner"
+                                                class="w-full h-full object-cover object-left" />
                                 </div>
                         </div>
                 </div>
-        </section>
 
-        <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-                <div class="reveal text-center max-w-2xl mx-auto">
-                        <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Fast • Reliable •
-                                Transparent</span>
-                        <h1 class="text-3xl md:text-4xl font-extrabold text-stone-900 mt-1">Basket Mitra Services</h1>
-                        <p class="text-stone-600 mt-3 text-sm md:text-base">
-                                From urgent morning milk & bread to full monthly family ration kits and office pantry
-                                supplies—order effortlessly on WhatsApp.
-                        </p>
-                </div>
-
-                <!-- 3 Service Cards -->
-                <div class="grid md:grid-cols-3 gap-8 mt-12">
+                <!-- 3 Service Tier Cards: Retail, Wholesale, Bulk Quantity -->
+                <div class="grid md:grid-cols-3 gap-8">
+                        <!-- Card 1: Retail Home Delivery -->
                         <div
-                                class="reveal bg-white rounded-2xl border border-stone-200 p-7 shadow-sm flex flex-col justify-between">
+                                class="bg-white rounded-3xl border border-stone-200 p-7 shadow-sm hover:shadow-md transition flex flex-col justify-between">
                                 <div>
-                                        <span
-                                                class="text-xs font-bold bg-emerald-100 text-emerald-800 px-3 py-1 rounded-full">Express
-                                                Delivery</span>
-                                        <h3 class="text-xl font-bold text-stone-900 mt-4">45-Min Colony Delivery</h3>
+                                        <div class="flex items-center justify-between">
+                                                <span
+                                                        class="text-xs font-bold bg-emerald-100 text-emerald-800 px-3 py-1 rounded-full">
+                                                        🛒 Retail Orders
+                                                </span>
+                                                <span class="text-xs font-semibold text-stone-400">Daily Needs</span>
+                                        </div>
+                                        <h3 class="text-xl font-extrabold text-stone-900 mt-4">Retail Doorstep Delivery
+                                        </h3>
                                         <p class="text-sm text-stone-600 mt-2 leading-relaxed">
-                                                Zero delivery fee on orders above ₹499 across Lajpat Nagar, GK 1 & 2,
-                                                Defence Colony, South Ex, Andrews Ganj, and Kalkaji.
+                                                Order everyday household quantities (250g, 500g, 1kg, and 5kg packs)
+                                                across dry fruits, pulses, spices,
+                                                oils, and personal care with express Delhi delivery.
                                         </p>
-                                        <ul class="mt-4 space-y-1.5 text-xs text-stone-500">
-                                                <li>• Live WhatsApp dispatch confirmation</li>
-                                                <li>• Cold-chain care for dairy & frozen items</li>
+                                        <ul
+                                                class="mt-5 space-y-2.5 text-xs text-stone-600 border-t border-stone-100 pt-4">
+                                                <li class="flex items-center gap-2">
+                                                        <span class="text-emerald-700 font-bold">✓</span> No minimum
+                                                        item count—order from 1 pack upward
+                                                </li>
+                                                <li class="flex items-center gap-2">
+                                                        <span class="text-emerald-700 font-bold">✓</span> Hygienically
+                                                        sealed &amp; freshly packed daily
+                                                </li>
+                                                <li class="flex items-center gap-2">
+                                                        <span class="text-emerald-700 font-bold">✓</span> Instant
+                                                        WhatsApp list &amp; basket checkout
+                                                </li>
                                         </ul>
                                 </div>
-                                <button onclick="quickOrderItem('Express Home Delivery Inquiry', 0, 'Service')"
-                                        class="mt-6 w-full bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-bold py-3 rounded-xl transition">
-                                        Book Express Delivery
+                                <button onclick="quickOrderItem('Retail Home Delivery Order', 'Retail Pack')"
+                                        class="mt-6 w-full bg-[#0D584F] hover:bg-emerald-900 text-white text-sm font-bold py-3 rounded-xl transition">
+                                        Order Retail on WhatsApp
                                 </button>
                         </div>
 
+                        <!-- Card 2: Wholesale Supply -->
                         <div
-                                class="reveal bg-white rounded-2xl border-2 border-amber-400 p-7 shadow-md flex flex-col justify-between">
+                                class="bg-white rounded-3xl border-2 border-amber-400 p-7 shadow-md flex flex-col justify-between relative">
                                 <div>
-                                        <span
-                                                class="text-xs font-bold bg-amber-100 text-amber-800 px-3 py-1 rounded-full">Most
-                                                Popular</span>
-                                        <h3 class="text-xl font-bold text-stone-900 mt-4">Monthly Ration & Parchi Order
-                                        </h3>
+                                        <div class="flex items-center justify-between">
+                                                <span
+                                                        class="text-xs font-bold bg-amber-100 text-amber-800 px-3 py-1 rounded-full">
+                                                        📦 Wholesale Supply
+                                                </span>
+                                                <span class="text-xs font-bold text-amber-700">Best Value</span>
+                                        </div>
+                                        <h3 class="text-xl font-extrabold text-stone-900 mt-4">Wholesale &amp; Monthly
+                                                Ration</h3>
                                         <p class="text-sm text-stone-600 mt-2 leading-relaxed">
-                                                Click a photo of your handwritten Hindi or English ration list and send
-                                                it on WhatsApp. Get <b>flat 8% discount</b> on monthly bills above
-                                                ₹3,500.
+                                                Ideal for joint families, local kirana retailers, and society groups.
+                                                Send your monthly ration list or
+                                                carton requirement on WhatsApp for direct Khari Baoli &amp; mandi rates.
                                         </p>
-                                        <ul class="mt-4 space-y-1.5 text-xs text-stone-500">
-                                                <li>• Monthly Khata facility for regular societies</li>
-                                                <li>• Free 1 Kg Sugar or Besan on ₹4,000+ orders</li>
+                                        <ul
+                                                class="mt-5 space-y-2.5 text-xs text-stone-600 border-t border-stone-100 pt-4">
+                                                <li class="flex items-center gap-2">
+                                                        <span class="text-amber-600 font-bold">✓</span> Wholesale slab
+                                                        pricing on 5kg–15kg &amp; box packs
+                                                </li>
+                                                <li class="flex items-center gap-2">
+                                                        <span class="text-amber-600 font-bold">✓</span> Handwritten
+                                                        Hindi/English parchi accepted on WhatsApp
+                                                </li>
+                                                <li class="flex items-center gap-2">
+                                                        <span class="text-amber-600 font-bold">✓</span> Scheduled
+                                                        monthly doorstep restocking
+                                                </li>
                                         </ul>
                                 </div>
-                                <button onclick="quickOrderItem('Monthly Ration Parchi Order', 3500, 'Monthly Pack')"
+                                <button onclick="quickOrderItem('Wholesale / Monthly Ration Inquiry', 'Wholesale Slab')"
                                         class="mt-6 w-full bg-amber-500 hover:bg-amber-600 text-stone-950 text-sm font-bold py-3 rounded-xl transition">
-                                        Send Parchi on WhatsApp
+                                        Request Wholesale Rate List
                                 </button>
                         </div>
 
+                        <!-- Card 3: Bulk Quantity -->
                         <div
-                                class="reveal bg-white rounded-2xl border border-stone-200 p-7 shadow-sm flex flex-col justify-between">
+                                class="bg-white rounded-3xl border border-stone-200 p-7 shadow-sm hover:shadow-md transition flex flex-col justify-between">
                                 <div>
-                                        <span
-                                                class="text-xs font-bold bg-stone-200 text-stone-800 px-3 py-1 rounded-full">B2B
-                                                & Events</span>
-                                        <h3 class="text-xl font-bold text-stone-900 mt-4">PG, Office & Bhandara Bulk
-                                        </h3>
+                                        <div class="flex items-center justify-between">
+                                                <span
+                                                        class="text-xs font-bold bg-stone-200 text-stone-800 px-3 py-1 rounded-full">
+                                                        🏭 Bulk Quantity
+                                                </span>
+                                                <span class="text-xs font-semibold text-stone-400">B2B &amp;
+                                                        Events</span>
+                                        </div>
+                                        <h3 class="text-xl font-extrabold text-stone-900 mt-4">Institutional &amp; Event
+                                                Bulk</h3>
                                         <p class="text-sm text-stone-600 mt-2 leading-relaxed">
-                                                Wholesale mandi pricing on 25kg/50kg rice & atta sacks, 15L oil tins,
-                                                tea, sugar, and eco-friendly disposables for Delhi offices, PGs, and
-                                                langars.
+                                                High-volume supply of 25kg/50kg rice &amp; atta sacks, 15L cooking oil
+                                                tins, dry fruit gift boxes, and FMCG
+                                                cases for offices, PGs, caterers, and community events.
                                         </p>
-                                        <ul class="mt-4 space-y-1.5 text-xs text-stone-500">
-                                                <li>• GST Invoice available for corporate offices</li>
-                                                <li>• Scheduled weekly pantry restocking</li>
+                                        <ul
+                                                class="mt-5 space-y-2.5 text-xs text-stone-600 border-t border-stone-100 pt-4">
+                                                <li class="flex items-center gap-2">
+                                                        <span class="text-emerald-700 font-bold">✓</span> 25kg / 50kg
+                                                        gunny bags &amp; 15L commercial tins
+                                                </li>
+                                                <li class="flex items-center gap-2">
+                                                        <span class="text-emerald-700 font-bold">✓</span> GST-compliant
+                                                        invoicing for businesses &amp; PGs
+                                                </li>
+                                                <li class="flex items-center gap-2">
+                                                        <span class="text-emerald-700 font-bold">✓</span> Dedicated
+                                                        tempo/van delivery across Delhi NCR
+                                                </li>
                                         </ul>
                                 </div>
-                                <button onclick="quickOrderItem('Bulk / Wholesale Quote Request', 0, 'Bulk Order')"
+                                <button onclick="quickOrderItem('Bulk Quantity Quote Request', '25kg / 50kg Bulk')"
                                         class="mt-6 w-full bg-stone-900 hover:bg-stone-800 text-white text-sm font-bold py-3 rounded-xl transition">
-                                        Get Wholesale Quote
+                                        Get Bulk Quantity Quote
                                 </button>
-                        </div>
-                </div>
-
-                <!-- Delhi Delivery Zones Table -->
-                <div class="reveal bg-white rounded-3xl border border-stone-200 p-6 md:p-8 mt-14 shadow-sm">
-                        <h2 class="text-xl md:text-2xl font-extrabold text-stone-900 mb-4">Delhi NCR Delivery Timings &
-                                Charges</h2>
-                        <div class="overflow-x-auto">
-                                <table class="w-full text-left border-collapse text-sm">
-                                        <thead>
-                                                <tr class="border-b border-stone-200 text-stone-500 text-xs uppercase">
-                                                        <th class="py-3 px-4">Delhi Zone / Colonies</th>
-                                                        <th class="py-3 px-4">Delivery Time</th>
-                                                        <th class="py-3 px-4">Free Delivery Above</th>
-                                                        <th class="py-3 px-4">Standard Fee</th>
-                                                </tr>
-                                        </thead>
-                                        <tbody class="divide-y divide-stone-100">
-                                                <tr>
-                                                        <td class="py-3.5 px-4 font-semibold text-stone-800">Lajpat
-                                                                Nagar (1–4), Amar Colony, Garhi, East of Kailash</td>
-                                                        <td class="py-3.5 px-4 text-emerald-700 font-bold">30 – 45 Mins
-                                                        </td>
-                                                        <td class="py-3.5 px-4">₹299</td>
-                                                        <td class="py-3.5 px-4">₹20</td>
-                                                </tr>
-                                                <tr>
-                                                        <td class="py-3.5 px-4 font-semibold text-stone-800">GK 1 & 2,
-                                                                Defence Colony, South Ex 1 & 2, Saket, Kalkaji</td>
-                                                        <td class="py-3.5 px-4 text-emerald-700 font-bold">45 – 60 Mins
-                                                        </td>
-                                                        <td class="py-3.5 px-4">₹499</td>
-                                                        <td class="py-3.5 px-4">₹30</td>
-                                                </tr>
-                                                <tr>
-                                                        <td class="py-3.5 px-4 font-semibold text-stone-800">Vasant
-                                                                Kunj, Hauz Khas, Malviya Nagar, CR Park</td>
-                                                        <td class="py-3.5 px-4 text-amber-700 font-semibold">Same Day (2
-                                                                Hrs)</td>
-                                                        <td class="py-3.5 px-4">₹799</td>
-                                                        <td class="py-3.5 px-4">₹40</td>
-                                                </tr>
-                                                <tr>
-                                                        <td class="py-3.5 px-4 font-semibold text-stone-800">Dwarka,
-                                                                Rohini, Pitampura, Janakpuri & Noida (Monthly Boxes)
-                                                        </td>
-                                                        <td class="py-3.5 px-4 text-stone-600">Next-Day Morning Slot
-                                                        </td>
-                                                        <td class="py-3.5 px-4">₹1,499</td>
-                                                        <td class="py-3.5 px-4">₹60</td>
-                                                </tr>
-                                        </tbody>
-                                </table>
                         </div>
                 </div>
         </section>
 
+        <!-- 3. Dry Fruits, Rice, Dal & FMCG Categories Banner & Showcase (3.jpeg) -->
+        <section class="bg-white border-y border-stone-200 py-16">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div class="grid lg:grid-cols-12 gap-10 items-center">
+                                <!-- Left Image (3.jpeg - Dry Fruits, Rice, Dal & FMCG Categories) -->
+                                <div class="lg:col-span-6">
+                                        <div class="rounded-3xl overflow-hidden border border-stone-200 shadow-lg">
+                                                <img src="images/service3.jpeg" alt="Dry Fruits, Rice, Dal and FMCG Categories"
+                                                        class="w-full h-72 sm:h-80 md:h-96 object-cover object-center" />
+                                        </div>
+                                </div>
+
+                                <!-- Right Category Breakdown -->
+                                <div class="lg:col-span-6 space-y-5">
+                                        <span
+                                                class="inline-block bg-emerald-100 text-emerald-800 text-xs font-bold px-3 py-1 rounded-full">
+                                                All-In-One Supply Across 4 Core Departments
+                                        </span>
+                                        <h2
+                                                class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-stone-900 leading-tight">
+                                                Rice, Dal, FMCG Under One Roof, &amp; Dry Fruits
+                                        </h2>
+                                        <p class="text-stone-600 text-sm md:text-base leading-relaxed">
+                                                Mix and match retail packs, wholesale cartons, or bulk sacks across
+                                                every department in a single WhatsApp
+                                                order:
+                                        </p>
+
+                                        <div class="grid sm:grid-cols-2 gap-4 pt-2">
+                                                <a href="dry-fruits.html"
+                                                        class="p-4 rounded-2xl bg-stone-50 hover:bg-emerald-50 border border-stone-200 hover:border-emerald-300 transition">
+                                                        <p class="font-extrabold text-stone-900 text-sm">🌰 Dry Fruits
+                                                                &amp; Nuts</p>
+                                                        <p class="text-xs text-stone-500 mt-1">Almonds, cashews,
+                                                                walnuts, pistachios, raisins &amp; dates (250g to
+                                                                10kg bulk packs).</p>
+                                                </a>
+
+                                                <a href="grocery.html"
+                                                        class="p-4 rounded-2xl bg-stone-50 hover:bg-emerald-50 border border-stone-200 hover:border-emerald-300 transition">
+                                                        <p class="font-extrabold text-stone-900 text-sm">🌾 Rice, Dal
+                                                                &amp; Atta</p>
+                                                        <p class="text-xs text-stone-500 mt-1">Aged Basmati rice,
+                                                                unpolished dals, chakki atta &amp; cooking oils
+                                                                (1kg to 50kg sacks).</p>
+                                                </a>
+
+                                                <a href="fmcg.html"
+                                                        class="p-4 rounded-2xl bg-stone-50 hover:bg-emerald-50 border border-stone-200 hover:border-emerald-300 transition">
+                                                        <p class="font-extrabold text-stone-900 text-sm">🧴 FMCG &amp;
+                                                                Home Care</p>
+                                                        <p class="text-xs text-stone-500 mt-1">Soaps, shampoos,
+                                                                detergents, floor cleaners &amp; daily hygiene
+                                                                packs.</p>
+                                                </a>
+
+                                                <a href="bharat-organics.html"
+                                                        class="p-4 rounded-2xl bg-stone-50 hover:bg-emerald-50 border border-stone-200 hover:border-emerald-300 transition">
+                                                        <p class="font-extrabold text-stone-900 text-sm">🌿 Bharat
+                                                                Organics</p>
+                                                        <p class="text-xs text-stone-500 mt-1">Certified chemical-free
+                                                                organic pulses, whole wheat atta &amp;
+                                                                natural sweeteners.</p>
+                                                </a>
+                                        </div>
+                                </div>
+                        </div>
+
+                        <!-- Quantity & Order Comparison Table -->
+                        <div class="mt-14 bg-stone-50 rounded-3xl border border-stone-200 p-6 md:p-8">
+                                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
+                                        <div>
+                                                <h3 class="text-xl font-extrabold text-stone-900">Retail vs. Wholesale
+                                                        vs. Bulk Supply Guide</h3>
+                                                <p class="text-xs text-stone-500 mt-0.5">Choose the order slab that fits
+                                                        your household or business volume</p>
+                                        </div>
+                                        <button onclick="quickOrderItem('Custom Quantity & Price Inquiry', 'All Tiers')"
+                                                class="self-start sm:self-auto bg-[#0D584F] hover:bg-emerald-900 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition">
+                                                Ask Custom Quote →
+                                        </button>
+                                </div>
+
+                                <div class="overflow-x-auto">
+                                        <table class="w-full text-left border-collapse text-sm">
+                                                <thead>
+                                                        <tr
+                                                                class="border-b border-stone-200 text-stone-500 text-xs uppercase">
+                                                                <th class="py-3 px-4">Service Tier</th>
+                                                                <th class="py-3 px-4">Typical Pack Sizes</th>
+                                                                <th class="py-3 px-4">Best For</th>
+                                                                <th class="py-3 px-4">Delivery &amp; Billing</th>
+                                                        </tr>
+                                                </thead>
+                                                <tbody class="divide-y divide-stone-200/70 bg-white">
+                                                        <tr>
+                                                                <td class="py-3.5 px-4 font-bold text-emerald-800">
+                                                                        Retail</td>
+                                                                <td class="py-3.5 px-4 text-stone-700">250g, 500g, 1kg,
+                                                                        5kg &amp; single FMCG units</td>
+                                                                <td class="py-3.5 px-4 text-stone-600">Nuclear families
+                                                                        &amp; weekly top-ups</td>
+                                                                <td class="py-3.5 px-4 text-stone-700">Express same-day
+                                                                        Delhi doorstep delivery</td>
+                                                        </tr>
+                                                        <tr>
+                                                                <td class="py-3.5 px-4 font-bold text-amber-700">
+                                                                        Wholesale</td>
+                                                                <td class="py-3.5 px-4 text-stone-700">5kg – 15kg packs,
+                                                                        multi-pack bundles &amp; cartons</td>
+                                                                <td class="py-3.5 px-4 text-stone-600">Joint families,
+                                                                        societies &amp; retail shops</td>
+                                                                <td class="py-3.5 px-4 text-stone-700">Wholesale slab
+                                                                        pricing &amp; scheduled delivery</td>
+                                                        </tr>
+                                                        <tr>
+                                                                <td class="py-3.5 px-4 font-bold text-stone-900">Bulk
+                                                                        Quantity</td>
+                                                                <td class="py-3.5 px-4 text-stone-700">25kg / 50kg
+                                                                        sacks, 15L oil tins &amp; master cases</td>
+                                                                <td class="py-3.5 px-4 text-stone-600">Offices, PGs,
+                                                                        restaurants, caterers &amp; events</td>
+                                                                <td class="py-3.5 px-4 text-stone-700">Dedicated vehicle
+                                                                        dispatch + GST invoice</td>
+                                                        </tr>
+                                                </tbody>
+                                        </table>
+                                </div>
+                        </div>
+                </div>
+        </section>
+
+        <!-- Shared Footer & Cart Drawer -->
         <div id="footer-placeholder"></div>
+
         <script src="app.js"></script>
 </body>
 
