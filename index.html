@@ -4,185 +4,626 @@
 <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Basket Mitra | Daily Grocery & WhatsApp Order in Delhi</title>
+        <title>Basket Mitra — Your Everyday Grocery Partner | Retail, Wholesale &amp; Bulk</title>
+        <meta name="description"
+                content="Fresh, Affordable & Trusted Grocery & Staples, Dry Fruits, Bharat Organics, FMCG, Daily Snacks & Wholesale Supply across Delhi NCR. Order directly on WhatsApp." />
+
+        <!-- Preconnect for fast image loading -->
+        <link rel="preconnect" href="https://encrypted-tbn0.gstatic.com" crossorigin>
+        <link rel="preconnect" href="https://encrypted-tbn1.gstatic.com" crossorigin>
+        <link rel="preconnect" href="https://encrypted-tbn2.gstatic.com" crossorigin>
+        <link rel="preconnect" href="https://encrypted-tbn3.gstatic.com" crossorigin>
+
         <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+                rel="stylesheet">
+        <style>
+                body {
+                        font-family: 'Plus Jakarta Sans', sans-serif;
+                }
+
+                /* Hide scrollbar on horizontal category strip */
+                .no-scrollbar::-webkit-scrollbar {
+                        display: none;
+                }
+
+                .no-scrollbar {
+                        -ms-overflow-style: none;
+                        scrollbar-width: none;
+                }
+        </style>
 </head>
 
-<body class="bg-stone-50 text-stone-800 font-sans">
+<body class="bg-[#F9F7F1] text-stone-800 antialiased">
+
+        <!-- Shared Header Loaded via fetch() in app.js -->
         <div id="header-placeholder"></div>
 
-        <section id="home-hero-slider" class="relative bg-[#0D584F] text-white overflow-hidden">
-                <!-- Seamless Background Image Slideshow Layer (Dry-Fruits Hero Style) -->
-                <div class="absolute inset-0 flex justify-end pointer-events-none select-none">
-                        <!-- Exact Base Color -->
-                        <div class="absolute inset-0 bg-[#0D584F]"></div>
+        <!-- Sub-Navigation Category Bar (Matching Reference Design) -->
+        <div class="bg-white border-b border-stone-200 shadow-2xs">
+                <div
+                        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex items-center justify-between gap-4 overflow-x-auto no-scrollbar">
+                        <div class="flex items-center gap-2 sm:gap-5 shrink-0">
+                                <!-- All Categories Pill -->
+                                <a href="products.html"
+                                        class="bg-[#1A6B2B] hover:bg-[#155724] text-white text-xs sm:text-sm font-bold px-3.5 py-2 rounded-lg inline-flex items-center gap-2 transition shrink-0">
+                                        <span>&#9776;</span>
+                                        <span>All Categories</span>
+                                </a>
 
-                        <!-- Slide 1 -->
-                        <img src="images/home-banner.png" alt="Basket Mitra Dry Fruits, Groceries & FMCG"
-                                class="hero-slide absolute inset-y-0 right-0 h-full w-auto max-w-none md:max-w-[68%] lg:max-w-[65%] object-contain object-right opacity-100 transition-opacity duration-1000 ease-in-out z-10">
-
-                        <!-- Slide 2 -->
-                        <img src="images/home-banner1.png" alt="Premium Dry Fruits & Nuts"
-                                class="hero-slide absolute inset-y-0 right-0 h-full w-auto max-w-none md:max-w-[68%] lg:max-w-[65%] object-contain object-right opacity-0 transition-opacity duration-1000 ease-in-out z-10">
-
-                        <!-- Slide 3 -->
-                        <img src="images/home-banner2.png" alt="Atta, Pulses, Oils & Spices"
-                                class="hero-slide absolute inset-y-0 right-0 h-full w-auto max-w-none md:max-w-[68%] lg:max-w-[65%] object-contain object-right opacity-0 transition-opacity duration-1000 ease-in-out z-10">
-
-                        <!-- Slide 4 -->
-                        <img src="images/home-banner3.png" alt="Personal Care & Home Hygiene Essentials"
-                                class="hero-slide absolute inset-y-0 right-0 h-full w-auto max-w-none md:max-w-[68%] lg:max-w-[65%] object-contain object-right opacity-0 transition-opacity duration-1000 ease-in-out z-10">
-
-                        <!-- Slide 5 -->
-                        <img src="images/home-banner4.png" alt="Custom Gift Hampers & Bulk Orders"
-                                class="hero-slide absolute inset-y-0 right-0 h-full w-auto max-w-none md:max-w-[68%] lg:max-w-[65%] object-contain object-right opacity-0 transition-opacity duration-1000 ease-in-out z-10">
-
-                        <!-- Slide 6 -->
-                        <img src="images/home-banner5.png" alt="Wholesale Quality Daily Essentials"
-                                class="hero-slide absolute inset-y-0 right-0 h-full w-auto max-w-none md:max-w-[68%] lg:max-w-[65%] object-contain object-right opacity-0 transition-opacity duration-1000 ease-in-out z-10">
-
-                        <!-- Seamless Left-to-Right Fade (Same as Dry-Fruits Page) -->
-                        <div
-                                class="absolute inset-0 bg-gradient-to-r from-[#0D584F] via-[#0D584F] via-[30%] md:via-[42%] to-transparent z-20">
+                                <!-- Department Links -->
+                                <a href="grocery.html"
+                                        class="text-xs sm:text-sm font-semibold text-stone-700 hover:text-[#1A6B2B] whitespace-nowrap transition">
+                                        Grocery &amp; Staples
+                                </a>
+                                <a href="bharat-organics.html"
+                                        class="text-xs sm:text-sm font-semibold text-stone-700 hover:text-[#1A6B2B] whitespace-nowrap transition">
+                                        Bharat Organics
+                                </a>
+                                <a href="fmcg.html"
+                                        class="text-xs sm:text-sm font-semibold text-stone-700 hover:text-[#1A6B2B] whitespace-nowrap transition">
+                                        FMCG
+                                </a>
+                                <a href="daily-snack.html"
+                                        class="text-xs sm:text-sm font-semibold text-stone-700 hover:text-[#1A6B2B] whitespace-nowrap transition">
+                                        Daily Snacks
+                                </a>
+                                <a href="dry-fruits.html"
+                                        class="text-xs sm:text-sm font-semibold text-stone-700 hover:text-[#1A6B2B] whitespace-nowrap transition">
+                                        Dry Fruits
+                                </a>
+                                <a href="fmcg.html"
+                                        class="text-xs sm:text-sm font-semibold text-stone-700 hover:text-[#1A6B2B] whitespace-nowrap transition">
+                                        Home &amp; Cleaning
+                                </a>
                         </div>
 
-                        <!-- Subtle Top & Bottom Edge Blend -->
-                        <div
-                                class="absolute inset-0 bg-gradient-to-t from-[#0D584F]/60 via-transparent to-[#0D584F]/40 z-20">
+                        <!-- Right Offers & Wholesale Quick Links -->
+                        <div class="flex items-center gap-4 shrink-0 pl-2 border-l border-stone-200">
+                                <a href="#featured-essentials"
+                                        class="text-xs sm:text-sm font-bold text-red-600 hover:text-red-700 inline-flex items-center gap-1.5 whitespace-nowrap transition">
+                                        <span class="w-2.5 h-2.5 rounded-full bg-red-600 inline-block"></span>
+                                        <span>Offers</span>
+                                </a>
+                                <a href="service.html"
+                                        class="text-xs sm:text-sm font-bold text-stone-800 hover:text-[#1A6B2B] inline-flex items-center gap-1.5 whitespace-nowrap transition">
+                                        <span>&#127970;</span>
+                                        <span>Wholesale</span>
+                                </a>
                         </div>
                 </div>
+        </div>
 
-                <!-- Hero Content (Same Height & Structure as Dry-Fruits Page) -->
-                <div
-                        class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-[420px] md:min-h-[480px] flex items-center z-30 reveal">
-                        <div class="max-w-xl lg:max-w-2xl py-10 md:py-14">
-                                <!-- Top Badge -->
-                                <div
-                                        class="inline-flex items-center gap-2 bg-amber-400/15 border border-amber-300/30 text-amber-300 text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full">
-                                        <span>⚡</span>
-                                        <span>45-Min Express Delhi Delivery • Retail &amp; Wholesale</span>
-                                </div>
+        <!-- 1. Hero Banner Section -->
+        <section
+                class="relative bg-gradient-to-br from-[#FBF8EF] via-[#F4EFE1] to-[#E5ECD8] border-b border-stone-200/80 overflow-hidden">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-16">
+                        <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-center">
 
-                                <!-- Main Heading -->
-                                <h1
-                                        class="text-3xl md:text-4xl lg:text-5xl font-extrabold mt-3.5 leading-tight tracking-tight text-white">
-                                        Premium Dry Fruits, Groceries &amp; Daily Essentials — <span
-                                                class="text-amber-300">Direct on WhatsApp!</span>
-                                </h1>
+                                <!-- Left Hero Copy & Value Badges -->
+                                <div class="lg:col-span-6 space-y-5">
+                                        <p class="text-sm sm:text-base font-bold text-[#1A6B2B] tracking-wide">
+                                                Fresh &bull; Affordable &bull; Trusted
+                                        </p>
 
-                                <!-- Tagline & Description -->
-                                <p class="text-emerald-100 text-sm md:text-base mt-3.5 leading-relaxed max-w-lg">
-                                        From Kashmiri Mamra Almonds and Goan Cashews to Aashirvaad Atta, Tata Sampann
-                                        Pulses, and everyday household care—build your basket and get fresh doorstep
-                                        delivery across Delhi.
-                                </p>
+                                        <div>
+                                                <h1
+                                                        class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-[#155724] tracking-tight leading-none">
+                                                        Basket Mitra
+                                                </h1>
+                                                <p class="text-lg sm:text-xl font-bold text-[#1F4E29] mt-2">
+                                                        Your Everyday Grocery Partner
+                                                </p>
+                                        </div>
 
-                                <!-- Action Buttons -->
-                                <div class="flex flex-wrap gap-2.5 mt-6">
-                                        <a href="#catalog"
-                                                class="inline-flex items-center gap-2 bg-amber-400 hover:bg-amber-300 text-emerald-950 font-bold px-5 py-2.5 rounded-xl text-xs md:text-sm shadow-lg shadow-black/20 transition-all duration-200">
-                                                <span>🛒</span>
-                                                <span>Shop 16+ Ration Items</span>
-                                        </a>
-                                        <button type="button"
-                                                onclick="quickOrderItem('Handwritten Parchi / Custom List Order', 0, 'Custom List')"
-                                                class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/15 text-white font-semibold px-5 py-2.5 rounded-xl text-xs md:text-sm transition-all duration-200">
-                                                <span>📲</span>
-                                                <span>Send Requirement on WhatsApp</span>
-                                        </button>
-                                </div>
+                                        <!-- Highlighted Tagline Pill -->
+                                        <div
+                                                class="inline-block bg-[#F7C948] text-stone-900 font-extrabold text-base sm:text-lg px-4 py-2 rounded-lg shadow-xs">
+                                                हर घर की ज़रूरत, अब एक ही जगह!
+                                        </div>
 
-                                <!-- Trust Strip + 6-Slide Controls -->
-                                <div
-                                        class="mt-7 pt-4 border-t border-white/15 flex flex-wrap items-center justify-between gap-4 text-xs text-emerald-100 font-medium">
-                                        <div class="flex flex-wrap items-center gap-x-5 gap-y-2">
-                                                <div class="flex items-center gap-1.5">
-                                                        <span class="text-amber-300">✔</span>
-                                                        <span>5+ Years in Delhi</span>
+                                        <!-- 4 Feature Icon Highlights -->
+                                        <div class="grid grid-cols-4 gap-2 sm:gap-4 pt-2 max-w-lg">
+                                                <div class="flex flex-col items-center text-center">
+                                                        <div
+                                                                class="w-11 h-11 rounded-xl bg-white border border-emerald-200 flex items-center justify-center text-[#1A6B2B] shadow-xs">
+                                                                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24"
+                                                                        stroke="currentColor" stroke-width="2">
+                                                                        <path stroke-linecap="round"
+                                                                                stroke-linejoin="round"
+                                                                                d="M5 13l4 4L19 7" />
+                                                                </svg>
+                                                        </div>
+                                                        <span
+                                                                class="text-[11px] sm:text-xs font-bold text-stone-800 mt-1.5 leading-tight">Quality<br>Products</span>
                                                 </div>
-                                                <div class="flex items-center gap-1.5">
-                                                        <span class="text-amber-300">🚚</span>
-                                                        <span>Free Delivery ₹499+</span>
+
+                                                <div class="flex flex-col items-center text-center">
+                                                        <div
+                                                                class="w-11 h-11 rounded-xl bg-white border border-emerald-200 flex items-center justify-center text-[#1A6B2B] shadow-xs font-extrabold text-base">
+                                                                ₹
+                                                        </div>
+                                                        <span
+                                                                class="text-[11px] sm:text-xs font-bold text-stone-800 mt-1.5 leading-tight">Best<br>Value</span>
                                                 </div>
-                                                <div class="flex items-center gap-1.5">
-                                                        <span class="text-amber-300">💳</span>
-                                                        <span>COD / UPI</span>
+
+                                                <div class="flex flex-col items-center text-center">
+                                                        <div
+                                                                class="w-11 h-11 rounded-xl bg-white border border-emerald-200 flex items-center justify-center text-[#1A6B2B] shadow-xs">
+                                                                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24"
+                                                                        stroke="currentColor" stroke-width="2">
+                                                                        <path stroke-linecap="round"
+                                                                                stroke-linejoin="round"
+                                                                                d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                                                                </svg>
+                                                        </div>
+                                                        <span
+                                                                class="text-[11px] sm:text-xs font-bold text-stone-800 mt-1.5 leading-tight">Home<br>Delivery</span>
+                                                </div>
+
+                                                <div class="flex flex-col items-center text-center">
+                                                        <div
+                                                                class="w-11 h-11 rounded-xl bg-white border border-emerald-200 flex items-center justify-center text-[#1A6B2B] shadow-xs">
+                                                                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24"
+                                                                        stroke="currentColor" stroke-width="2">
+                                                                        <path stroke-linecap="round"
+                                                                                stroke-linejoin="round"
+                                                                                d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+                                                                </svg>
+                                                        </div>
+                                                        <span
+                                                                class="text-[11px] sm:text-xs font-bold text-stone-800 mt-1.5 leading-tight">Wholesale<br>Supply</span>
                                                 </div>
                                         </div>
 
-                                        <!-- Interactive 6-Slide Indicator Dots -->
-                                        <div class="flex items-center gap-1.5" aria-label="Hero Slide Controls">
-                                                <button type="button" onclick="goToHeroSlide(0)"
-                                                        class="hero-dot h-2 w-6 rounded-full bg-amber-400 transition-all duration-300"
-                                                        aria-label="Slide 1"></button>
-                                                <button type="button" onclick="goToHeroSlide(1)"
-                                                        class="hero-dot h-2 w-2 rounded-full bg-white/35 hover:bg-white/70 transition-all duration-300"
-                                                        aria-label="Slide 2"></button>
-                                                <button type="button" onclick="goToHeroSlide(2)"
-                                                        class="hero-dot h-2 w-2 rounded-full bg-white/35 hover:bg-white/70 transition-all duration-300"
-                                                        aria-label="Slide 3"></button>
-                                                <button type="button" onclick="goToHeroSlide(3)"
-                                                        class="hero-dot h-2 w-2 rounded-full bg-white/35 hover:bg-white/70 transition-all duration-300"
-                                                        aria-label="Slide 4"></button>
-                                                <button type="button" onclick="goToHeroSlide(4)"
-                                                        class="hero-dot h-2 w-2 rounded-full bg-white/35 hover:bg-white/70 transition-all duration-300"
-                                                        aria-label="Slide 5"></button>
-                                                <button type="button" onclick="goToHeroSlide(5)"
-                                                        class="hero-dot h-2 w-2 rounded-full bg-white/35 hover:bg-white/70 transition-all duration-300"
-                                                        aria-label="Slide 6"></button>
+                                        <!-- Dual CTA Buttons -->
+                                        <div class="flex flex-wrap items-center gap-3.5 pt-2">
+                                                <a href="products.html"
+                                                        class="bg-[#D98218] hover:bg-[#B86B0E] text-white font-bold text-sm sm:text-base px-6 py-3 rounded-xl shadow-md transition inline-flex items-center gap-2">
+                                                        <span>Shop Now</span>
+                                                        <span>&rarr;</span>
+                                                </a>
+                                                <button onclick="quickOrderItem('Wholesale / Bulk Enquiry', 'Wholesale Rate List')"
+                                                        class="bg-white hover:bg-emerald-50 text-[#155724] border-2 border-[#1A6B2B] font-bold text-sm sm:text-base px-6 py-3 rounded-xl transition">
+                                                        Wholesale Enquiry
+                                                </button>
+                                        </div>
+                                </div>
+
+                                <!-- Right Hero Visual Banner -->
+                                <div class="lg:col-span-6">
+                                        <div
+                                                class="relative rounded-3xl overflow-hidden shadow-xl border border-stone-200/80 bg-white">
+                                                <img src="images/home-hero.jpeg"
+                                                        alt="Basket Mitra Groceries, Dry Fruits, Rice, Dal and FMCG"
+                                                        class="w-full h-72 sm:h-80 md:h-[400px] object-cover object-center" />
+                                                <div
+                                                        class="absolute bottom-4 right-4 bg-white/95 backdrop-blur px-4 py-2 rounded-2xl shadow-md border border-emerald-100 flex items-center gap-2.5">
+                                                        <span
+                                                                class="w-8 h-8 rounded-lg bg-[#1A6B2B] text-white flex items-center justify-center font-extrabold text-xs">BM</span>
+                                                        <div>
+                                                                <p
+                                                                        class="text-xs font-extrabold text-[#155724] leading-none">
+                                                                        Basket Mitra</p>
+                                                                <p
+                                                                        class="text-[10px] text-stone-500 font-semibold mt-0.5">
+                                                                        100% Fresh &amp; Handpicked</p>
+                                                        </div>
+                                                </div>
+                                        </div>
+                                </div>
+
+                        </div>
+                </div>
+        </section>
+
+        <!-- 2. Service Trust Strip (5 Columns) -->
+        <section class="bg-white border-b border-stone-200">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+                        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+                                <div class="flex items-center gap-3">
+                                        <div
+                                                class="w-9 h-9 rounded-full bg-emerald-50 text-[#1A6B2B] flex items-center justify-center shrink-0">
+                                                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24"
+                                                        stroke="currentColor" stroke-width="2">
+                                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                                                d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                                </svg>
+                                        </div>
+                                        <div>
+                                                <p class="text-xs font-extrabold text-stone-900">Fast Delivery</p>
+                                                <p class="text-[11px] text-stone-500">Within Delhi NCR</p>
+                                        </div>
+                                </div>
+
+                                <div class="flex items-center gap-3">
+                                        <div
+                                                class="w-9 h-9 rounded-full bg-emerald-50 text-[#1A6B2B] flex items-center justify-center shrink-0">
+                                                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24"
+                                                        stroke="currentColor" stroke-width="2">
+                                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                                                d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                                </svg>
+                                        </div>
+                                        <div>
+                                                <p class="text-xs font-extrabold text-stone-900">100% Quality</p>
+                                                <p class="text-[11px] text-stone-500">Assured &amp; Fresh</p>
+                                        </div>
+                                </div>
+
+                                <div class="flex items-center gap-3">
+                                        <div
+                                                class="w-9 h-9 rounded-full bg-emerald-50 text-[#1A6B2B] flex items-center justify-center shrink-0 font-extrabold text-sm">
+                                                %
+                                        </div>
+                                        <div>
+                                                <p class="text-xs font-extrabold text-stone-900">Great Savings</p>
+                                                <p class="text-[11px] text-stone-500">Daily Offers &amp; Combos</p>
+                                        </div>
+                                </div>
+
+                                <div class="flex items-center gap-3">
+                                        <div
+                                                class="w-9 h-9 rounded-full bg-emerald-50 text-[#1A6B2B] flex items-center justify-center shrink-0">
+                                                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24"
+                                                        stroke="currentColor" stroke-width="2">
+                                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                                                d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+                                                </svg>
+                                        </div>
+                                        <div>
+                                                <p class="text-xs font-extrabold text-stone-900">Retail &amp; Wholesale
+                                                </p>
+                                                <p class="text-[11px] text-stone-500">Homes, Shops &amp; B2B</p>
+                                        </div>
+                                </div>
+
+                                <div class="flex items-center gap-3 col-span-2 sm:col-span-1">
+                                        <div
+                                                class="w-9 h-9 rounded-full bg-emerald-50 text-[#1A6B2B] flex items-center justify-center shrink-0">
+                                                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24"
+                                                        stroke="currentColor" stroke-width="2">
+                                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                                                d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                                </svg>
+                                        </div>
+                                        <div>
+                                                <p class="text-xs font-extrabold text-stone-900">Dedicated Support</p>
+                                                <p class="text-[11px] text-stone-500">We&rsquo;re Here to Help</p>
                                         </div>
                                 </div>
                         </div>
                 </div>
         </section>
 
+        <!-- 3. Shop by Category (8 Category Cards Grid) -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-6">
+                <div class="flex items-center justify-between mb-6">
+                        <h2 class="text-xl sm:text-2xl font-extrabold text-stone-900">Shop by Category</h2>
+                        <a href="products.html" class="text-xs sm:text-sm font-bold text-[#1A6B2B] hover:underline">
+                                View All Categories &rarr;
+                        </a>
+                </div>
 
-        <!-- Product Catalog with Search & Filter -->
-        <section id="catalog" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6 reveal">
-                        <div>
-                                <h2 class="text-2xl md:text-3xl font-extrabold text-stone-900">Basket Mitra Grocery
-                                        Catalog</h2>
-                                <p class="text-stone-500 text-sm mt-1">Wholesale Delhi mandi rates • Fresh weekly stock
+                <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-3.5">
+                        <a href="grocery.html"
+                                class="group bg-white rounded-2xl border border-stone-200 p-3 text-center shadow-xs hover:shadow-md hover:border-[#1A6B2B] transition">
+                                <div
+                                        class="h-20 rounded-xl bg-stone-50 overflow-hidden flex items-center justify-center p-1.5">
+                                        <img src="images/BharatOrganicsWholeWheatAttaPackage.png"
+                                                alt="Atta, Rice & Flours"
+                                                onerror="this.src='https://placehold.co/200x200/ecfdf5/065f46?text=Atta+%26+Rice'"
+                                                class="w-full h-full object-contain group-hover:scale-105 transition" />
+                                </div>
+                                <p class="text-xs font-bold text-stone-800 mt-2.5 leading-snug">Atta, Rice<br>&amp;
+                                        Flours</p>
+                        </a>
+
+                        <a href="grocery.html"
+                                class="group bg-white rounded-2xl border border-stone-200 p-3 text-center shadow-xs hover:shadow-md hover:border-[#1A6B2B] transition">
+                                <div
+                                        class="h-20 rounded-xl bg-stone-50 overflow-hidden flex items-center justify-center p-1.5">
+                                        <img src="images/BharatOrganicsArharDalPackaging.png" alt="Dal & Pulses"
+                                                onerror="this.src='https://placehold.co/200x200/ecfdf5/065f46?text=Dal+%26+Pulses'"
+                                                class="w-full h-full object-contain group-hover:scale-105 transition" />
+                                </div>
+                                <p class="text-xs font-bold text-stone-800 mt-2.5 leading-snug">Dal &amp;<br>Pulses</p>
+                        </a>
+
+                        <a href="grocery.html"
+                                class="group bg-white rounded-2xl border border-stone-200 p-3 text-center shadow-xs hover:shadow-md hover:border-[#1A6B2B] transition">
+                                <div
+                                        class="h-20 rounded-xl bg-stone-50 overflow-hidden flex items-center justify-center p-1.5">
+                                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6knsF9MEVlFQ67zNnhjmw5l2_UniubPAI_HdhxSfTAivd35DZ00gUBPFv&s=10"
+                                                alt="Edible Oils & Ghee"
+                                                onerror="this.src='https://placehold.co/200x200/ecfdf5/065f46?text=Oils+%26+Ghee'"
+                                                class="w-full h-full object-contain group-hover:scale-105 transition" />
+                                </div>
+                                <p class="text-xs font-bold text-stone-800 mt-2.5 leading-snug">Edible Oils<br>&amp;
+                                        Ghee</p>
+                        </a>
+
+                        <a href="grocery.html"
+                                class="group bg-white rounded-2xl border border-stone-200 p-3 text-center shadow-xs hover:shadow-md hover:border-[#1A6B2B] transition">
+                                <div
+                                        class="h-20 rounded-xl bg-stone-50 overflow-hidden flex items-center justify-center p-1.5">
+                                        <img src="images/BharatOrganicsJaggeryPowderPack.png" alt="Spices & Masala"
+                                                onerror="this.src='https://placehold.co/200x200/ecfdf5/065f46?text=Spices+%26+Masala'"
+                                                class="w-full h-full object-contain group-hover:scale-105 transition" />
+                                </div>
+                                <p class="text-xs font-bold text-stone-800 mt-2.5 leading-snug">Spices<br>&amp; Masala
                                 </p>
-                        </div>
-                        <input id="product-search" oninput="renderProducts()" type="text"
-                                placeholder="Search atta, dal, ghee, chai, badam..."
-                                class="w-full md:w-80 border border-stone-300 bg-white rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-emerald-600">
-                </div>
+                        </a>
 
-                <!-- Category Filter Buttons -->
-                <div class="flex flex-wrap gap-2 mb-8 reveal">
-                        <button onclick="filterCategory('All')" data-cat="All"
-                                class="cat-btn bg-emerald-700 text-white px-4 py-2 rounded-full text-xs font-bold shadow transition">All
-                                Dry Fruits (12)</button>
-                        <button onclick="filterCategory('Walnuts & Pistachios')" data-cat="Walnuts & Pistachios"
-                                class="cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition">Walnuts
-                                & Pistachios</button>
-                        <button onclick="filterCategory('Almonds & Cashews')" data-cat="Almonds & Cashews"
-                                class="cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition">Almonds
-                                & Cashews</button>
-                        <button onclick="filterCategory('Raisins, Figs & Dates')" data-cat="Raisins, Figs & Dates"
-                                class="cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition">Raisins,
-                                Figs & Dates</button>
-                        <button onclick="filterCategory('Seeds & Trail Mix')" data-cat="Seeds & Trail Mix"
-                                class="cat-btn bg-white text-stone-700 border border-stone-200 hover:border-emerald-600 px-4 py-2 rounded-full text-xs font-semibold transition">Seeds
-                                & Trail Mix</button>
-                </div>
+                        <a href="dry-fruits.html"
+                                class="group bg-white rounded-2xl border border-stone-200 p-3 text-center shadow-xs hover:shadow-md hover:border-[#1A6B2B] transition">
+                                <div
+                                        class="h-20 rounded-xl bg-stone-50 overflow-hidden flex items-center justify-center p-1.5">
+                                        <img src="images/SeedBerryTrailMix.png" alt="Dry Fruits & Nuts"
+                                                onerror="this.src='https://placehold.co/200x200/ecfdf5/065f46?text=Dry+Fruits'"
+                                                class="w-full h-full object-contain group-hover:scale-105 transition" />
+                                </div>
+                                <p class="text-xs font-bold text-stone-800 mt-2.5 leading-snug">Dry Fruits<br>&amp; Nuts
+                                </p>
+                        </a>
 
-                <!-- Dynamic Grid (Shows only 8 products on Home Page) -->
-                <div id="product-grid" data-limit="8" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                </div>
+                        <a href="fmcg.html"
+                                class="group bg-white rounded-2xl border border-stone-200 p-3 text-center shadow-xs hover:shadow-md hover:border-[#1A6B2B] transition">
+                                <div
+                                        class="h-20 rounded-xl bg-stone-50 overflow-hidden flex items-center justify-center p-1.5">
+                                        <img src="images/DettolMegaSuperPackSoapDisplay.png" alt="FMCG & Daily Needs"
+                                                onerror="this.src='https://placehold.co/200x200/ecfdf5/065f46?text=FMCG'"
+                                                class="w-full h-full object-contain group-hover:scale-105 transition" />
+                                </div>
+                                <p class="text-xs font-bold text-stone-800 mt-2.5 leading-snug">FMCG<br>&amp; Daily
+                                        Needs</p>
+                        </a>
 
-                <div class="mt-9 text-center reveal">
-                        <a href="products.html"
-                                class="inline-flex items-center gap-2 bg-stone-900 hover:bg-stone-800 text-white font-bold text-sm px-7 py-3.5 rounded-xl shadow transition">
-                                View All Products →
+                        <a href="daily-snack.html"
+                                class="group bg-white rounded-2xl border border-stone-200 p-3 text-center shadow-xs hover:shadow-md hover:border-[#1A6B2B] transition">
+                                <div
+                                        class="h-20 rounded-xl bg-stone-50 overflow-hidden flex items-center justify-center p-1.5">
+                                        <img src="images/RoastedMakhanaPack.png" alt="Daily Snacks"
+                                                onerror="this.src='https://placehold.co/200x200/ecfdf5/065f46?text=Daily+Snacks'"
+                                                class="w-full h-full object-contain group-hover:scale-105 transition" />
+                                </div>
+                                <p class="text-xs font-bold text-stone-800 mt-2.5 leading-snug">Daily<br>Snacks</p>
+                        </a>
+
+                        <a href="bharat-organics.html"
+                                class="group bg-white rounded-2xl border border-stone-200 p-3 text-center shadow-xs hover:shadow-md hover:border-[#1A6B2B] transition">
+                                <div
+                                        class="h-20 rounded-xl bg-stone-50 overflow-hidden flex items-center justify-center p-1.5">
+                                        <img src="images/OrganicAppleCiderVinegarBottle.png" alt="Bharat Organics"
+                                                onerror="this.src='https://placehold.co/200x200/ecfdf5/065f46?text=Organics'"
+                                                class="w-full h-full object-contain group-hover:scale-105 transition" />
+                                </div>
+                                <p class="text-xs font-bold text-stone-800 mt-2.5 leading-snug">Bharat<br>Organics</p>
                         </a>
                 </div>
         </section>
 
+        <!-- 4. Dual Promotional Banners (Monthly Grocery Packages + Wholesale & Bulk Orders) -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+                <div class="grid md:grid-cols-2 gap-6">
+
+                        <!-- Left Banner: Monthly Grocery Packages -->
+                        <div
+                                class="relative rounded-3xl overflow-hidden bg-gradient-to-r from-[#1A4D24] to-[#245E2E] text-white p-6 sm:p-8 shadow-md flex flex-col justify-between min-h-[240px]">
+                                <!-- <div class="max-w-sm relative z-10">
+                                        <h3 class="text-2xl sm:text-3xl font-extrabold leading-tight">
+                                                Monthly<br>Grocery Packages
+                                        </h3>
+                                        <p class="text-emerald-100 text-sm font-medium mt-1">Complete Rashan for Your
+                                                Family</p>
+                                        <div class="grid grid-cols-3 gap-2 mt-5">
+                                                <button onclick="quickOrderItem('Small Family Monthly Ration Kit', '2-3 People Pack')"
+                                                        class="bg-white hover:bg-amber-50 text-stone-900 rounded-xl p-2 text-left shadow-xs transition">
+                                                        <p class="text-[11px] font-extrabold text-[#1A6B2B]">Small
+                                                                Family</p>
+                                                        <p class="text-[10px] text-stone-500">(2–3 People)</p>
+                                                </button>
+                                                <button onclick="quickOrderItem('Medium Family Monthly Ration Kit', '4-5 People Pack')"
+                                                        class="bg-white hover:bg-amber-50 text-stone-900 rounded-xl p-2 text-left shadow-xs transition">
+                                                        <p class="text-[11px] font-extrabold text-[#1A6B2B]">Medium
+                                                                Family</p>
+                                                        <p class="text-[10px] text-stone-500">(4–5 People)</p>
+                                                </button>
+                                                <button onclick="quickOrderItem('Large Family Monthly Ration Kit', '6+ People Pack')"
+                                                        class="bg-white hover:bg-amber-50 text-stone-900 rounded-xl p-2 text-left shadow-xs transition">
+                                                        <p class="text-[11px] font-extrabold text-[#1A6B2B]">Large
+                                                                Family</p>
+                                                        <p class="text-[10px] text-stone-500">(6+ People)</p>
+                                                </button>
+                                        </div>
+                                </div> -->
+                                <img src="images/home-sub1.jpeg" alt="Monthly Family Grocery Delivery"
+                                        class="hidden sm:block object-contain rounded-3xl w-full h-full object-cover opacity-35 md:opacity-90" />
+                        </div>
+
+                        <!-- Right Banner: Wholesale & Bulk Orders -->
+                        <div
+                                class="relative rounded-3xl overflow-hidden bg-gradient-to-r from-[#1A4D24] to-[#245E2E] text-white p-6 sm:p-8 shadow-md flex flex-col justify-between min-h-[240px]">
+                                <!-- <div class="max-w-sm relative z-10">
+                                        <h3 class="text-2xl sm:text-3xl font-extrabold leading-tight">
+                                                Wholesale<br>&amp; Bulk Orders
+                                        </h3>
+                                        <ul class="mt-3 space-y-1.5 text-xs sm:text-sm text-emerald-100">
+                                                <li class="flex items-center gap-2">
+                                                        <span class="text-[#F7C948] font-bold">&#10004;</span> For
+                                                        Retailers, Hotels, Restaurants &amp; Institutions
+                                                </li>
+                                                <li class="flex items-center gap-2">
+                                                        <span class="text-[#F7C948] font-bold">&#10004;</span> Best Bulk
+                                                        Prices (25kg / 50kg Sacks &amp; Tins)
+                                                </li>
+                                                <li class="flex items-center gap-2">
+                                                        <span class="text-[#F7C948] font-bold">&#10004;</span> Reliable
+                                                        &amp; Timely Supply
+                                                </li>
+                                        </ul>
+                                        <button onclick="quickOrderItem('Wholesale & Bulk Order Enquiry', 'Bulk Quote')"
+                                                class="mt-5 bg-[#F7C948] hover:bg-amber-300 text-stone-950 font-extrabold text-xs sm:text-sm px-5 py-2.5 rounded-xl shadow transition inline-flex items-center gap-1.5">
+                                                <span>Enquire Now</span>
+                                                <span>&rarr;</span>
+                                        </button>
+                                </div> -->
+                                <img src="images/home-sub2.jpeg" alt="Wholesale and Bulk Grocery Supply"
+                                        class="hidden sm:block absolute right-0 top-0 w-full h-full object-cover opacity-35 md:opacity-85" />
+                        </div>
+
+                </div>
+        </section>
+
+        <!-- 5. Today's Featured Essentials (Dynamic Grid Connected to app.js) -->
+        <section id="featured-essentials" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+                <div class="flex items-center justify-between mb-6">
+                        <div class="flex items-center gap-2">
+                                <span class="text-xl">&#9889;</span>
+                                <h2 class="text-xl sm:text-2xl font-extrabold text-stone-900">Today&rsquo;s Featured
+                                        Essentials</h2>
+                        </div>
+                        <a href="products.html" class="text-xs sm:text-sm font-bold text-[#1A6B2B] hover:underline">
+                                View All Products &rarr;
+                        </a>
+                </div>
+
+                <!-- Populated automatically by renderAllProductGrids() in app.js -->
+                <div id="home-featured-grid"
+                        class="product-grid-target grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5"
+                        data-section="All" data-limit="8"></div>
+        </section>
+
+        <!-- 6. Why Choose Basket Mitra Strip -->
+        <section class="bg-white border-y border-stone-200 py-8 my-4">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div class="grid lg:grid-cols-12 gap-6 items-center">
+                                <div class="lg:col-span-3">
+                                        <h2 class="text-xl sm:text-2xl font-extrabold text-stone-900 leading-tight">
+                                                Why Choose<br><span class="text-[#1A6B2B]">Basket Mitra?</span>
+                                        </h2>
+                                </div>
+
+                                <div
+                                        class="lg:col-span-9 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4 text-center">
+                                        <div class="p-3 rounded-2xl bg-[#F9F7F1] border border-stone-200/70">
+                                                <span class="text-[#1A6B2B] text-xl font-bold block">&#127807;</span>
+                                                <p class="text-xs font-bold text-stone-800 mt-1.5">Handpicked Quality
+                                                        Products</p>
+                                        </div>
+
+                                        <div class="p-3 rounded-2xl bg-[#F9F7F1] border border-stone-200/70">
+                                                <span class="text-[#1A6B2B] text-xl font-extrabold block">₹</span>
+                                                <p class="text-xs font-bold text-stone-800 mt-1.5">Competitive &amp;
+                                                        Transparent Rates</p>
+                                        </div>
+
+                                        <div class="p-3 rounded-2xl bg-[#F9F7F1] border border-stone-200/70">
+                                                <span class="text-[#1A6B2B] text-xl font-bold block">&#128666;</span>
+                                                <p class="text-xs font-bold text-stone-800 mt-1.5">Upto Same-Day Home
+                                                        Delivery</p>
+                                        </div>
+
+                                        <div class="p-3 rounded-2xl bg-[#F9F7F1] border border-stone-200/70">
+                                                <span class="text-[#1A6B2B] text-xl font-bold block">&#128260;</span>
+                                                <p class="text-xs font-bold text-stone-800 mt-1.5">Easy Returns &amp;
+                                                        Support</p>
+                                        </div>
+
+                                        <div
+                                                class="p-3 rounded-2xl bg-[#F9F7F1] border border-stone-200/70 col-span-2 sm:col-span-1">
+                                                <span class="text-[#1A6B2B] text-xl font-bold block">&#128106;</span>
+                                                <p class="text-xs font-bold text-stone-800 mt-1.5">Trusted by 500+
+                                                        Families</p>
+                                        </div>
+                                </div>
+                        </div>
+                </div>
+        </section>
+
+        <!-- 7. What Our Customers Say -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+                <div class="grid lg:grid-cols-12 gap-6 items-center">
+                        <div class="lg:col-span-3">
+                                <div class="flex items-center gap-1.5">
+                                        <h2 class="text-xl sm:text-2xl font-extrabold text-stone-900 leading-tight">
+                                                What Our<br>Customers Say
+                                        </h2>
+                                        <span class="text-amber-400 text-2xl">&#9733;</span>
+                                </div>
+                                <p class="text-xs text-stone-500 mt-2">Verified Delhi NCR households &amp; wholesale
+                                        buyers</p>
+                        </div>
+
+                        <div class="lg:col-span-9 grid md:grid-cols-3 gap-4">
+                                <div class="bg-white rounded-2xl border border-stone-200 p-4 shadow-xs">
+                                        <div class="text-amber-400 text-xs tracking-wider">
+                                                &#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                                        <p class="text-xs text-stone-600 italic mt-2 leading-relaxed">
+                                                &ldquo;Quality products and timely delivery. Now my family&rsquo;s
+                                                monthly grocery is from Basket Mitra.&rdquo;
+                                        </p>
+                                        <p class="text-xs font-extrabold text-stone-900 mt-3">&ndash; Imran, South Delhi
+                                        </p>
+                                </div>
+
+                                <div class="bg-white rounded-2xl border border-stone-200 p-4 shadow-xs">
+                                        <div class="text-amber-400 text-xs tracking-wider">
+                                                &#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                                        <p class="text-xs text-stone-600 italic mt-2 leading-relaxed">
+                                                &ldquo;Fresh dry fruits, good variety, and very helpful WhatsApp support
+                                                team. Highly recommended!&rdquo;
+                                        </p>
+                                        <p class="text-xs font-extrabold text-stone-900 mt-3">&ndash; Neha, Lajpat Nagar
+                                        </p>
+                                </div>
+
+                                <div class="bg-white rounded-2xl border border-stone-200 p-4 shadow-xs">
+                                        <div class="text-amber-400 text-xs tracking-wider">
+                                                &#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                                        <p class="text-xs text-stone-600 italic mt-2 leading-relaxed">
+                                                &ldquo;Wholesale ordering is simple and reliable. Great bulk rates for
+                                                our restaurant kitchen.&rdquo;
+                                        </p>
+                                        <p class="text-xs font-extrabold text-stone-900 mt-3">&ndash; Rajeev, Greater
+                                                Kailash</p>
+                                </div>
+                        </div>
+                </div>
+        </section>
+
+        <!-- 8. Serving Homes & Businesses Across Delhi NCR Banner -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-12">
+                <div
+                        class="rounded-3xl bg-gradient-to-r from-[#DCEBC9] via-[#E6F1D6] to-[#D4E7BE] border border-emerald-200 p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-xs">
+                        <div class="flex items-start sm:items-center gap-4">
+                                <div
+                                        class="w-12 h-12 rounded-2xl bg-[#1A6B2B] text-white flex items-center justify-center text-2xl shrink-0 shadow">
+                                        &#127963;
+                                </div>
+                                <div>
+                                        <h3 class="text-lg sm:text-2xl font-extrabold text-[#155724]">
+                                                Serving Homes &amp; Businesses Across Delhi NCR
+                                        </h3>
+                                        <p class="text-xs sm:text-sm font-semibold text-stone-700 mt-1">
+                                                &#128205; South Delhi &bull; Central Delhi &bull; East Delhi &bull; West
+                                                Delhi &bull; Noida &bull; Gurugram &bull; Faridabad
+                                        </p>
+                                </div>
+                        </div>
+
+                        <a href="products.html"
+                                class="bg-[#F7C948] hover:bg-amber-400 text-stone-950 font-extrabold text-sm px-6 py-3.5 rounded-xl shadow transition shrink-0">
+                                Start Shopping Now &rarr;
+                        </a>
+                </div>
+        </section>
+
+        <!-- Shared Footer & Basket Drawer Loaded via fetch() in app.js -->
         <div id="footer-placeholder"></div>
+
         <script src="app.js"></script>
 </body>
 
