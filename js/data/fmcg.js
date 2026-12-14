@@ -2,6 +2,30 @@ export const FMCG = [
     // ==================== PERSONAL CARE & BEAUTY ====================
     // 1. Bath & Body
     {
+        id: 36,
+        name: "Tata Tea Gold",
+        category: "Tea & Coffee",
+        unit: "250 g / 500 g Pack",
+        image: "/images/TataGoldTea.png",
+        desc: "Rich, aromatic Assam tea blend crafted with 15% gently rolled long leaves for superior flavor and briskness."
+    },
+    {
+        id: 37,
+        name: "Bru Instant Coffee",
+        category: "Tea & Coffee",
+        unit: "100 g / 200 g Pouch",
+        image: "/images/BruInstantCoffe.png",
+        desc: "Aromatic blend of 70% roasted coffee beans and 30% chicory for a rich, frothy cup of hot or cold coffee."
+    },
+    {
+        id: 38,
+        name: "Tata Coffee Grand",
+        category: "Tea & Coffee",
+        unit: "100 g / 200 g Pack",
+        image: "/images/TataCoffeeGrand.png",
+        desc: "Rich, full-bodied instant coffee powder infused with flavor-locked decoction crystals for an authentic filter-style taste."
+    },
+    {
         id: 21,
         name: "Dettol Original Bathing Soap (Pack of 4)",
         category: "Bath & Body",
@@ -117,5 +141,6 @@ export const FMCG = [
         unit: "250 ml + Liquid Refill",
         image: "/images/odonil.jpg",
         desc: "Floral air fresheners, liquid mosquito vaporizers, coils, and fragrant pooja agarbattis."
-    }
+    },
+
 ];
