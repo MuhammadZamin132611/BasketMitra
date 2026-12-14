@@ -382,72 +382,21 @@
 
         <!-- 4. Dual Promotional Banners (Monthly Grocery Packages + Wholesale & Bulk Orders) -->
         <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-                <div class="grid md:grid-cols-2 gap-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
 
-                        <!-- Left Banner: Monthly Grocery Packages -->
-                        <div
-                                class="relative rounded-3xl overflow-hidden bg-gradient-to-r from-[#1A4D24] to-[#245E2E] text-white p-6 sm:p-8 shadow-md flex flex-col justify-between min-h-[240px]">
-                                <!-- <div class="max-w-sm relative z-10">
-                                        <h3 class="text-2xl sm:text-3xl font-extrabold leading-tight">
-                                                Monthly<br>Grocery Packages
-                                        </h3>
-                                        <p class="text-emerald-100 text-sm font-medium mt-1">Complete Rashan for Your
-                                                Family</p>
-                                        <div class="grid grid-cols-3 gap-2 mt-5">
-                                                <button onclick="quickOrderItem('Small Family Monthly Ration Kit', '2-3 People Pack')"
-                                                        class="bg-white hover:bg-amber-50 text-stone-900 rounded-xl p-2 text-left shadow-xs transition">
-                                                        <p class="text-[11px] font-extrabold text-[#1A6B2B]">Small
-                                                                Family</p>
-                                                        <p class="text-[10px] text-stone-500">(2–3 People)</p>
-                                                </button>
-                                                <button onclick="quickOrderItem('Medium Family Monthly Ration Kit', '4-5 People Pack')"
-                                                        class="bg-white hover:bg-amber-50 text-stone-900 rounded-xl p-2 text-left shadow-xs transition">
-                                                        <p class="text-[11px] font-extrabold text-[#1A6B2B]">Medium
-                                                                Family</p>
-                                                        <p class="text-[10px] text-stone-500">(4–5 People)</p>
-                                                </button>
-                                                <button onclick="quickOrderItem('Large Family Monthly Ration Kit', '6+ People Pack')"
-                                                        class="bg-white hover:bg-amber-50 text-stone-900 rounded-xl p-2 text-left shadow-xs transition">
-                                                        <p class="text-[11px] font-extrabold text-[#1A6B2B]">Large
-                                                                Family</p>
-                                                        <p class="text-[10px] text-stone-500">(6+ People)</p>
-                                                </button>
-                                        </div>
-                                </div> -->
+                        <!-- Banner 1: Monthly Family Grocery Delivery -->
+                        <a href="products.html"
+                                class="group block relative rounded-2xl sm:rounded-3xl overflow-hidden bg-[#1A4D24] shadow-md hover:shadow-xl transition">
                                 <img src="images/home-sub1.jpeg" alt="Monthly Family Grocery Delivery"
-                                        class="hidden sm:block object-contain rounded-3xl w-full h-full object-cover opacity-35 md:opacity-90" />
-                        </div>
+                                        class="w-full h-auto sm:h-60 lg:h-64 object-cover object-center group-hover:scale-[1.02] transition duration-300" />
+                        </a>
 
-                        <!-- Right Banner: Wholesale & Bulk Orders -->
-                        <div
-                                class="relative rounded-3xl overflow-hidden bg-gradient-to-r from-[#1A4D24] to-[#245E2E] text-white p-6 sm:p-8 shadow-md flex flex-col justify-between min-h-[240px]">
-                                <!-- <div class="max-w-sm relative z-10">
-                                        <h3 class="text-2xl sm:text-3xl font-extrabold leading-tight">
-                                                Wholesale<br>&amp; Bulk Orders
-                                        </h3>
-                                        <ul class="mt-3 space-y-1.5 text-xs sm:text-sm text-emerald-100">
-                                                <li class="flex items-center gap-2">
-                                                        <span class="text-[#F7C948] font-bold">&#10004;</span> For
-                                                        Retailers, Hotels, Restaurants &amp; Institutions
-                                                </li>
-                                                <li class="flex items-center gap-2">
-                                                        <span class="text-[#F7C948] font-bold">&#10004;</span> Best Bulk
-                                                        Prices (25kg / 50kg Sacks &amp; Tins)
-                                                </li>
-                                                <li class="flex items-center gap-2">
-                                                        <span class="text-[#F7C948] font-bold">&#10004;</span> Reliable
-                                                        &amp; Timely Supply
-                                                </li>
-                                        </ul>
-                                        <button onclick="quickOrderItem('Wholesale & Bulk Order Enquiry', 'Bulk Quote')"
-                                                class="mt-5 bg-[#F7C948] hover:bg-amber-300 text-stone-950 font-extrabold text-xs sm:text-sm px-5 py-2.5 rounded-xl shadow transition inline-flex items-center gap-1.5">
-                                                <span>Enquire Now</span>
-                                                <span>&rarr;</span>
-                                        </button>
-                                </div> -->
+                        <!-- Banner 2: Wholesale and Bulk Grocery Supply -->
+                        <a href="service.html"
+                                class="group block relative rounded-2xl sm:rounded-3xl overflow-hidden bg-[#1A4D24] shadow-md hover:shadow-xl transition">
                                 <img src="images/home-sub2.jpeg" alt="Wholesale and Bulk Grocery Supply"
-                                        class="hidden sm:block absolute right-0 top-0 w-full h-full object-cover opacity-35 md:opacity-85" />
-                        </div>
+                                        class="w-full h-auto sm:h-60 lg:h-64 object-cover object-center group-hover:scale-[1.02] transition duration-300" />
+                        </a>
 
                 </div>
         </section>
@@ -580,7 +529,7 @@
         <!-- Shared Footer & Basket Drawer Loaded via fetch() in app.js -->
         <div id="footer-placeholder"></div>
 
-        <script src="app.js"></script>
+        <script type="module" src="js/main.js"></script>
 </body>
 
 </html>
