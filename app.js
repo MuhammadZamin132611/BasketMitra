@@ -507,106 +507,136 @@ const DAILY_SNACKS = [
   // 1. Roasted Makhana & Trail Mix
   {
     id: 201,
-    name: "Peri-Peri & Pudina Roasted Makhana",
+    name: "Bhujia Save",
     category: "Roasted Makhana & Trail Mix",
     unit: "100 g Pouch",
-    image: "images/RoastedMakhanaPack.png",
+    image: "images/BhujiaSave.png",
     desc: "Crunchy fox nuts slow-roasted in olive oil with tangy peri-peri and refreshing mint seasoning."
   },
   {
     id: 202,
-    name: "7-in-1 Super Seeds & Berry Trail Mix",
+    name: "Aloo Bhujia Save",
     category: "Roasted Makhana & Trail Mix",
     unit: "250 g Jar / Pouch",
-    image: "images/SeedBerryTrailMix.png",
+    image: "images/AlooBhujiaSave.png",
     desc: "Power blend of roasted almonds, cashews, pumpkin seeds, sunflower seeds, cranberries, and black raisins."
   },
   {
     id: 203,
-    name: "Himalayan Pink Salt Roasted Makhana",
+    name: "Atta Cookies",
     category: "Roasted Makhana & Trail Mix",
     unit: "100 g Pouch",
-    image: "images/SaltedMakhanaPack.png",
+    image: "images/AttaCookies.png",
     desc: "Light, guilt-free crunchy lotus seeds lightly seasoned with mineral-rich Himalayan rock salt."
   },
 
   // 2. Namkeen & Bhujia
   {
     id: 204,
-    name: "Bikaneri Aloo & Besan Bhujia",
+    name: "Coconut Cookies",
     category: "Namkeen & Bhujia",
     unit: "400 g / 1 Kg Pack",
-    image: "images/BikaneriBhujiaPack.png",
+    image: "images/CoconutCookies.png",
     desc: "Authentic crispy Rajasthani moth-bean and potato sev spiced with traditional aromatic masalas."
   },
   {
     id: 205,
-    name: "Classic Salted Moong Dal & Navratan Mix",
+    name: "Bagrrys Musli Fruit Nut & Seeds",
     category: "Namkeen & Bhujia",
     unit: "400 g Pack",
-    image: "images/MoongDalNavratanMix.png",
+    image: "images/BagrrysMusliFruitNutSeeds.png",
     desc: "Golden fried split moong lentils paired with crunchy nuts, sev, and sweet-tangy spices."
   },
   {
     id: 206,
-    name: "Roasted Chana Jor Garam & Masala Peanuts",
+    name: "Tata Soulfull Diet Millet Musli",
     category: "Namkeen & Bhujia",
     unit: "250 g Pack",
-    image: "images/MasalaPeanutsChanaPack.png",
+    image: "images/TataSoulfullDietMilletMusli.png",
     desc: "High-protein crunchy spiced peanuts and flattened black gram for evening tea-time munching."
   },
 
   // 3. Biscuits & Rusks
   {
     id: 207,
-    name: "Multigrain & Oats Digestive Biscuits",
+    name: "Haldirams Rusk",
     category: "Biscuits & Rusks",
     unit: "400 g Family Pack",
-    image: "images/DigestiveBiscuitsPack.png",
+    image: "images/HaldiramsRusk.png",
     desc: "High-fiber whole wheat, rolled oats, and bran biscuits baked crisp for healthy tea-time dipping."
   },
   {
     id: 208,
-    name: "Crispy Suji & Elaichi Tea Rusks (Toast)",
+    name: "Britannia Rusk",
     category: "Biscuits & Rusks",
     unit: "300 g Pack",
-    image: "images/SujiElaichiRuskPack.png",
+    image: "images/BritanniaRusk.png",
     desc: "Double-baked golden semolina rusks infused with aromatic green cardamom."
   },
   {
     id: 209,
-    name: "Bakery Style Jeera & Butter Cookies",
+    name: "Haldirams Fan",
     category: "Biscuits & Rusks",
     unit: "350 g Box",
-    image: "images/JeeraButterCookies.png",
+    image: "images/HaldiramsFan.png",
     desc: "Melt-in-mouth savory roasted cumin cookies and rich butter biscuits."
   },
-
-  // 4. Healthy & Baked Snacks
   {
     id: 210,
-    name: "Whole Wheat Methi & Masala Khakhra",
+    name: "Britannia Fan",
     category: "Healthy & Baked Snacks",
     unit: "200 g Vacuum Pack",
-    image: "images/MasalaKhakhraPack.png",
+    image: "images/BritanniaFan.png",
     desc: "Paper-thin roasted Gujarati whole wheat crisps flavored with kasuri methi and mild spices."
   },
   {
     id: 211,
-    name: "Baked Ragi & Jowar Multigrain Chips",
+    name: "Haldirams Namakpara",
     category: "Healthy & Baked Snacks",
     unit: "150 g Pouch",
-    image: "images/BakedRagiChipsPack.png",
+    image: "images/HaldiramsNamakpara.png",
     desc: "Non-fried crispy millet triangles seasoned with tangy tomato and herbs."
   },
   {
     id: 212,
-    name: "Crispy Banana Chips (Coconut Oil Roasted)",
+    name: "Bikano Namakpara",
     category: "Healthy & Baked Snacks",
     unit: "200 g Pack",
-    image: "images/BananaChipsPack.png",
+    image: "images/BikanoNamakpara.png",
     desc: "Thinly sliced raw Nendran banana wafers cooked in pure coconut oil with black pepper."
-  }
+  },
+  {
+    id: 212,
+    name: "Saffola Oats",
+    category: "Healthy & Baked Snacks",
+    unit: "200 g Pack",
+    image: "images/SaffolaOats.png",
+    desc: "Thinly sliced raw Nendran banana wafers cooked in pure coconut oil with black pepper."
+  },
+  {
+    id: 212,
+    name: "Bagrrys Oats",
+    category: "Healthy & Baked Snacks",
+    unit: "200 g Pack",
+    image: "images/BagrrysOats.png",
+    desc: "Thinly sliced raw Nendran banana wafers cooked in pure coconut oil with black pepper."
+  },
+  {
+    id: 212,
+    name: "Patanjali Daliya",
+    category: "Healthy & Baked Snacks",
+    unit: "200 g Pack",
+    image: "images/PatanjaliDaliya.png",
+    desc: "Thinly sliced raw Nendran banana wafers cooked in pure coconut oil with black pepper."
+  },
+  {
+    id: 212,
+    name: "Tata Daliya",
+    category: "Healthy & Baked Snacks",
+    unit: "200 g Pack",
+    image: "images/TataDaliya.png",
+    desc: "Thinly sliced raw Nendran banana wafers cooked in pure coconut oil with black pepper."
+  },
 ];
 
 // 2. NOW MAP THEM INTO PRODUCT_LISTS
