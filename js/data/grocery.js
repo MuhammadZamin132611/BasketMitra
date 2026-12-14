@@ -5,7 +5,7 @@ export const GROCERY = [
         name: "Wheat Flour (Atta)",
         category: "Wheat Flour (Atta)",
         unit: "5 Kg / 10 Kg / 30Kg",
-        image: "/images/AashirvaadWheatFlour.png",
+        image: "/images/AashirvaadWheatFlour.webp",
         desc: "Ashirwad & Fortune whole wheat chakki atta available in 5Kg and 10Kg packs."
     },
 
@@ -15,7 +15,7 @@ export const GROCERY = [
         name: "Arhar Dal (Toor)",
         category: "Pulses (Dal)",
         unit: "1 Kg / 5 Kg / 10 Kg / 30Kg",
-        image: "/images/ArharDal.png",
+        image: "/images/ArharDal.webp",
         desc: "Unpolished Tata Sampan & Fortune Arhar dal for daily cooking."
     },
     {
@@ -23,7 +23,7 @@ export const GROCERY = [
         name: "Chana Dal",
         category: "Pulses (Dal)",
         unit: "1 Kg / 5 Kg / 10 Kg / 30Kg",
-        image: "/images/ChanaDal.png",
+        image: "/images/ChanaDal.webp",
         desc: "Split Bengal gram (Chana Dal) from Tata Sampan & Fortune."
     },
     {
@@ -31,7 +31,7 @@ export const GROCERY = [
         name: "Moong Dal",
         category: "Pulses (Dal)",
         unit: "1 Kg / 5 Kg / 10 Kg / 30Kg",
-        image: "/images/MoongDal.png",
+        image: "/images/MoongDal.webp",
         desc: "Split yellow Moong Dal from Tata Sampan & Fortune, light and easy to digest."
     },
     {
@@ -39,7 +39,7 @@ export const GROCERY = [
         name: "Moong Sabut (Whole Green Moong)",
         category: "Pulses (Dal)",
         unit: "1 Kg / 5 Kg / 10 Kg / 30Kg",
-        image: "/images/MoongSabut.png",
+        image: "/images/MoongSabut.webp",
         desc: "Whole green Moong Sabut rich in protein and fiber."
     },
     {
@@ -47,7 +47,7 @@ export const GROCERY = [
         name: "Kala Chana",
         category: "Pulses (Dal)",
         unit: "1 Kg / 5 Kg / 10 Kg / 30Kg",
-        image: "/images/KalaChana.png",
+        image: "/images/KalaChana.webp",
         desc: "Bold desi brown/black Kala Chana from Tata Sampan & Fortune."
     },
     {
@@ -55,7 +55,7 @@ export const GROCERY = [
         name: "Rajma",
         category: "Pulses (Dal)",
         unit: "1 Kg / 5 Kg / 10 Kg / 30Kg",
-        image: "/images/Rajma.png",
+        image: "/images/Rajma.webp",
         desc: "Premium Rajma from Tata Sampan & Fortune for Dilli style Rajma Chawal."
     },
 
@@ -65,7 +65,7 @@ export const GROCERY = [
         name: "Rice — India Gate & Fortune",
         category: "Rice",
         unit: "1 Kg / 5 Kg / 10 Kg / 30Kg",
-        image: "/images/Rice.png",
+        image: "/images/Rice.webp",
         desc: "India Gate & Fortune long-grain Basmati rice in 1Kg, 2Kg, and 5Kg packs."
     },
     {
@@ -73,7 +73,7 @@ export const GROCERY = [
         name: "Sugar",
         category: "Sugar & Salt",
         unit: "1 Kg Pack",
-        image: "/images/Sugar.png",
+        image: "/images/Sugar.webp",
         desc: "Fine crystal 1Kg white sugar packs from Dhampur and reputed local mills."
     },
 
@@ -83,7 +83,7 @@ export const GROCERY = [
         name: "All Spices",
         category: "Spices",
         unit: "100 g / 250 g / 500g",
-        image: "/images/Spices.png",
+        image: "/images/Spices.webp",
         desc: "Haldi, Dhanya, Mirch, Garam Masala, and Kitchen King from MDH, Everest & Catch."
     },
 
@@ -93,7 +93,7 @@ export const GROCERY = [
         name: "Edible Oil",
         category: "Edible Oil",
         unit: "1 Litre / 5 Litre / 10 Litre",
-        image: "/images/FortuneMustardOilBottleProductShot.png",
+        image: "/images/FortuneMustardOilBottleProductShot.webp",
         desc: "Fortune & Dhara mustard and refined cooking oils."
     },
     {

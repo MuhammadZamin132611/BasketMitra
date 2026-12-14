@@ -4,7 +4,7 @@ export const DRY_FRUITS = [
         name: "California Almonds (Badam Giri)",
         category: "Almonds & Cashews",
         unit: "250g, 500g, 1kg",
-        image: "/images/CaliforniaAlmonds.png",
+        image: "/images/CaliforniaAlmonds.webp",
         desc: "Crunchy, sweet California almonds packed fresh."
     },
     {
@@ -12,7 +12,7 @@ export const DRY_FRUITS = [
         name: "Mamra Kashmiri Badam",
         category: "Almonds & Cashews",
         unit: "250g, 500g, 1kg",
-        image: "/images/MamraKashmiriBadam.png",
+        image: "/images/MamraKashmiriBadam.webp",
         desc: "Authentic high-oil Kashmiri Mamra almonds for daily nutrition."
     },
     {
@@ -20,7 +20,7 @@ export const DRY_FRUITS = [
         name: "Goa Whole Cashews (Kaju)",
         category: "Almonds & Cashews",
         unit: "250g, 500g, 1kg",
-        image: "/images/GoaWholeCashews.png",
+        image: "/images/GoaWholeCashews.webp",
         desc: "Large, creamy whole white cashews for snacking and sweets."
     },
     {
@@ -28,7 +28,7 @@ export const DRY_FRUITS = [
         name: "Kashmiri Akhrot Giri (Walnut Kernels)",
         category: "Walnuts & Pistachios",
         unit: "250g, 500g, 1kg",
-        image: "/images/KashmiriAkhrotGiri.png",
+        image: "/images/KashmiriAkhrotGiri.webp",
         desc: "Vacuum-packed light halves from Kashmir, zero bitterness."
     },
     {
@@ -36,7 +36,7 @@ export const DRY_FRUITS = [
         name: "Roasted Salted Cashews (Kaju)",
         category: "Almonds & Cashews",
         unit: "250g, 500g, 1kg",
-        image: "/images/RoastedSaltedCashews.png",
+        image: "/images/RoastedSaltedCashews.webp",
         desc: "Lightly roasted in rock salt for a crisp evening crunch."
     },
     {
@@ -44,7 +44,7 @@ export const DRY_FRUITS = [
         name: "Iranian Roasted Salted Pista",
         category: "Walnuts & Pistachios",
         unit: "250g, 500g, 1kg",
-        image: "/images/IranianRoastedSaltedPista.png",
+        image: "/images/IranianRoastedSaltedPista.webp",
         desc: "Naturally opened jumbo pistachios roasted with Himalayan salt."
     },
     {
@@ -52,7 +52,7 @@ export const DRY_FRUITS = [
         name: "Peeled Green Pista Kernels",
         category: "Walnuts & Pistachios",
         unit: "250g, 500g, 1kg",
-        image: "/images/PeeledGreenPista.png",
+        image: "/images/PeeledGreenPista.webp",
         desc: "Vibrant green pistachio kernels ideal for kheer, halwa & garnishing."
     },
     {
@@ -60,7 +60,7 @@ export const DRY_FRUITS = [
         name: "Afghani Green Kishmish (Raisins)",
         category: "Raisins, Figs & Dates",
         unit: "250g, 500g, 1kg",
-        image: "/images/AfghaniGreenKishmish.png",
+        image: "/images/AfghaniGreenKishmish.webp",
         desc: "Long, naturally sweet green raisins without artificial polish."
     },
     {
@@ -68,7 +68,7 @@ export const DRY_FRUITS = [
         name: "Afghani Anjeer (Dried Figs)",
         category: "Raisins, Figs & Dates",
         unit: "250g, 500g, 1kg",
-        image: "/images/AfghaniAnjeer.png",
+        image: "/images/AfghaniAnjeer.webp",
         desc: "Soft, fiber-rich dried figs strung traditionally."
     },
     {
@@ -76,7 +76,7 @@ export const DRY_FRUITS = [
         name: "Kimia Soft Dates (Khajoor)",
         category: "Raisins, Figs & Dates",
         unit: "250g, 500g, 1kg",
-        image: "/images/Khajoor.png",
+        image: "/images/Khajoor.webp",
         desc: "Dark, juicy Iranian Kimia dates packed with natural iron."
     },
     {
@@ -84,7 +84,7 @@ export const DRY_FRUITS = [
         name: "Royal Panchmeva Mix",
         category: "Seeds & Trail Mix",
         unit: "250g, 500g, 1kg",
-        image: "/images/RoyalPanchmevaMix.png",
+        image: "/images/RoyalPanchmevaMix.webp",
         desc: "Balanced blend of Badam, Kaju, Kishmish, Akhrot & Pista."
     },
     {
@@ -92,7 +92,7 @@ export const DRY_FRUITS = [
         name: "Makhana",
         category: "Seeds & Trail Mix",
         unit: "250g, 500g, 1kg",
-        image: "/images/Makhana.png",
+        image: "/images/Makhana.webp",
         desc: "Crunchy Bihari makhana tossed with roasted pumpkin & sunflower seeds."
     }
 ];
