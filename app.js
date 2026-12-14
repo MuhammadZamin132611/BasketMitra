@@ -336,7 +336,7 @@ const BHARAT_ORGANICS = [
   {
     id: 100,
     name: "Organic Whole Wheat Atta",
-    category: "Organic Atta & Flour",
+    category: "Organic Atta & Rice",
     unit: "5 Kg Pack",
     image: "images/BharatOrganicsWholeWheatAttaPackage.png",
     desc: "Stone-ground 100% certified organic whole wheat chakki atta with natural bran and dietary fiber intact for soft rotis."
@@ -396,6 +396,78 @@ const BHARAT_ORGANICS = [
     unit: "500 Gm, 1 Kg",
     image: "images/BharatOrganicsMoongBeansPack.png",
     desc: "Whole green gram beans rich in antioxidants and minerals—ideal for sprouting, sabut dal, and khichdi."
+  },
+  {
+    id: 119,
+    name: "Organic Jaggery Cube Jar",
+    category: "Organic Sweeteners",
+    unit: "500 Gm",
+    image: "images/BharatOrganicsJaggeryCubes.png",
+    desc: "Bite-sized pure organic sugarcane jaggery cubes packed hygienically for post-meal digestion and snacking."
+  },
+  {
+    id: 120,
+    name: "Organic Apple Cider Vinegar",
+    category: "Organic Wellness",
+    unit: "500 ML",
+    image: "images/OrganicAppleCiderVinegarBottle.png",
+    desc: "Raw, unfiltered organic Himalayan apple cider vinegar with 'The Mother' for gut health, immunity, and weight management."
+  },
+  {
+    id: 121,
+    name: "Premium Organic Basmati Rice",
+    category: "Organic Atta & Rice",
+    unit: "1 Kg",
+    image: "images/PremiumOrganicBasmatiRice.png",
+    desc: "Aged, aromatic long-grain certified organic Himalayan basmati rice grown without synthetic pesticides or chemical polishing."
+  },
+  {
+    id: 122,
+    name: "Organic Traditional Brown Basmati Rice Jar",
+    category: "Organic Atta & Rice",
+    unit: "1 Kg",
+    image: "images/OrganicTraditionalBrownBasmatiRiceJar.png",
+    desc: "Whole-grain unpolished organic brown basmati rice rich in natural bran, fiber, and nutty aroma, packed in a reusable jar."
+  },
+  {
+    id: 123,
+    name: "Bharat Organics Goa Cashews",
+    category: "Organic Dry Fruits",
+    unit: "200 Gm",
+    image: "images/BharatOrganicsGoaCashews.png",
+    desc: "Creamy, crunchy hand-selected whole organic Goa cashews (Kaju) free from sulphur fumigation and preservatives."
+  },
+  {
+    id: 124,
+    name: "Bharat Organics Organic Almonds Pouch",
+    category: "Organic Dry Fruits",
+    unit: "200 Gm",
+    image: "images/BharatOrganicsOrganicAlmondsPouch.png",
+    desc: "Nutrient-dense whole organic almonds (Badam) packed with healthy fats, vitamin E, and natural crunch for daily snacking."
+  },
+  {
+    id: 125,
+    name: "Bharat Organics Kashmir Walnuts Pouch",
+    category: "Organic Dry Fruits",
+    unit: "200 Gm",
+    image: "images/BharatOrganicsKashmirWalnutsPouch.png",
+    desc: "Fresh, oil-rich Kashmiri organic walnut kernels (Akhrot Giri) naturally loaded with plant-based Omega-3 fatty acids."
+  },
+  {
+    id: 126,
+    name: "Haridwar Organic A2 Ghee Jar",
+    category: "Organic Ghee & Honey",
+    unit: "250 ML, 500 ML, 1 L",
+    image: "images/HaridwarOrganicA2GheeJar.png",
+    desc: "Traditional Vedic Bilona hand-churned A2 desi cow ghee prepared from curd of grass-fed indigenous cows."
+  },
+  {
+    id: 127,
+    name: "Organic Wild Forest Honey with Free Ladle",
+    category: "Organic Ghee & Honey",
+    unit: "500 ML, 1 L",
+    image: "images/OrganicWildForestHoneywithFreeLadle.png",
+    desc: "Raw, unprocessed multi-floral wild forest honey harvested sustainably with natural enzymes intact—includes a free wooden honey ladle."
   },
   {
     id: 108,
@@ -485,22 +557,7 @@ const BHARAT_ORGANICS = [
     image: "images/BharatOrganicsBrownSugarPack.png",
     desc: "Rich, moist unbleached organic cane brown sugar ideal for baking, coffee, and healthy sweetening."
   },
-  {
-    id: 119,
-    name: "Organic Jaggery Cube Jar",
-    category: "Organic Sweeteners",
-    unit: "500 Gm",
-    image: "images/BharatOrganicsJaggeryCubes.png",
-    desc: "Bite-sized pure organic sugarcane jaggery cubes packed hygienically for post-meal digestion and snacking."
-  },
-  {
-    id: 120,
-    name: "Organic Apple Cider Vinegar",
-    category: "Organic Wellness",
-    unit: "",
-    image: "images/OrganicAppleCiderVinegarBottle.png",
-    desc: "Raw, unfiltered organic Himalayan apple cider vinegar with 'The Mother' for gut health, immunity, and weight management."
-  }
+
 ];
 
 const DAILY_SNACKS = [
