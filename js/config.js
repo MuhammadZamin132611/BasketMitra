@@ -1,4 +1,4 @@
-export const STORE_WHATSAPP = "919910994650";
+export const STORE_WHATSAPP = "919650491945";
 
 export const CATEGORY_GROUPS = {
     "personal care": ["bath & body", "hair care", "skin care", "oral care"],
