@@ -1,0 +1,1288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Basket Mitra Store – Franchise Opportunity | Grocery & Daily Needs</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Poppins & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome 6 Free -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        forest: {
+                            DEFAULT: '#0b4f24',
+                            dark: '#063b1a',
+                            light: '#136b32'
+                        },
+                        fresh: {
+                            DEFAULT: '#52b029',
+                            dark: '#16a34a',
+                            soft: '#e8f5e3'
+                        },
+                        brandOrange: {
+                            DEFAULT: '#ea580c',
+                            bright: '#f97316',
+                            dark: '#c2410c'
+                        },
+                        canvasBg: '#f4f7f4'
+                    },
+                    fontFamily: {
+                        heading: ['Poppins', 'sans-serif'],
+                        sans: ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #f4f7f4;
+            color: #111827;
+            font-family: 'Inter', sans-serif;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        .font-heading {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* Custom card shadow and subtle green border */
+        .bm-card {
+            background: #ffffff;
+            border: 1px solid #d5e5d0;
+            box-shadow: 0 4px 16px rgba(11, 79, 36, 0.05);
+            border-radius: 1rem;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .bm-card:hover {
+            box-shadow: 0 8px 24px rgba(11, 79, 36, 0.09);
+        }
+
+        /* Ribbon/Sticker shape for ₹10 Lakh badge */
+        .investment-badge {
+            background: linear-gradient(135deg, #f97316 0%, #c2410c 100%);
+            box-shadow: 0 10px 20px -5px rgba(234, 88, 12, 0.45);
+            position: relative;
+            border-radius: 14px;
+        }
+
+        .investment-badge::after {
+            content: '';
+            position: absolute;
+            inset: 3px;
+            border: 1px dashed rgba(255, 255, 255, 0.45);
+            border-radius: 11px;
+            pointer-events: none;
+        }
+
+        /* Interactive SVG Floor Plan transitions */
+        .floor-zone {
+            transition: all 0.25s ease;
+            cursor: pointer;
+        }
+
+        .floor-zone:hover,
+        .floor-zone.active-zone {
+            filter: brightness(0.95);
+            stroke: #ea580c !important;
+            stroke-width: 3.5 !important;
+        }
+
+        .zone-list-item {
+            transition: all 0.2s ease;
+            cursor: pointer;
+        }
+
+        .zone-list-item.active-item {
+            background-color: #fff7ed;
+            border-color: #f97316;
+            transform: translateX(4px);
+        }
+
+        /* Smooth modal animation */
+        @keyframes modalIn {
+            from {
+                opacity: 0;
+                transform: scale(0.95) translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1) translateY(0);
+            }
+        }
+
+        .modal-animate {
+            animation: modalIn 0.25s ease-out forwards;
+        }
+    </style>
+</head>
+
+<body class="antialiased selection:bg-fresh selection:text-white">
+    <div id="header-placeholder"></div>
+    <!-- Main Wrapper -->
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-4 sm:py-6 space-y-5 sm:space-y-6">
+
+        <!-- 1. TOP HEADER BAR -->
+        <header class="bm-card px-4 sm:px-6 py-3.5 flex flex-col lg:flex-row items-center justify-between gap-4">
+            <!-- Left: Logos & Dividers -->
+            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 sm:gap-5">
+
+                <!-- Basket Mitra Store Logo -->
+                <div class="flex items-center gap-2.5">
+                    <!-- Custom Cart + Leaf SVG Logo -->
+                    <svg viewBox="0 0 64 56" class="w-12 h-11 sm:w-14 sm:h-12 shrink-0" aria-label="Basket Mitra Logo">
+                        <!-- Cart -->
+                        <path d="M6 12 H15 L22 36 H48 L54 18 H19" fill="none" stroke="#0b4f24" stroke-width="4.5"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                        <circle cx="25" cy="46" r="4.5" fill="#0b4f24" />
+                        <circle cx="45" cy="46" r="4.5" fill="#0b4f24" />
+                        <!-- Fresh Leaves inside Cart -->
+                        <path d="M26 22 C26 11, 38 7, 46 8 C46 18, 37 25, 26 22 Z" fill="#52b029" />
+                        <path d="M27 22 C33 17, 40 13, 45 9" stroke="#e8f5e3" stroke-width="1.8"
+                            stroke-linecap="round" />
+                        <path d="M22 19 C17 13, 18 7, 24 5 C28 11, 26 17, 22 19 Z" fill="#16a34a" />
+                    </svg>
+                    <div class="leading-none">
+                        <div class="font-heading font-extrabold text-2xl sm:text-3xl text-forest tracking-tight">Basket
+                            Mitra</div>
+                        <div class="flex items-center gap-2 -mt-1">
+                            <span
+                                class="font-heading font-extrabold text-2xl sm:text-3xl text-brandOrange tracking-tight">Store</span>
+                            <svg viewBox="0 0 90 18" class="w-16 sm:w-20 h-4 mt-2">
+                                <path d="M2 14 Q45 -2 88 12 Q45 6 2 14 Z" fill="#f97316" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vertical Divider -->
+                <div class="hidden md:block h-11 w-px bg-gray-300"></div>
+
+                <!-- Tagline -->
+                <div class="hidden md:block text-sm font-semibold text-forest leading-snug">
+                    Grocery &amp;<br />Daily Needs
+                </div>
+            </div>
+
+            <!-- Right: Franchise Opportunity Pill -->
+            <div class="shrink-0">
+                <span
+                    class="inline-flex items-center gap-2 bg-gradient-to-r from-forest-dark to-forest text-white font-heading font-bold text-lg sm:text-xl px-6 py-2.5 rounded-full shadow-md border border-fresh/30">
+                    Franchise Opportunity
+                </span>
+            </div>
+        </header>
+
+        <!-- 2. HERO SECTION -->
+        <section class="bm-card overflow-hidden">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-0">
+                <!-- Left: Stylized Storefront Visual (7 cols on lg) -->
+                <div
+                    class="lg:col-span-7 relative bg-gradient-to-b from-sky-100 via-emerald-50 to-gray-200 p-3 sm:p-5 flex flex-col justify-between min-h-[340px] sm:min-h-[390px] overflow-hidden">
+                    <!-- Subtle Decorative Foliage -->
+                    <div class="absolute -top-6 -left-6 w-28 h-28 bg-fresh/20 rounded-full blur-xl"></div>
+                    <div class="absolute -bottom-6 -right-6 w-36 h-36 bg-forest/15 rounded-full blur-xl"></div>
+
+                    <!-- Store Building Container -->
+                    <div
+                        class="relative z-10 w-full mx-auto rounded-2xl overflow-hidden shadow-2xl border-2 border-forest-dark bg-white">
+                        <!-- Store Fascia Signboard -->
+                        <div
+                            class="bg-gradient-to-r from-forest-dark via-forest to-forest-dark px-4 sm:px-6 py-3.5 sm:py-4 flex flex-wrap items-center justify-between gap-2 border-b-4 border-brandOrange">
+                            <div class="flex items-center gap-2.5">
+                                <svg viewBox="0 0 64 56" class="w-9 h-8 sm:w-11 sm:h-10 shrink-0">
+                                    <path d="M6 12 H15 L22 36 H48 L54 18 H19" fill="none" stroke="#ffffff"
+                                        stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+                                    <circle cx="25" cy="46" r="4.5" fill="#ffffff" />
+                                    <circle cx="45" cy="46" r="4.5" fill="#ffffff" />
+                                    <path d="M26 22 C26 11, 38 7, 46 8 C46 18, 37 25, 26 22 Z" fill="#6ee7b7" />
+                                    <path d="M22 19 C17 13, 18 7, 24 5 C28 11, 26 17, 22 19 Z" fill="#52b029" />
+                                </svg>
+                                <span class="font-heading font-extrabold text-xl sm:text-3xl tracking-tight text-white">
+                                    Basket Mitra <span class="text-amber-400">Store</span>
+                                </span>
+                            </div>
+                            <div
+                                class="text-[11px] sm:text-xs font-medium text-emerald-100 leading-tight sm:text-right">
+                                Grocery | Fresh | Daily Needs<br />
+                                <span class="text-white font-semibold">Home Delivery</span>
+                            </div>
+                        </div>
+
+                        <!-- Storefront Glass & Side Banners -->
+                        <div class="grid grid-cols-12 min-h-[210px] sm:min-h-[245px]">
+                            <!-- Left Banner -->
+                            <div
+                                class="col-span-3 bg-gradient-to-b from-forest to-forest-dark text-white p-2.5 sm:p-3 flex flex-col justify-between relative overflow-hidden">
+                                <div class="text-center">
+                                    <i class="fa-solid fa-leaf text-fresh text-xl sm:text-2xl mb-1.5"></i>
+                                    <div
+                                        class="text-[10px] sm:text-xs font-bold leading-snug space-y-0.5 text-left pl-1">
+                                        <div>Fresh</div>
+                                        <div>Safe</div>
+                                        <div>Affordable</div>
+                                        <div class="text-amber-300">Local to Global</div>
+                                    </div>
+                                </div>
+                                <!-- Illustrated Produce Cluster -->
+                                <div class="flex flex-wrap justify-center gap-0.5 text-sm sm:text-lg pt-2">
+                                    <span>🍅</span><span>🍊</span><span>🥦</span><span>🍏</span><span>🥕</span>
+                                </div>
+                            </div>
+
+                            <!-- Center Glass Doors showing stocked aisles -->
+                            <div class="col-span-6 relative bg-amber-950/90 overflow-hidden flex flex-col justify-end">
+                                <img src="images1/basketMitraStoreHero.jpeg"
+                                    alt="Basket Mitra Modern Grocery Store Interior"
+                                    onerror="this.src='https://placehold.co/600x360/0b4f24/ffffff?text=Basket+Mitra+Store+Interior'"
+                                    class="absolute inset-0 w-full h-full object-cover opacity-90" />
+                                <!-- Subtle glass overlay & door frames -->
+                                <div class="absolute inset-0 grid grid-cols-3 pointer-events-none">
+                                    <div
+                                        class="border-r-2 border-gray-800/80 bg-gradient-to-tr from-white/10 to-transparent">
+                                    </div>
+                                    <div
+                                        class="border-r-2 border-gray-800/80 bg-gradient-to-tr from-white/5 to-transparent">
+                                    </div>
+                                    <div class="bg-gradient-to-tr from-white/10 to-transparent"></div>
+                                </div>
+                                <div
+                                    class="relative z-10 bg-gradient-to-t from-black/70 via-black/20 to-transparent p-2.5 flex items-center justify-between text-white text-[10px] sm:text-xs font-medium">
+                                    <span class="bg-fresh px-2 py-0.5 rounded-full text-white font-semibold shadow"><i
+                                            class="fa-solid fa-door-open mr-1"></i> Walk-in Mart</span>
+                                    <span class="bg-black/50 px-2 py-0.5 rounded-full backdrop-blur-sm">Open 7 AM – 10
+                                        PM</span>
+                                </div>
+                            </div>
+
+                            <!-- Right Banner -->
+                            <div
+                                class="col-span-3 bg-gradient-to-b from-amber-50 to-orange-50 p-2.5 sm:p-3 flex flex-col justify-between items-center text-center border-l border-amber-200">
+                                <div>
+                                    <div
+                                        class="w-9 h-9 sm:w-11 sm:h-11 mx-auto rounded-full bg-fresh-soft border border-fresh flex items-center justify-center text-fresh-dark mb-1.5">
+                                        <i class="fa-solid fa-motorcycle text-base sm:text-lg"></i>
+                                    </div>
+                                    <div
+                                        class="text-[11px] sm:text-sm font-heading font-extrabold text-forest-dark leading-tight">
+                                        Order<br />Online<br /><span class="text-brandOrange">Home<br />Delivery</span>
+                                    </div>
+                                </div>
+                                <!-- Illustrated Produce Cluster -->
+                                <div class="flex flex-wrap justify-center gap-0.5 text-sm sm:text-lg pt-2">
+                                    <span>🍎</span><span>🍋</span><span>🫑</span><span>🍇</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Store Pavement Accent -->
+                    <div
+                        class="mt-2 h-2.5 w-full rounded-full bg-gradient-to-r from-gray-300 via-gray-400 to-gray-300 shadow-inner">
+                    </div>
+                </div>
+
+                <!-- Right: Headline, Badge & 2x2 Grid (5 cols on lg) -->
+                <div
+                    class="lg:col-span-5 p-5 sm:p-7 flex flex-col justify-center bg-gradient-to-br from-white via-white to-fresh-soft/60">
+                    <div class="flex flex-wrap items-start justify-between gap-4">
+                        <!-- Headline -->
+                        <div class="flex-1 min-w-[200px]">
+                            <h1 class="font-heading font-extrabold text-2xl sm:text-3xl leading-tight text-gray-900">
+                                Start Your Own<br />
+                                <span class="text-brandOrange text-3xl sm:text-4xl">Grocery Business</span><br />
+                                with a Trusted Brand
+                            </h1>
+                            <div class="w-28 h-1.5 bg-brandOrange rounded-full mt-2"></div>
+                        </div>
+
+                        <!-- Ribbon / Sticker Badge -->
+                        <div class="investment-badge text-white px-4 py-3 text-center shrink-0">
+                            <div class="text-[11px] font-medium uppercase tracking-wider text-amber-100 leading-tight">
+                                Starting<br />Investment</div>
+                            <div class="font-heading font-extrabold text-xl sm:text-2xl leading-none mt-1">₹12 Lakh
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Soft Green Pill Banner -->
+                    <div
+                        class="mt-5 bg-fresh-soft border border-fresh/30 text-forest-dark font-heading font-bold text-sm sm:text-base text-center py-2.5 px-4 rounded-full shadow-sm">
+                        Retail <span class="text-fresh-dark">+</span> Wholesale <span class="text-fresh-dark">+</span>
+                        Home Delivery
+                    </div>
+
+                    <!-- 2x2 Feature Grid -->
+                    <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                        <div
+                            class="flex items-center gap-3 p-2.5 rounded-xl bg-white border border-gray-100 shadow-sm hover:border-fresh/50 transition">
+                            <div
+                                class="w-11 h-11 rounded-full bg-fresh-soft border border-fresh/40 flex items-center justify-center text-forest shrink-0">
+                                <i class="fa-solid fa-cart-shopping text-lg"></i>
+                            </div>
+                            <div class="leading-tight">
+                                <div class="font-bold text-gray-900 text-sm">Retail Store</div>
+                                <div class="text-xs text-gray-600">(Walk-in)</div>
+                            </div>
+                        </div>
+
+                        <div
+                            class="flex items-center gap-3 p-2.5 rounded-xl bg-white border border-gray-100 shadow-sm hover:border-fresh/50 transition">
+                            <div
+                                class="w-11 h-11 rounded-full bg-fresh-soft border border-fresh/40 flex items-center justify-center text-forest shrink-0">
+                                <i class="fa-solid fa-truck-fast text-lg"></i>
+                            </div>
+                            <div class="leading-tight">
+                                <div class="font-bold text-gray-900 text-sm">Home Delivery</div>
+                                <div class="text-xs text-gray-600">(Local)</div>
+                            </div>
+                        </div>
+
+                        <div
+                            class="flex items-center gap-3 p-2.5 rounded-xl bg-white border border-gray-100 shadow-sm hover:border-fresh/50 transition">
+                            <div
+                                class="w-11 h-11 rounded-full bg-fresh-soft border border-fresh/40 flex items-center justify-center text-forest shrink-0">
+                                <i class="fa-solid fa-boxes-stacked text-lg"></i>
+                            </div>
+                            <div class="leading-tight">
+                                <div class="font-bold text-gray-900 text-sm">Wholesale Supply</div>
+                                <div class="text-xs text-gray-600">(B2B)</div>
+                            </div>
+                        </div>
+
+                        <div
+                            class="flex items-center gap-3 p-2.5 rounded-xl bg-white border border-gray-100 shadow-sm hover:border-fresh/50 transition">
+                            <div
+                                class="w-11 h-11 rounded-full bg-fresh-soft border border-fresh/40 flex items-center justify-center text-forest shrink-0">
+                                <i class="fa-solid fa-mobile-screen-button text-lg"></i>
+                            </div>
+                            <div class="leading-tight">
+                                <div class="font-bold text-gray-900 text-sm">Online Ordering</div>
+                                <div class="text-xs text-gray-600">(App / WhatsApp)</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. PRODUCT CATEGORIES ROW (5 Pill-Labeled Cards) -->
+        <section>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4">
+                <!-- Category 1 -->
+                <div class="group flex flex-col items-center">
+                    <div
+                        class="w-full h-28 sm:h-32 rounded-2xl overflow-hidden shadow-md border-2 border-white bg-emerald-100 relative">
+                        <img src="images1/HowToIncreaseYourGroceryStoreSalesin2025.jpg"
+                            alt="Fruits & Vegetables"
+                            onerror="this.src='https://placehold.co/400x240/16a34a/ffffff?text=Fruits+%26+Vegetables'"
+                            class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+                    </div>
+                    <span
+                        class="-mt-3.5 relative z-10 bg-forest-dark text-white text-xs sm:text-[13px] font-semibold px-4 py-1.5 rounded-full shadow-md border border-fresh/40 whitespace-nowrap">
+                        Grocery
+                    </span>
+                </div>
+
+                <!-- Category 2 -->
+                <div class="group flex flex-col items-center">
+                    <div
+                        class="w-full h-28 sm:h-32 rounded-2xl overflow-hidden shadow-md border-2 border-white bg-amber-100 relative">
+                        <img src="images1/storeSpices&DryFruits.jpeg"
+                            alt="Grocery & Staples"
+                            onerror="this.src='https://placehold.co/400x240/0b4f24/ffffff?text=Grocery+%26+Staples'"
+                            class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+                    </div>
+                    <span
+                        class="-mt-3.5 relative z-10 bg-forest-dark text-white text-xs sm:text-[13px] font-semibold px-4 py-1.5 rounded-full shadow-md border border-fresh/40 whitespace-nowrap">
+                        Spices &amp; Dey Fruits
+                    </span>
+                </div>
+
+                <!-- Category 3 -->
+                <div class="group flex flex-col items-center">
+                    <div
+                        class="w-full h-28 sm:h-32 rounded-2xl overflow-hidden shadow-md border-2 border-white bg-sky-100 relative">
+                        <img src="images1/storeDairy.jpeg"
+                            alt="Dairy & Frozen"
+                            onerror="this.src='https://placehold.co/400x240/0b4f24/ffffff?text=Dairy+%26+Frozen'"
+                            class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+                    </div>
+                    <span
+                        class="-mt-3.5 relative z-10 bg-forest-dark text-white text-xs sm:text-[13px] font-semibold px-4 py-1.5 rounded-full shadow-md border border-fresh/40 whitespace-nowrap">
+                        Dairy &amp; Frozen
+                    </span>
+                </div>
+
+                <!-- Category 4 -->
+                <div class="group flex flex-col items-center">
+                    <div
+                        class="w-full h-28 sm:h-32 rounded-2xl overflow-hidden shadow-md border-2 border-white bg-pink-50 relative">
+                        <img src="images1/storeBharatOrganic.jpeg"
+                            alt="Personal Care"
+                            onerror="this.src='https://placehold.co/400x240/0b4f24/ffffff?text=Personal+Care'"
+                            class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+                    </div>
+                    <span
+                        class="-mt-3.5 relative z-10 bg-forest-dark text-white text-xs sm:text-[13px] font-semibold px-4 py-1.5 rounded-full shadow-md border border-fresh/40 whitespace-nowrap">
+                        Bharat Organics
+                    </span>
+                </div>
+
+                <!-- Category 5 -->
+                <div class="group flex flex-col items-center col-span-2 sm:col-span-1">
+                    <div
+                        class="w-full h-28 sm:h-32 rounded-2xl overflow-hidden shadow-md border-2 border-white bg-teal-50 relative">
+                        <img src="images1/storeSnacks&Beverage.jpeg"
+                            alt="Household Essentials"
+                            onerror="this.src='https://placehold.co/400x240/0b4f24/ffffff?text=Household+Essentials'"
+                            class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+                    </div>
+                    <span
+                        class="-mt-3.5 relative z-10 bg-forest-dark text-white text-xs sm:text-[13px] font-semibold px-4 py-1.5 rounded-full shadow-md border border-fresh/40 whitespace-nowrap">
+                        Snacks &amp; Beverage
+                    </span>
+                </div>
+
+                <!-- Category 6 -->
+                <div class="group flex flex-col items-center col-span-2 sm:col-span-1">
+                    <div
+                        class="w-full h-28 sm:h-32 rounded-2xl overflow-hidden shadow-md border-2 border-white bg-teal-50 relative">
+                        <img src="images1/storeHouseHold.jpeg"
+                            alt="Household Essentials"
+                            onerror="this.src='https://placehold.co/400x240/0b4f24/ffffff?text=Household+Essentials'"
+                            class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+                    </div>
+                    <span
+                        class="-mt-3.5 relative z-10 bg-forest-dark text-white text-xs sm:text-[13px] font-semibold px-4 py-1.5 rounded-full shadow-md border border-fresh/40 whitespace-nowrap">
+                        Snacks &amp; Beverage
+                    </span>
+                </div>
+
+                <!-- Category 7 -->
+                <div class="group flex flex-col items-center col-span-2 sm:col-span-1">
+                    <div
+                        class="w-full h-28 sm:h-32 rounded-2xl overflow-hidden shadow-md border-2 border-white bg-teal-50 relative">
+                        <img src="images1/storeFMCG.jpeg"
+                            alt="Household Essentials"
+                            onerror="this.src='https://placehold.co/400x240/0b4f24/ffffff?text=Household+Essentials'"
+                            class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+                    </div>
+                    <span
+                        class="-mt-3.5 relative z-10 bg-forest-dark text-white text-xs sm:text-[13px] font-semibold px-4 py-1.5 rounded-full shadow-md border border-fresh/40 whitespace-nowrap">
+                        FMCG
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. MAIN INFO GRID (3 Columns) -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-5">
+
+            <!-- Card 1: Store Setup at a Glance (4 cols) -->
+            <div class="bm-card p-5 lg:col-span-4 flex flex-col">
+                <div class="flex items-center gap-3 pb-3 mb-4 border-b border-gray-100">
+                    <div
+                        class="w-10 h-10 rounded-xl bg-forest text-white flex items-center justify-center shadow-sm shrink-0">
+                        <i class="fa-solid fa-store text-lg"></i>
+                    </div>
+                    <h2 class="font-heading font-bold text-lg text-gray-900">Store Setup at a Glance</h2>
+                </div>
+                <ul class="space-y-3.5 text-sm text-gray-800 flex-1">
+                    <li class="flex items-start gap-2.5">
+                        <i class="fa-solid fa-circle-check text-brandOrange text-lg mt-0.5 shrink-0"></i>
+                        <span><strong class="text-gray-900">Total Investment:</strong> ₹10,00,000 (₹10 Lakh)</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                        <i class="fa-solid fa-circle-check text-brandOrange text-lg mt-0.5 shrink-0"></i>
+                        <span><strong class="text-gray-900">Store Size:</strong> 800 – 1,200 Sq. Ft. (Ideal)</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                        <i class="fa-solid fa-circle-check text-brandOrange text-lg mt-0.5 shrink-0"></i>
+                        <span><strong class="text-gray-900">Model:</strong> Franchise (Business-in-a-Box)</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                        <i class="fa-solid fa-circle-check text-brandOrange text-lg mt-0.5 shrink-0"></i>
+                        <span><strong class="text-gray-900">Format:</strong> Grocery Mart + Home Delivery</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                        <i class="fa-solid fa-circle-check text-brandOrange text-lg mt-0.5 shrink-0"></i>
+                        <span><strong class="text-gray-900">Location:</strong> Residential / High Footfall
+                            Area<br /><span class="text-xs text-gray-500">(e.g. South Delhi, Delhi NCR)</span></span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Card 2: Investment Breakup (4 cols) -->
+            <div class="bm-card p-5 lg:col-span-4 flex flex-col">
+                <div class="flex items-center gap-3 pb-3 mb-3 border-b border-gray-100">
+                    <div
+                        class="w-10 h-10 rounded-xl bg-forest text-white flex items-center justify-center shadow-sm shrink-0">
+                        <i class="fa-solid fa-chart-pie text-lg"></i>
+                    </div>
+                    <h2 class="font-heading font-bold text-lg text-gray-900 leading-tight">
+                        Investment Breakup <span class="text-sm font-semibold text-gray-600 block sm:inline">(Total: ₹12
+                            Lakh)</span>
+                    </h2>
+                </div>
+
+                <div class="overflow-x-auto flex-1 flex flex-col justify-between">
+                    <table class="w-full text-sm">
+                        <tbody class="divide-y divide-gray-100">
+                            <tr class="hover:bg-fresh-soft/40 transition">
+                                <td class="py-2.5 pr-2 flex items-center gap-2 text-gray-800 font-medium">
+                                    <i class="fa-solid fa-paint-roller text-fresh-dark w-4 text-center"></i>
+                                    Store Interior &amp; Fixtures
+                                </td>
+                                <td class="py-2.5 text-right font-bold text-gray-900 whitespace-nowrap">₹2,50,000</td>
+                            </tr>
+                            <tr class="hover:bg-fresh-soft/40 transition">
+                                <td class="py-2.5 pr-2 flex items-center gap-2 text-gray-800 font-medium">
+                                    <i class="fa-solid fa-table-cells text-fresh-dark w-4 text-center"></i>
+                                    Racks &amp; Display System
+                                </td>
+                                <td class="py-2.5 text-right font-bold text-gray-900 whitespace-nowrap">₹1,50,000</td>
+                            </tr>
+                            <tr class="hover:bg-fresh-soft/40 transition">
+                                <td class="py-2.5 pr-2 flex items-center gap-2 text-gray-800 font-medium">
+                                    <i class="fa-solid fa-cash-register text-fresh-dark w-4 text-center"></i>
+                                    <span>POS &amp; Billing <span
+                                            class="text-xs text-gray-500 font-normal block sm:inline">(Software,
+                                            Barcode, Printer)</span></span>
+                                </td>
+                                <td class="py-2.5 text-right font-bold text-gray-900 whitespace-nowrap">₹75,000</td>
+                            </tr>
+                            <tr class="hover:bg-fresh-soft/40 transition">
+                                <td class="py-2.5 pr-2 flex items-center gap-2 text-gray-800 font-medium">
+                                    <i class="fa-solid fa-basket-shopping text-fresh-dark w-4 text-center"></i>
+                                    <span>Initial Stock <span
+                                            class="text-xs text-gray-500 font-normal block sm:inline">(Grocery, FMCG,
+                                            Fresh)</span></span>
+                                </td>
+                                <td class="py-2.5 text-right font-bold text-gray-900 whitespace-nowrap">₹5,50,000</td>
+                            </tr>
+                            <tr class="hover:bg-fresh-soft/40 transition">
+                                <td class="py-2.5 pr-2 flex items-center gap-2 text-gray-800 font-medium">
+                                    <i class="fa-solid fa-bullhorn text-fresh-dark w-4 text-center"></i>
+                                    Branding &amp; Signage
+                                </td>
+                                <td class="py-2.5 text-right font-bold text-gray-900 whitespace-nowrap">₹75,000</td>
+                            </tr>
+                            <tr class="hover:bg-fresh-soft/40 transition">
+                                <td class="py-2.5 pr-2 flex items-center gap-2 text-gray-800 font-medium">
+                                    <i class="fa-solid fa-file-contract text-fresh-dark w-4 text-center"></i>
+                                    <span>License &amp; Misc. <span
+                                            class="text-xs text-gray-500 font-normal block sm:inline">(Registrations,
+                                            Training, etc.)</span></span>
+                                </td>
+                                <td class="py-2.5 text-right font-bold text-gray-900 whitespace-nowrap">₹1,00,000</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <!-- Total Investment Orange Highlight Row -->
+                    <div
+                        class="mt-3 bg-gradient-to-r from-brandOrange to-brandOrange-bright text-white rounded-xl px-4 py-2.5 flex items-center justify-between font-heading font-bold text-base shadow-sm">
+                        <span>Total Investment</span>
+                        <span>₹12,00,000</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: What You Get (Franchise Kit) (4 cols) -->
+            <div class="bm-card p-5 lg:col-span-4 flex flex-col">
+                <div class="flex items-center gap-3 pb-3 mb-4 border-b border-gray-100">
+                    <div
+                        class="w-10 h-10 rounded-xl bg-forest text-white flex items-center justify-center shadow-sm shrink-0">
+                        <i class="fa-solid fa-gift text-lg"></i>
+                    </div>
+                    <h2 class="font-heading font-bold text-lg text-gray-900">What You Get <span
+                            class="text-sm font-semibold text-gray-600">(Franchise Kit)</span></h2>
+                </div>
+                <ul class="space-y-2.5 text-sm text-gray-800 font-medium flex-1">
+                    <li class="flex items-center gap-2.5"><i
+                            class="fa-solid fa-circle-check text-fresh text-base shrink-0"></i> Basket Mitra Brand
+                        License</li>
+                    <li class="flex items-center gap-2.5"><i
+                            class="fa-solid fa-circle-check text-fresh text-base shrink-0"></i> Complete Store Setup
+                        &amp; Layout Plan</li>
+                    <li class="flex items-center gap-2.5"><i
+                            class="fa-solid fa-circle-check text-fresh text-base shrink-0"></i> Initial Product Stock
+                        Planning</li>
+                    <li class="flex items-center gap-2.5"><i
+                            class="fa-solid fa-circle-check text-fresh text-base shrink-0"></i> Vendor &amp; Supplier
+                        Network</li>
+                    <li class="flex items-center gap-2.5"><i
+                            class="fa-solid fa-circle-check text-fresh text-base shrink-0"></i> Billing &amp; Inventory
+                        Software (POS)</li>
+                    <li class="flex items-center gap-2.5"><i
+                            class="fa-solid fa-circle-check text-fresh text-base shrink-0"></i> Staff Training &amp;
+                        SOPs</li>
+                    <li class="flex items-center gap-2.5"><i
+                            class="fa-solid fa-circle-check text-fresh text-base shrink-0"></i> Marketing &amp; Local
+                        Launch Support</li>
+                    <li class="flex items-center gap-2.5"><i
+                            class="fa-solid fa-circle-check text-fresh text-base shrink-0"></i> Home Delivery Setup (App
+                        / WhatsApp)</li>
+                    <li class="flex items-center gap-2.5"><i
+                            class="fa-solid fa-circle-check text-fresh text-base shrink-0"></i> Ongoing Business &amp;
+                        Operations Guidance</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 5. STORE LAYOUT & EXPECTED RETURNS (2 Columns) -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-5">
+
+            <!-- Left Card: Interactive Sample Store Layout (7 cols) -->
+            <div class="bm-card p-5 lg:col-span-7">
+                <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-4 border-b border-gray-100">
+                    <div class="flex items-center gap-3">
+                        <div
+                            class="w-10 h-10 rounded-xl bg-forest text-white flex items-center justify-center shadow-sm shrink-0">
+                            <i class="fa-solid fa-map text-lg"></i>
+                        </div>
+                        <h2 class="font-heading font-bold text-lg text-gray-900">Sample Store Layout <span
+                                class="text-sm font-semibold text-gray-600">(≈ 1,000 Sq. Ft.)</span></h2>
+                    </div>
+                    <span class="text-xs font-medium text-forest bg-fresh-soft px-3 py-1 rounded-full">
+                        <i class="fa-solid fa-hand-pointer mr-1"></i> Hover or click zones
+                    </span>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+                    <!-- Interactive SVG Floor Plan -->
+                    <div class="md:col-span-7 bg-slate-50 rounded-xl p-2 border border-gray-200">
+                        <svg viewBox="0 0 460 270" class="w-full h-auto rounded-lg" id="storeFloorPlan">
+                            <!-- Outer Walls -->
+                            <rect x="6" y="6" width="448" height="258" rx="6" fill="#fefefe" stroke="#334155"
+                                stroke-width="5" />
+
+                            <!-- Zone: Storage & Utility (Top Left) -->
+                            <g class="floor-zone" data-zone="storage">
+                                <rect x="12" y="12" width="90" height="105" rx="3" fill="#e2e8f0" stroke="#64748b"
+                                    stroke-width="1.5" />
+                                <rect x="20" y="20" width="32" height="18" fill="#cbd5e1" rx="2" />
+                                <rect x="58" y="20" width="32" height="18" fill="#cbd5e1" rx="2" />
+                                <rect x="20" y="45" width="70" height="16" fill="#cbd5e1" rx="2" />
+                                <text x="57" y="88" text-anchor="middle" font-size="10" font-weight="700"
+                                    fill="#1e293b">Storage &amp;</text>
+                                <text x="57" y="100" text-anchor="middle" font-size="10" font-weight="700"
+                                    fill="#1e293b">Utility</text>
+                            </g>
+
+                            <!-- Zone: Dairy & Frozen (Top Center-Left) -->
+                            <g class="floor-zone" data-zone="dairy">
+                                <rect x="108" y="12" width="120" height="58" rx="3" fill="#dbeafe" stroke="#3b82f6"
+                                    stroke-width="1.5" />
+                                <rect x="116" y="18" width="104" height="16" fill="#93c5fd" rx="2" />
+                                <text x="168" y="54" text-anchor="middle" font-size="10.5" font-weight="700"
+                                    fill="#1e3a8a">Dairy &amp; Frozen</text>
+                            </g>
+
+                            <!-- Zone: Fresh (F&V) (Top Right) -->
+                            <g class="floor-zone" data-zone="fresh">
+                                <rect x="234" y="12" width="214" height="75" rx="3" fill="#dcfce7" stroke="#16a34a"
+                                    stroke-width="1.5" />
+                                <!-- Produce Bins -->
+                                <rect x="246" y="22" width="36" height="24" rx="3" fill="#4ade80" />
+                                <rect x="288" y="22" width="36" height="24" rx="3" fill="#fbbf24" />
+                                <rect x="330" y="22" width="36" height="24" rx="3" fill="#f87171" />
+                                <rect x="372" y="22" width="36" height="24" rx="3" fill="#fb923c" />
+                                <rect x="414" y="22" width="26" height="24" rx="3" fill="#86efac" />
+                                <text x="341" y="70" text-anchor="middle" font-size="11" font-weight="700"
+                                    fill="#065f46">Fresh Fruits &amp; Vegetables</text>
+                            </g>
+
+                            <!-- Zone: Grocery & Staples (Center Large Aisles) -->
+                            <g class="floor-zone" data-zone="grocery">
+                                <rect x="108" y="76" width="240" height="130" rx="3" fill="#fef3c7" stroke="#d97706"
+                                    stroke-width="1.5" />
+                                <!-- 4 Gondola Aisles -->
+                                <rect x="122" y="92" width="24" height="92" rx="2" fill="#f59e0b" />
+                                <rect x="166" y="92" width="24" height="92" rx="2" fill="#f59e0b" />
+                                <rect x="210" y="92" width="24" height="92" rx="2" fill="#f59e0b" />
+                                <rect x="254" y="92" width="24" height="92" rx="2" fill="#f59e0b" />
+                                <rect x="298" y="92" width="24" height="92" rx="2" fill="#f59e0b" />
+                                <text x="228" y="199" text-anchor="middle" font-size="11" font-weight="700"
+                                    fill="#92400e">Grocery &amp; Staples (400 Sq. Ft.)</text>
+                            </g>
+
+                            <!-- Zone: Personal & Home Care (Right Middle/Bottom) -->
+                            <g class="floor-zone" data-zone="personal">
+                                <rect x="354" y="93" width="94" height="165" rx="3" fill="#fce7f3" stroke="#db2777"
+                                    stroke-width="1.5" />
+                                <rect x="366" y="106" width="24" height="60" rx="2" fill="#f472b6" />
+                                <rect x="406" y="106" width="24" height="60" rx="2" fill="#f472b6" />
+                                <rect x="366" y="182" width="64" height="22" rx="2" fill="#f472b6" />
+                                <text x="401" y="228" text-anchor="middle" font-size="10" font-weight="700"
+                                    fill="#9d174d">Personal &amp;</text>
+                                <text x="401" y="241" text-anchor="middle" font-size="10" font-weight="700"
+                                    fill="#9d174d">Home Care</text>
+                            </g>
+
+                            <!-- Zone: Billing & Checkout (Bottom Left) -->
+                            <g class="floor-zone" data-zone="billing">
+                                <rect x="12" y="123" width="90" height="135" rx="3" fill="#ffedd5" stroke="#ea580c"
+                                    stroke-width="1.5" />
+                                <!-- Checkout Counters -->
+                                <rect x="26" y="140" width="26" height="62" rx="3" fill="#ea580c" />
+                                <rect x="62" y="140" width="26" height="62" rx="3" fill="#ea580c" />
+                                <text x="57" y="225" text-anchor="middle" font-size="10" font-weight="700"
+                                    fill="#9a3412">Billing &amp;</text>
+                                <text x="57" y="238" text-anchor="middle" font-size="10" font-weight="700"
+                                    fill="#9a3412">Checkout</text>
+                            </g>
+
+                            <!-- Entrance Door Indicator -->
+                            <rect x="108" y="212" width="240" height="46" rx="3" fill="#f0fdf4" stroke="#86efac"
+                                stroke-dasharray="4 3" />
+                            <text x="228" y="239" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">▲
+                                MAIN ENTRANCE / EXIT ▲</text>
+                        </svg>
+                    </div>
+
+                    <!-- Zone Breakdown List -->
+                    <div class="md:col-span-5 space-y-2" id="zoneList">
+                        <div class="zone-list-item flex items-center justify-between p-2.5 rounded-xl border border-gray-100 bg-gray-50/70"
+                            data-zone="billing">
+                            <span class="flex items-center gap-2 text-sm font-medium text-gray-800">
+                                <span class="w-3 h-3 rounded-full bg-brandOrange shrink-0"></span>
+                                Billing &amp; Checkout
+                            </span>
+                            <span class="text-xs font-bold text-gray-900">100 Sq. Ft.</span>
+                        </div>
+                        <div class="zone-list-item flex items-center justify-between p-2.5 rounded-xl border border-gray-100 bg-gray-50/70"
+                            data-zone="grocery">
+                            <span class="flex items-center gap-2 text-sm font-medium text-gray-800">
+                                <span class="w-3 h-3 rounded-full bg-amber-500 shrink-0"></span>
+                                Grocery &amp; Staples
+                            </span>
+                            <span class="text-xs font-bold text-gray-900">400 Sq. Ft.</span>
+                        </div>
+                        <div class="zone-list-item flex items-center justify-between p-2.5 rounded-xl border border-gray-100 bg-gray-50/70"
+                            data-zone="fresh">
+                            <span class="flex items-center gap-2 text-sm font-medium text-gray-800">
+                                <span class="w-3 h-3 rounded-full bg-green-600 shrink-0"></span>
+                                Fresh (F&amp;V)
+                            </span>
+                            <span class="text-xs font-bold text-gray-900">150 Sq. Ft.</span>
+                        </div>
+                        <div class="zone-list-item flex items-center justify-between p-2.5 rounded-xl border border-gray-100 bg-gray-50/70"
+                            data-zone="dairy">
+                            <span class="flex items-center gap-2 text-sm font-medium text-gray-800">
+                                <span class="w-3 h-3 rounded-full bg-blue-500 shrink-0"></span>
+                                Dairy &amp; Frozen
+                            </span>
+                            <span class="text-xs font-bold text-gray-900">100 Sq. Ft.</span>
+                        </div>
+                        <div class="zone-list-item flex items-center justify-between p-2.5 rounded-xl border border-gray-100 bg-gray-50/70"
+                            data-zone="personal">
+                            <span class="flex items-center gap-2 text-sm font-medium text-gray-800">
+                                <span class="w-3 h-3 rounded-full bg-pink-500 shrink-0"></span>
+                                Personal &amp; Home Care
+                            </span>
+                            <span class="text-xs font-bold text-gray-900">150 Sq. Ft.</span>
+                        </div>
+                        <div class="zone-list-item flex items-center justify-between p-2.5 rounded-xl border border-gray-100 bg-gray-50/70"
+                            data-zone="storage">
+                            <span class="flex items-center gap-2 text-sm font-medium text-gray-800">
+                                <span class="w-3 h-3 rounded-full bg-slate-500 shrink-0"></span>
+                                Storage &amp; Utility
+                            </span>
+                            <span class="text-xs font-bold text-gray-900">100 Sq. Ft.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Card: Expected Business Returns* (5 cols) -->
+            <div class="bm-card p-5 lg:col-span-5 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center gap-3 pb-3 mb-4 border-b border-gray-100">
+                        <div
+                            class="w-10 h-10 rounded-xl bg-forest text-white flex items-center justify-center shadow-sm shrink-0">
+                            <i class="fa-solid fa-chart-simple text-lg"></i>
+                        </div>
+                        <h2 class="font-heading font-bold text-lg text-gray-900">Expected Business Returns*</h2>
+                    </div>
+
+                    <div class="rounded-xl overflow-hidden border border-fresh/30 divide-y divide-fresh/20">
+                        <div class="flex items-center justify-between px-4 py-3.5 bg-fresh-soft/80">
+                            <span class="font-semibold text-gray-800 text-sm sm:text-base">Average Monthly Sales</span>
+                            <span class="font-heading font-extrabold text-forest-dark text-base sm:text-lg">₹8 – 15
+                                Lakh</span>
+                        </div>
+                        <div class="flex items-center justify-between px-4 py-3.5 bg-white">
+                            <span class="font-semibold text-gray-800 text-sm sm:text-base">Gross Margin</span>
+                            <span class="font-heading font-extrabold text-forest-dark text-base sm:text-lg">12% –
+                                18%</span>
+                        </div>
+                        <div class="flex items-center justify-between px-4 py-3.5 bg-fresh-soft/80">
+                            <span class="font-semibold text-gray-800 text-sm sm:text-base">Estimated Monthly
+                                Profit</span>
+                            <span class="font-heading font-extrabold text-forest-dark text-base sm:text-lg">₹1 – 2.5
+                                Lakh</span>
+                        </div>
+                        <div class="flex items-center justify-between px-4 py-3.5 bg-white">
+                            <span class="font-semibold text-gray-800 text-sm sm:text-base">ROI / Payback Period</span>
+                            <span class="font-heading font-extrabold text-forest-dark text-base sm:text-lg">8 – 12
+                                Months</span>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="mt-4 text-xs text-gray-600 italic leading-relaxed">
+                    *Indicative only. Actual results may vary by location, store size and operations.
+                </p>
+            </div>
+        </section>
+
+        <!-- 6. BOTTOM 3-COLUMN SECTION -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-5">
+
+            <!-- Card 1: Why Partner with Basket Mitra? (3 cols) -->
+            <div class="bm-card p-5 lg:col-span-3 flex flex-col">
+                <div class="flex items-center gap-3 pb-3 mb-4 border-b border-gray-100">
+                    <div
+                        class="w-10 h-10 rounded-xl bg-forest text-white flex items-center justify-center shadow-sm shrink-0">
+                        <i class="fa-solid fa-bullseye text-lg"></i>
+                    </div>
+                    <h2 class="font-heading font-bold text-base text-gray-900 leading-snug">Why Partner with Basket
+                        Mitra?</h2>
+                </div>
+                <ul class="space-y-3 text-sm text-gray-800 font-medium">
+                    <li class="flex items-start gap-2.5"><i
+                            class="fa-solid fa-circle-check text-fresh text-base mt-0.5 shrink-0"></i> Proven Grocery
+                        Retail Model</li>
+                    <li class="flex items-start gap-2.5"><i
+                            class="fa-solid fa-circle-check text-fresh text-base mt-0.5 shrink-0"></i> Low Investment,
+                        High Potential</li>
+                    <li class="flex items-start gap-2.5"><i
+                            class="fa-solid fa-circle-check text-fresh text-base mt-0.5 shrink-0"></i> Strong Supply
+                        Chain &amp; Vendor Network</li>
+                    <li class="flex items-start gap-2.5"><i
+                            class="fa-solid fa-circle-check text-fresh text-base mt-0.5 shrink-0"></i> Technology-Driven
+                        Operations</li>
+                    <li class="flex items-start gap-2.5"><i
+                            class="fa-solid fa-circle-check text-fresh text-base mt-0.5 shrink-0"></i> Marketing &amp;
+                        Customer Acquisition Support</li>
+                    <li class="flex items-start gap-2.5"><i
+                            class="fa-solid fa-circle-check text-fresh text-base mt-0.5 shrink-0"></i> Scalable to
+                        Multiple Stores (Multi-Unit Rights)</li>
+                </ul>
+            </div>
+
+            <!-- Card 2: Franchise Process (5-Step Flow) (5 cols) -->
+            <div class="bm-card p-5 lg:col-span-5 flex flex-col">
+                <div class="flex items-center gap-3 pb-3 mb-4 border-b border-gray-100">
+                    <div
+                        class="w-10 h-10 rounded-xl bg-forest text-white flex items-center justify-center shadow-sm shrink-0">
+                        <i class="fa-solid fa-rocket text-lg"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-heading font-bold text-base text-gray-900 leading-tight">Franchise Process</h2>
+                        <p class="text-xs text-gray-600 font-medium">(Simple &amp; Transparent)</p>
+                    </div>
+                </div>
+
+                <div class="flex-1 flex items-center">
+                    <div class="grid grid-cols-1 sm:grid-cols-5 gap-3 sm:gap-1.5 w-full">
+                        <!-- Step 1 -->
+                        <div class="flex sm:flex-col items-center sm:text-center gap-3 sm:gap-1.5 relative">
+                            <div
+                                class="w-12 h-12 rounded-full bg-fresh-soft border-2 border-fresh flex items-center justify-center text-forest shrink-0">
+                                <i class="fa-solid fa-clipboard-list text-lg"></i>
+                            </div>
+                            <span class="hidden sm:block absolute top-3 -right-2 text-forest/70 text-xs"><i
+                                    class="fa-solid fa-arrow-right"></i></span>
+                            <div class="sm:mt-1 flex sm:flex-col items-center gap-2 sm:gap-1">
+                                <span
+                                    class="w-5 h-5 rounded-full bg-forest text-white text-[11px] font-bold flex items-center justify-center shrink-0">1</span>
+                                <div class="text-xs font-bold text-gray-900 leading-tight">Apply<span
+                                        class="block text-[10px] font-normal text-gray-600 mt-0.5">(Online / Express
+                                        Interest)</span></div>
+                            </div>
+                        </div>
+
+                        <!-- Step 2 -->
+                        <div class="flex sm:flex-col items-center sm:text-center gap-3 sm:gap-1.5 relative">
+                            <div
+                                class="w-12 h-12 rounded-full bg-fresh-soft border-2 border-fresh flex items-center justify-center text-forest shrink-0">
+                                <i class="fa-solid fa-users text-lg"></i>
+                            </div>
+                            <span class="hidden sm:block absolute top-3 -right-2 text-forest/70 text-xs"><i
+                                    class="fa-solid fa-arrow-right"></i></span>
+                            <div class="sm:mt-1 flex sm:flex-col items-center gap-2 sm:gap-1">
+                                <span
+                                    class="w-5 h-5 rounded-full bg-forest text-white text-[11px] font-bold flex items-center justify-center shrink-0">2</span>
+                                <div class="text-xs font-bold text-gray-900 leading-tight">Business Discussion<span
+                                        class="block text-[10px] font-normal text-gray-600 mt-0.5">&amp; Location
+                                        Approval</span></div>
+                            </div>
+                        </div>
+
+                        <!-- Step 3 -->
+                        <div class="flex sm:flex-col items-center sm:text-center gap-3 sm:gap-1.5 relative">
+                            <div
+                                class="w-12 h-12 rounded-full bg-fresh-soft border-2 border-fresh flex items-center justify-center text-forest shrink-0">
+                                <i class="fa-solid fa-file-signature text-lg"></i>
+                            </div>
+                            <span class="hidden sm:block absolute top-3 -right-2 text-forest/70 text-xs"><i
+                                    class="fa-solid fa-arrow-right"></i></span>
+                            <div class="sm:mt-1 flex sm:flex-col items-center gap-2 sm:gap-1">
+                                <span
+                                    class="w-5 h-5 rounded-full bg-forest text-white text-[11px] font-bold flex items-center justify-center shrink-0">3</span>
+                                <div class="text-xs font-bold text-gray-900 leading-tight">Agreement &amp; Payment<span
+                                        class="block text-[10px] font-normal text-gray-600 mt-0.5">(Franchise
+                                        Fee)</span></div>
+                            </div>
+                        </div>
+
+                        <!-- Step 4 -->
+                        <div class="flex sm:flex-col items-center sm:text-center gap-3 sm:gap-1.5 relative">
+                            <div
+                                class="w-12 h-12 rounded-full bg-fresh-soft border-2 border-fresh flex items-center justify-center text-forest shrink-0">
+                                <i class="fa-solid fa-store text-lg"></i>
+                            </div>
+                            <span class="hidden sm:block absolute top-3 -right-2 text-forest/70 text-xs"><i
+                                    class="fa-solid fa-arrow-right"></i></span>
+                            <div class="sm:mt-1 flex sm:flex-col items-center gap-2 sm:gap-1">
+                                <span
+                                    class="w-5 h-5 rounded-full bg-forest text-white text-[11px] font-bold flex items-center justify-center shrink-0">4</span>
+                                <div class="text-xs font-bold text-gray-900 leading-tight">Store Setup<span
+                                        class="block text-[10px] font-normal text-gray-600 mt-0.5">(≈ 30–45 Days)</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Step 5 -->
+                        <div class="flex sm:flex-col items-center sm:text-center gap-3 sm:gap-1.5 relative">
+                            <div
+                                class="w-12 h-12 rounded-full bg-fresh-soft border-2 border-fresh flex items-center justify-center text-forest shrink-0">
+                                <i class="fa-solid fa-flag-checkered text-lg"></i>
+                            </div>
+                            <div class="sm:mt-1 flex sm:flex-col items-center gap-2 sm:gap-1">
+                                <span
+                                    class="w-5 h-5 rounded-full bg-brandOrange text-white text-[11px] font-bold flex items-center justify-center shrink-0">5</span>
+                                <div class="text-xs font-bold text-gray-900 leading-tight">Grand Opening<span
+                                        class="block text-[10px] font-normal text-gray-600 mt-0.5">&amp; Ongoing
+                                        Support</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: Interactive Franchise Profit Calculator (4 cols) -->
+            <div class="bm-card p-5 lg:col-span-4 flex flex-col bg-gradient-to-b from-white to-fresh-soft/30">
+                <div class="flex items-center gap-3 pb-3 mb-3 border-b border-gray-100">
+                    <div
+                        class="w-10 h-10 rounded-xl bg-forest text-white flex items-center justify-center shadow-sm shrink-0">
+                        <i class="fa-solid fa-calculator text-lg"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-heading font-bold text-base text-gray-900 leading-tight">Franchise Profit
+                            Calculator</h2>
+                        <p class="text-xs text-gray-600 font-medium">(Estimate Your Potential)</p>
+                    </div>
+                </div>
+
+                <div class="space-y-3 text-sm">
+                    <!-- Monthly Sales -->
+                    <div class="flex items-center justify-between gap-2">
+                        <label for="calcSales" class="font-semibold text-gray-800">Monthly Sales (₹ Lakh)</label>
+                        <select id="calcSales"
+                            class="w-28 rounded-lg border border-gray-300 bg-white px-2.5 py-1.5 font-bold text-gray-900 focus:border-fresh focus:ring-2 focus:ring-fresh/20 outline-none">
+                            <option value="5">5.0</option>
+                            <option value="6">6.0</option>
+                            <option value="8" selected>8.0</option>
+                            <option value="10">10.0</option>
+                            <option value="12">12.0</option>
+                            <option value="15">15.0</option>
+                            <option value="18">18.0</option>
+                            <option value="20">20.0</option>
+                        </select>
+                    </div>
+
+                    <!-- Gross Margin -->
+                    <div class="flex items-center justify-between gap-2">
+                        <label for="calcMargin" class="font-semibold text-gray-800">Gross Margin (%)</label>
+                        <select id="calcMargin"
+                            class="w-28 rounded-lg border border-gray-300 bg-white px-2.5 py-1.5 font-bold text-gray-900 focus:border-fresh focus:ring-2 focus:ring-fresh/20 outline-none">
+                            <option value="10">10%</option>
+                            <option value="12">12%</option>
+                            <option value="14">14%</option>
+                            <option value="15" selected>15%</option>
+                            <option value="16">16%</option>
+                            <option value="18">18%</option>
+                            <option value="20">20%</option>
+                        </select>
+                    </div>
+
+                    <!-- Monthly Operating Expenses -->
+                    <div class="flex items-center justify-between gap-2">
+                        <label for="calcExpenses" class="font-semibold text-gray-800">Monthly Operating Exp. (₹)</label>
+                        <select id="calcExpenses"
+                            class="w-28 rounded-lg border border-gray-300 bg-white px-2.5 py-1.5 font-bold text-gray-900 focus:border-fresh focus:ring-2 focus:ring-fresh/20 outline-none">
+                            <option value="40000">40,000</option>
+                            <option value="50000">50,000</option>
+                            <option value="60000">60,000</option>
+                            <option value="70000" selected>70,000</option>
+                            <option value="80000">80,000</option>
+                            <option value="100000">1,00,000</option>
+                            <option value="120000">1,20,000</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Dynamic Output Box -->
+                <div
+                    class="mt-4 bg-gradient-to-br from-fresh-soft to-emerald-100/80 border border-fresh/40 rounded-xl p-3.5 text-center shadow-inner">
+                    <div class="text-xs font-bold text-forest-dark uppercase tracking-wide">Estimated Monthly Operating
+                        Profit</div>
+                    <div id="calcProfitOutput" class="font-heading font-extrabold text-3xl text-forest-dark mt-1">
+                        ₹50,000</div>
+                    <div id="calcBreakdown" class="text-[11px] font-medium text-forest mt-1">
+                        Gross Profit: ₹1,20,000 – Expenses: ₹70,000
+                    </div>
+                </div>
+
+                <p class="mt-2.5 text-[10px] text-gray-500 leading-snug">
+                    *Illustrative calculation before tax, interest and other costs. Not a guaranteed return.
+                </p>
+            </div>
+        </section>
+
+        <!-- 7. FOOTER CTA BAR -->
+        <footer
+            class="bg-gradient-to-r from-forest-dark via-forest to-forest-dark text-white rounded-2xl px-5 sm:px-8 py-5 shadow-lg flex flex-col md:flex-row items-center justify-between gap-5">
+            <!-- Left: Brand Logo -->
+            <div class="flex items-center gap-3">
+                <svg viewBox="0 0 64 56" class="w-11 h-10 shrink-0">
+                    <path d="M6 12 H15 L22 36 H48 L54 18 H19" fill="none" stroke="#ffffff" stroke-width="4.5"
+                        stroke-linecap="round" stroke-linejoin="round" />
+                    <circle cx="25" cy="46" r="4.5" fill="#ffffff" />
+                    <circle cx="45" cy="46" r="4.5" fill="#ffffff" />
+                    <path d="M26 22 C26 11, 38 7, 46 8 C46 18, 37 25, 26 22 Z" fill="#6ee7b7" />
+                    <path d="M22 19 C17 13, 18 7, 24 5 C28 11, 26 17, 22 19 Z" fill="#52b029" />
+                </svg>
+                <div>
+                    <div class="font-heading font-extrabold text-xl sm:text-2xl leading-none">Basket Mitra <span
+                            class="text-brandOrange-bright">Store</span></div>
+                    <div class="text-[11px] text-emerald-100 mt-1">Grocery | Fresh | Daily Needs | Home Delivery</div>
+                </div>
+            </div>
+
+            <!-- Center: GBSA Support -->
+            <div class="text-center md:border-x md:border-white/20 md:px-6 text-xs sm:text-sm text-emerald-50">
+                <div class="font-semibold">A Venture Supported by</div>
+                <div class="font-heading font-bold text-white">GBSA – Global Business &amp; Startup Association</div>
+            </div>
+
+            <!-- Right: CTA Button -->
+            <button type="button" id="openModalBtn"
+                class="bg-gradient-to-r from-brandOrange to-brandOrange-bright hover:from-brandOrange-dark hover:to-brandOrange text-white font-heading font-bold text-base sm:text-lg px-7 py-3.5 rounded-full shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition flex items-center gap-2 shrink-0 cursor-pointer">
+                Apply for Franchise Now <i class="fa-solid fa-chevron-right text-sm"></i>
+            </button>
+        </footer>
+
+    </div>
+
+    <!-- INTERACTIVE FRANCHISE APPLICATION MODAL -->
+    <div id="franchiseModal"
+        class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 backdrop-blur-sm p-4">
+        <div
+            class="bg-white rounded-2xl shadow-2xl max-w-md w-full overflow-hidden modal-animate border border-fresh/30">
+            <!-- Modal Header -->
+            <div class="bg-forest-dark text-white px-6 py-4 flex items-center justify-between">
+                <div>
+                    <h3 class="font-heading font-bold text-lg">Apply for Franchise</h3>
+                    <p class="text-xs text-emerald-200">Basket Mitra Store • ₹10 Lakh Investment</p>
+                </div>
+                <button id="closeModalBtn" type="button"
+                    class="text-white/80 hover:text-white p-1.5 rounded-full hover:bg-white/10 transition">
+                    <i class="fa-solid fa-xmark text-xl"></i>
+                </button>
+            </div>
+
+            <!-- Modal Form -->
+            <form id="franchiseForm" class="p-6 space-y-4">
+                <div>
+                    <label class="block text-xs font-bold text-gray-700 mb-1">Full Name *</label>
+                    <input type="text" required placeholder="e.g. Rajesh Sharma"
+                        class="w-full rounded-lg border border-gray-300 px-3.5 py-2.5 text-sm focus:border-fresh focus:ring-2 focus:ring-fresh/20 outline-none" />
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-bold text-gray-700 mb-1">Phone Number *</label>
+                        <input type="tel" required placeholder="+91 98765 43210"
+                            class="w-full rounded-lg border border-gray-300 px-3.5 py-2.5 text-sm focus:border-fresh focus:ring-2 focus:ring-fresh/20 outline-none" />
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gray-700 mb-1">Email Address *</label>
+                        <input type="email" required placeholder="you@example.com"
+                            class="w-full rounded-lg border border-gray-300 px-3.5 py-2.5 text-sm focus:border-fresh focus:ring-2 focus:ring-fresh/20 outline-none" />
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-gray-700 mb-1">Preferred City / Location *</label>
+                    <input type="text" required placeholder="e.g. South Delhi, Delhi NCR"
+                        class="w-full rounded-lg border border-gray-300 px-3.5 py-2.5 text-sm focus:border-fresh focus:ring-2 focus:ring-fresh/20 outline-none" />
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-gray-700 mb-1">Available Space / Investment
+                        Readiness</label>
+                    <select
+                        class="w-full rounded-lg border border-gray-300 px-3.5 py-2.5 text-sm bg-white focus:border-fresh focus:ring-2 focus:ring-fresh/20 outline-none">
+                        <option>800 – 1,200 Sq. Ft. Ready + ₹10 Lakh Ready</option>
+                        <option>Looking for Space + ₹10 Lakh Ready</option>
+                        <option>Own Property, Exploring Franchise</option>
+                    </select>
+                </div>
+
+                <button type="submit"
+                    class="w-full bg-gradient-to-r from-brandOrange to-brandOrange-bright hover:from-brandOrange-dark hover:to-brandOrange text-white font-heading font-bold py-3 rounded-xl shadow-md transition">
+                    Submit Franchise Inquiry
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Confirmation Toast Notification -->
+    <div id="toastNotification"
+        class="fixed bottom-5 right-5 z-50 hidden bg-forest-dark text-white px-5 py-3.5 rounded-xl shadow-2xl border border-fresh flex items-center gap-3 max-w-sm">
+        <i class="fa-solid fa-circle-check text-fresh text-2xl shrink-0"></i>
+        <div class="text-sm">
+            <div class="font-bold">Application Submitted!</div>
+            <div class="text-emerald-100 text-xs">Our Basket Mitra franchise team will contact you within 24 hours.
+            </div>
+        </div>
+    </div>
+
+    <div id="footer-placeholder"></div>
+    <script type="module" src="js/main.js"></script>
+
+    <!-- Vanilla JavaScript Interactivity -->
+    <script>
+        // 1. REAL-TIME FRANCHISE PROFIT CALCULATOR
+        const salesSelect = document.getElementById('calcSales');
+        const marginSelect = document.getElementById('calcMargin');
+        const expensesSelect = document.getElementById('calcExpenses');
+        const profitOutput = document.getElementById('calcProfitOutput');
+        const breakdownOutput = document.getElementById('calcBreakdown');
+
+        function updateProfitCalculator() {
+            const salesLakhs = parseFloat(salesSelect.value) || 0;
+            const salesRupees = salesLakhs * 100000;
+            const marginPercent = parseFloat(marginSelect.value) || 0;
+            const expensesRupees = parseFloat(expensesSelect.value) || 0;
+
+            const grossProfit = Math.round(salesRupees * (marginPercent / 100));
+            const netProfit = grossProfit - expensesRupees;
+
+            // Format using Indian numbering system (e.g. ₹1,50,000)
+            const formattedNet = (netProfit < 0 ? '-₹' : '₹') + Math.abs(netProfit).toLocaleString('en-IN');
+            const formattedGross = '₹' + grossProfit.toLocaleString('en-IN');
+            const formattedExp = '₹' + expensesRupees.toLocaleString('en-IN');
+
+            profitOutput.textContent = formattedNet;
+            profitOutput.classList.toggle('text-red-600', netProfit < 0);
+            profitOutput.classList.toggle('text-forest-dark', netProfit >= 0);
+
+            breakdownOutput.textContent = `Gross Profit: ${formattedGross} – Expenses: ${formattedExp}`;
+        }
+
+        salesSelect.addEventListener('change', updateProfitCalculator);
+        marginSelect.addEventListener('change', updateProfitCalculator);
+        expensesSelect.addEventListener('change', updateProfitCalculator);
+        updateProfitCalculator();
+
+        // 2. INTERACTIVE SVG STORE FLOOR PLAN HIGHLIGHTING
+        const svgZones = document.querySelectorAll('.floor-zone');
+        const listItems = document.querySelectorAll('.zone-list-item');
+
+        function highlightZone(zoneKey) {
+            svgZones.forEach(z => {
+                z.classList.toggle('active-zone', z.dataset.zone === zoneKey);
+            });
+            listItems.forEach(item => {
+                item.classList.toggle('active-item', item.dataset.zone === zoneKey);
+            });
+        }
+
+        function clearHighlight() {
+            svgZones.forEach(z => z.classList.remove('active-zone'));
+            listItems.forEach(item => item.classList.remove('active-item'));
+        }
+
+        listItems.forEach(item => {
+            item.addEventListener('mouseenter', () => highlightZone(item.dataset.zone));
+            item.addEventListener('click', () => highlightZone(item.dataset.zone));
+            item.addEventListener('mouseleave', clearHighlight);
+        });
+
+        svgZones.forEach(zone => {
+            zone.addEventListener('mouseenter', () => highlightZone(zone.dataset.zone));
+            zone.addEventListener('click', () => highlightZone(zone.dataset.zone));
+            zone.addEventListener('mouseleave', clearHighlight);
+        });
+
+        // 3. FRANCHISE APPLICATION MODAL & TOAST
+        const modal = document.getElementById('franchiseModal');
+        const openModalBtn = document.getElementById('openModalBtn');
+        const closeModalBtn = document.getElementById('closeModalBtn');
+        const franchiseForm = document.getElementById('franchiseForm');
+        const toast = document.getElementById('toastNotification');
+
+        function openModal() {
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeModal() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        openModalBtn.addEventListener('click', openModal);
+        closeModalBtn.addEventListener('click', closeModal);
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeModal();
+        });
+
+        franchiseForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            closeModal();
+            franchiseForm.reset();
+
+            // Show confirmation toast
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 4500);
+        });
+    </script>
+</body>
+
+</html>
